@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-11-28T19:39:46+00:00",
- "total_activas": 4933,
+ "actualizado": "2026-11-29T20:04:17+00:00",
+ "total_activas": 4941,
  "candidatas": 304,
  "corte": {
   "candidatas_totales": 403,
@@ -154,8 +154,8 @@
  "fuentes": {
   "Mercado Publico": {
    "estado": "ok",
-   "ultima_lectura_buena": "2026-11-28T19:39:46+00:00",
-   "avisos_leidos": 4933,
+   "ultima_lectura_buena": "2026-11-29T20:04:17+00:00",
+   "avisos_leidos": 4941,
    "seguimiento_post_cierre": true
   }
  }
