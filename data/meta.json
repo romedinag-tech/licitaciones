@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-11-29T20:04:17+00:00",
- "total_activas": 4941,
- "candidatas": 304,
+ "actualizado": "2026-12-01T01:05:03+00:00",
+ "total_activas": 4513,
+ "candidatas": 305,
  "corte": {
-  "candidatas_totales": 403,
+  "candidatas_totales": 364,
   "candidatas_organismo_clave": 2,
-  "candidatas_linea_prioritaria": 2,
-  "candidatas_fuera_del_tope": 99,
+  "candidatas_linea_prioritaria": 3,
+  "candidatas_fuera_del_tope": 59,
   "puntaje_de_corte": 0,
-  "empatadas_en_el_corte": 166,
+  "empatadas_en_el_corte": 149,
   "organismos_que_mas_pierden": [
    {
     "prefijo": "5048",
-    "fuera": 6
+    "fuera": 7
    },
    {
     "prefijo": "994",
@@ -31,15 +31,7 @@
     "fuera": 3
    },
    {
-    "prefijo": "3920",
-    "fuera": 2
-   },
-   {
     "prefijo": "3947",
-    "fuera": 2
-   },
-   {
-    "prefijo": "5240",
     "fuera": 2
    },
    {
@@ -51,32 +43,40 @@
     "fuera": 2
    },
    {
-    "prefijo": "2467",
+    "prefijo": "3888",
     "fuera": 1
    },
    {
-    "prefijo": "2494",
+    "prefijo": "3898",
     "fuera": 1
    },
    {
-    "prefijo": "2546",
+    "prefijo": "3935",
     "fuera": 1
    },
    {
-    "prefijo": "2591",
+    "prefijo": "3948",
     "fuera": 1
    },
    {
-    "prefijo": "2595",
+    "prefijo": "4020",
+    "fuera": 1
+   },
+   {
+    "prefijo": "4024",
+    "fuera": 1
+   },
+   {
+    "prefijo": "4032",
     "fuera": 1
    }
   ]
  },
- "resultados": 123,
- "activas_vigentes": 22,
+ "resultados": 125,
+ "activas_vigentes": 24,
  "en_seguimiento": 101,
  "seguidos_manual": 2,
- "adjudicadas": 39,
+ "adjudicadas": 43,
  "retencion_dias": 92,
  "archivadas": 70,
  "adjudicadas_archivo": 49,
@@ -98,10 +98,10 @@
   "seguimiento_manual": 0,
   "reposicion": 0
  },
- "bytes_resultados": 184557,
+ "bytes_resultados": 188569,
  "bytes_archivo": 110078,
- "clave": 68,
- "rescatadas_por_organismo": 12,
+ "clave": 70,
+ "rescatadas_por_organismo": 13,
  "modo_ticket": "personal",
  "regiones": [
   "Región Aysén del General Carlos Ibáñez del Campo",
@@ -137,7 +137,7 @@
   "Espacio publico / PIEP": 4,
   "Planificacion urbana / IPT": 38,
   "Transporte / movilidad": 19,
-  "Vialidad / transito": 13,
+  "Vialidad / transito": 14,
   "Demanda / EOD / aforos": 1,
   "Datos / SIG / encuestas": 27,
   "Anteproyecto vial": 1,
@@ -146,7 +146,7 @@
   "Semaforizacion": 2
  },
  "por_nivel": {
-  "sin_determinar": 108,
+  "sin_determinar": 110,
   "prefactibilidad": 3,
   "anteproyecto": 2,
   "ingenieria": 10
@@ -154,8 +154,8 @@
  "fuentes": {
   "Mercado Publico": {
    "estado": "ok",
-   "ultima_lectura_buena": "2026-11-29T20:04:17+00:00",
-   "avisos_leidos": 4941,
+   "ultima_lectura_buena": "2026-12-01T01:05:03+00:00",
+   "avisos_leidos": 4513,
    "seguimiento_post_cierre": true
   }
  }
