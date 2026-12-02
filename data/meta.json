@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-01T01:05:03+00:00",
- "total_activas": 4513,
- "candidatas": 305,
+ "actualizado": "2026-12-02T10:14:55+00:00",
+ "total_activas": 4587,
+ "candidatas": 307,
  "corte": {
-  "candidatas_totales": 364,
-  "candidatas_organismo_clave": 2,
+  "candidatas_totales": 370,
+  "candidatas_organismo_clave": 4,
   "candidatas_linea_prioritaria": 3,
-  "candidatas_fuera_del_tope": 59,
+  "candidatas_fuera_del_tope": 63,
   "puntaje_de_corte": 0,
-  "empatadas_en_el_corte": 149,
+  "empatadas_en_el_corte": 154,
   "organismos_que_mas_pierden": [
    {
     "prefijo": "5048",
@@ -31,16 +31,12 @@
     "fuera": 3
    },
    {
-    "prefijo": "3947",
-    "fuera": 2
+    "prefijo": "3784",
+    "fuera": 1
    },
    {
-    "prefijo": "5283",
-    "fuera": 2
-   },
-   {
-    "prefijo": "995",
-    "fuera": 2
+    "prefijo": "3833",
+    "fuera": 1
    },
    {
     "prefijo": "3888",
@@ -52,6 +48,10 @@
    },
    {
     "prefijo": "3935",
+    "fuera": 1
+   },
+   {
+    "prefijo": "3947",
     "fuera": 1
    },
    {
@@ -72,17 +72,17 @@
    }
   ]
  },
- "resultados": 125,
- "activas_vigentes": 24,
- "en_seguimiento": 101,
+ "resultados": 126,
+ "activas_vigentes": 23,
+ "en_seguimiento": 103,
  "seguidos_manual": 2,
- "adjudicadas": 43,
+ "adjudicadas": 44,
  "retencion_dias": 92,
  "archivadas": 70,
  "adjudicadas_archivo": 49,
  "proveedores_no_publicados": {
   "Persona natural": 10,
-  "Proveedor no publicado": 3,
+  "Proveedor no publicado": 4,
   "Empresa individual": 1
  },
  "reposicion": {
@@ -98,10 +98,10 @@
   "seguimiento_manual": 0,
   "reposicion": 0
  },
- "bytes_resultados": 188569,
+ "bytes_resultados": 190211,
  "bytes_archivo": 110078,
- "clave": 70,
- "rescatadas_por_organismo": 13,
+ "clave": 71,
+ "rescatadas_por_organismo": 14,
  "modo_ticket": "personal",
  "regiones": [
   "Región Aysén del General Carlos Ibáñez del Campo",
@@ -146,7 +146,7 @@
   "Semaforizacion": 2
  },
  "por_nivel": {
-  "sin_determinar": 110,
+  "sin_determinar": 111,
   "prefactibilidad": 3,
   "anteproyecto": 2,
   "ingenieria": 10
@@ -154,8 +154,8 @@
  "fuentes": {
   "Mercado Publico": {
    "estado": "ok",
-   "ultima_lectura_buena": "2026-12-01T01:05:03+00:00",
-   "avisos_leidos": 4513,
+   "ultima_lectura_buena": "2026-12-02T10:14:55+00:00",
+   "avisos_leidos": 4587,
    "seguimiento_post_cierre": true
   }
  }
