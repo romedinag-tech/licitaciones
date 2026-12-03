@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-02T10:14:55+00:00",
- "total_activas": 4587,
+ "actualizado": "2026-12-03T14:38:27+00:00",
+ "total_activas": 4706,
  "candidatas": 307,
  "corte": {
-  "candidatas_totales": 370,
+  "candidatas_totales": 363,
   "candidatas_organismo_clave": 4,
   "candidatas_linea_prioritaria": 3,
-  "candidatas_fuera_del_tope": 63,
+  "candidatas_fuera_del_tope": 56,
   "puntaje_de_corte": 0,
-  "empatadas_en_el_corte": 154,
+  "empatadas_en_el_corte": 138,
   "organismos_que_mas_pierden": [
    {
     "prefijo": "5048",
-    "fuera": 7
+    "fuera": 6
    },
    {
     "prefijo": "994",
@@ -24,22 +24,18 @@
    },
    {
     "prefijo": "5268",
-    "fuera": 3
+    "fuera": 2
    },
    {
     "prefijo": "621",
-    "fuera": 3
-   },
-   {
-    "prefijo": "3784",
-    "fuera": 1
-   },
-   {
-    "prefijo": "3833",
-    "fuera": 1
+    "fuera": 2
    },
    {
     "prefijo": "3888",
+    "fuera": 1
+   },
+   {
+    "prefijo": "3890",
     "fuera": 1
    },
    {
@@ -48,10 +44,6 @@
    },
    {
     "prefijo": "3935",
-    "fuera": 1
-   },
-   {
-    "prefijo": "3947",
     "fuera": 1
    },
    {
@@ -69,16 +61,24 @@
    {
     "prefijo": "4032",
     "fuera": 1
+   },
+   {
+    "prefijo": "4072",
+    "fuera": 1
+   },
+   {
+    "prefijo": "4134",
+    "fuera": 1
    }
   ]
  },
- "resultados": 126,
- "activas_vigentes": 23,
- "en_seguimiento": 103,
+ "resultados": 125,
+ "activas_vigentes": 21,
+ "en_seguimiento": 104,
  "seguidos_manual": 2,
- "adjudicadas": 44,
+ "adjudicadas": 48,
  "retencion_dias": 92,
- "archivadas": 70,
+ "archivadas": 71,
  "adjudicadas_archivo": 49,
  "proveedores_no_publicados": {
   "Persona natural": 10,
@@ -98,9 +98,9 @@
   "seguimiento_manual": 0,
   "reposicion": 0
  },
- "bytes_resultados": 190211,
- "bytes_archivo": 110078,
- "clave": 71,
+ "bytes_resultados": 190464,
+ "bytes_archivo": 111212,
+ "clave": 70,
  "rescatadas_por_organismo": 14,
  "modo_ticket": "personal",
  "regiones": [
@@ -146,7 +146,7 @@
   "Semaforizacion": 2
  },
  "por_nivel": {
-  "sin_determinar": 111,
+  "sin_determinar": 110,
   "prefactibilidad": 3,
   "anteproyecto": 2,
   "ingenieria": 10
@@ -154,8 +154,8 @@
  "fuentes": {
   "Mercado Publico": {
    "estado": "ok",
-   "ultima_lectura_buena": "2026-12-02T10:14:55+00:00",
-   "avisos_leidos": 4587,
+   "ultima_lectura_buena": "2026-12-03T14:38:27+00:00",
+   "avisos_leidos": 4706,
    "seguimiento_post_cierre": true
   }
  }
