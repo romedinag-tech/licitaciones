@@ -991,14 +991,23 @@
   "fecha_publicacion": "2026-10-26",
   "descripcion": "DIAGNÓSTICO Y ELABORACIÓN DEL PLAN MAESTRO, BARRIO GAMBOA FLORECE, COMUNA DE CASTRO",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=644-7-LP26",
-  "estado": "Cerrada",
-  "codigo_estado": 6,
-  "fecha_adjudicacion": "2026-12-09T18:13",
+  "estado": "Adjudicada",
+  "codigo_estado": 8,
+  "fecha_adjudicacion": "2026-12-10T14:21",
   "fecha_apertura_tecnica": "2026-11-16T15:30",
-  "n_oferentes": null,
-  "url_acta": "",
-  "adjudicatarios": [],
-  "adjudicacion_items": [],
+  "n_oferentes": 3,
+  "url_acta": "http://www.mercadopublico.cl/Procurement/Modules/RFB/StepsProcessAward/PreviewAwardAct.aspx?qs=sbAXVXEae+55bOr1cYd2UrxEzXcQmD7UvnbdI/WZlpw=",
+  "adjudicatarios": [
+   "PONTIFICIA UNIVERSIDAD CATOLICA DE CHILE"
+  ],
+  "adjudicacion_items": [
+   {
+    "proveedor": "PONTIFICIA UNIVERSIDAD CATOLICA DE CHILE",
+    "cantidad": 1.0,
+    "monto_unitario": 80000000.0,
+    "unidad": "Unidad"
+   }
+  ],
   "moneda": "CLP",
   "primera_vez": "2026-10-27",
   "fase": "posterior",
@@ -1024,14 +1033,23 @@
   "fecha_publicacion": "2026-10-26",
   "descripcion": "CONTRATACIÓN DEL DIAGNÓSTICO Y ELABORACIÓN DEL PLAN MAESTRO, BARRIO ALTO LAS CASCADAS, COMUNA DE FRUTILLAR",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=644-8-LP26",
-  "estado": "Cerrada",
-  "codigo_estado": 6,
-  "fecha_adjudicacion": "2026-12-09T19:14",
+  "estado": "Adjudicada",
+  "codigo_estado": 8,
+  "fecha_adjudicacion": "2026-12-10T16:26",
   "fecha_apertura_tecnica": "2026-11-16T16:29",
-  "n_oferentes": null,
-  "url_acta": "",
-  "adjudicatarios": [],
-  "adjudicacion_items": [],
+  "n_oferentes": 3,
+  "url_acta": "http://www.mercadopublico.cl/Procurement/Modules/RFB/StepsProcessAward/PreviewAwardAct.aspx?qs=TwiUjilohLBtWH0t0HrOLeZz9I2Hr5BJ5dSFL01swfc=",
+  "adjudicatarios": [
+   "DUPLAUSTRAL CONSULTORES LIMITADA"
+  ],
+  "adjudicacion_items": [
+   {
+    "proveedor": "DUPLAUSTRAL CONSULTORES LIMITADA",
+    "cantidad": 1.0,
+    "monto_unitario": 97900000.0,
+    "unidad": "Unidad"
+   }
+  ],
   "moneda": "CLP",
   "primera_vez": "2026-10-27",
   "fase": "posterior",
@@ -1851,47 +1869,6 @@
   "nivel": "sin_determinar"
  },
  {
-  "codigo": "2010-9-O126",
-  "nombre": "ESTUDIO ING.MEJORAMIENTO CIRCUITO VIAL RUTAS F-382 Y F-326,QTA.Y LA CRUZ",
-  "puntaje": 4,
-  "categorias": [],
-  "org_clave": true,
-  "rescatada_por_organismo": false,
-  "bip": "",
-  "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
-  "unidad": "Dirección de Vialidad - V Región - Licitación de Obras",
-  "region": "Región de Valparaíso ",
-  "tipo": "O1",
-  "monto": "",
-  "fecha_cierre": "2026-09-08T09:00",
-  "fecha_publicacion": "2026-07-10",
-  "descripcion": "SE CONTEMPLA EL ESTUDIO Y ANÁLISIS TÉCNICO DEL MEJORAMIENTO INTEGRAL DE LAS RUTAS F-382 Y F-326.",
-  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2010-9-O126",
-  "estado": "Adjudicada",
-  "codigo_estado": 8,
-  "fecha_adjudicacion": "2026-11-09T11:19",
-  "fecha_apertura_tecnica": "2026-09-08T11:00",
-  "n_oferentes": 5,
-  "url_acta": "http://www.mercadopublico.cl/Procurement/Modules/RFB/StepsProcessAward/PreviewAwardAct.aspx?qs=Q3OlfiB8g+PiyVKKgIP5qBvdZd8DCnNFS58oIAI82pA=",
-  "adjudicatarios": [
-   "JORGE PIDDO Y COMPANIA LIMITADA"
-  ],
-  "adjudicacion_items": [
-   {
-    "proveedor": "JORGE PIDDO Y COMPANIA LIMITADA",
-    "cantidad": 1.0,
-    "monto_unitario": 385012600.0,
-    "unidad": "Unidad"
-   }
-  ],
-  "moneda": "CLP",
-  "primera_vez": "2026-07-11",
-  "repuesta": "2026-11-01",
-  "fase": "posterior",
-  "fuente": "Mercado Publico",
-  "nivel": "sin_determinar"
- },
- {
   "codigo": "1068829-19-O126",
   "nombre": "ESTUDIO DE INGENIERIA REPOSICIÓN RUTA N-447, COIHUECO, REGION DE ÑUBLE",
   "puntaje": 4,
@@ -2045,14 +2022,23 @@
   "fecha_publicacion": "2026-07-31",
   "descripcion": "El presente estudio tiene por objeto evaluar la factibilidad de un nuevo emplazamiento para la ruta 21 CH entre Chiu Chiu y Estación San Pedro, considerando criterios técnicos, económicos, ambientales, territoriales y sociales.",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5048-38-O126",
-  "estado": "Cerrada",
-  "codigo_estado": 6,
-  "fecha_adjudicacion": "2026-12-30T23:59",
+  "estado": "Adjudicada",
+  "codigo_estado": 8,
+  "fecha_adjudicacion": "2026-12-10T15:25",
   "fecha_apertura_tecnica": "2026-09-22T12:00",
-  "n_oferentes": null,
-  "url_acta": "",
-  "adjudicatarios": [],
-  "adjudicacion_items": [],
+  "n_oferentes": 7,
+  "url_acta": "http://www.mercadopublico.cl/Procurement/Modules/RFB/StepsProcessAward/PreviewAwardAct.aspx?qs=BYWM3Cmb2QCmjPMwhDynIRXGg2vpmthluiWYhRn4v8M=",
+  "adjudicatarios": [
+   "INGEROP CHILE S.A"
+  ],
+  "adjudicacion_items": [
+   {
+    "proveedor": "INGEROP CHILE S.A",
+    "cantidad": 1.0,
+    "monto_unitario": 847469519.0,
+    "unidad": "Unidad"
+   }
+  ],
   "moneda": "CLP",
   "primera_vez": "2026-07-31",
   "repuesta": "2026-11-01",
@@ -2562,27 +2548,18 @@
   "fecha_publicacion": "2026-10-08",
   "descripcion": "En general, se trata de una licitación para la contratación de una empresa que realice la consultoría vinculada a la “ACTUALIZACIÓN PLAN DE DESARROLLO COMUNAL DE TORRES DEL PAINE”, el cual debe ser elaborado en base a un diagnóstico comunal integrado, con datos verídicos y actualizados que permitan reconocer y puntualizar los escenarios tendenciales y potenciales del territorio en estudio, vale decir, un nuevo PLADECO que permita dar cuenta de la realidad social, productiva, demográfica, comercial, cultural, ambiental, económica, turística, patrimonial, etc. de la comuna al año 2026.",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2898-15-LE26",
-  "estado": "Adjudicada",
-  "codigo_estado": 8,
+  "estado": "Suspendida",
+  "codigo_estado": 16,
   "fecha_adjudicacion": "2026-11-17T14:27",
   "fecha_apertura_tecnica": "2026-11-02T10:00",
-  "n_oferentes": 8,
-  "url_acta": "http://www.mercadopublico.cl/Procurement/Modules/RFB/StepsProcessAward/PreviewAwardAct.aspx?qs=eDCA0o8lBwrNLdHB49vwccXB4Hq/fCgrmVwv625vVAc=",
-  "adjudicatarios": [
-   "ASESORÍAS MAPOCHO SOCIEDAD DE PROFESIONALES LIMITADA"
-  ],
+  "n_oferentes": null,
+  "url_acta": "",
+  "adjudicatarios": [],
   "primera_vez": "2026-10-22",
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "adjudicacion_items": [
-   {
-    "proveedor": "ASESORÍAS MAPOCHO SOCIEDAD DE PROFESIONALES LIMITADA",
-    "cantidad": 1.0,
-    "monto_unitario": 52206250.0,
-    "unidad": "Unidad"
-   }
-  ],
+  "adjudicacion_items": [],
   "moneda": "CLP"
  },
  {
@@ -3353,8 +3330,8 @@
   "fecha_publicacion": "2026-11-19",
   "descripcion": "El objetivo principal del presente estudio es desarrollar el proyecto de diseño y realizar la evaluación social-económica del Proyecto “Construcción Espacio Público FERAN Localidad de Putre, Comuna de Putre”. Vigencia contrato 690 días corridos.",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=761984-30-LP26",
-  "estado": "Publicada",
-  "codigo_estado": 5,
+  "estado": "Cerrada",
+  "codigo_estado": 6,
   "fecha_adjudicacion": "2027-02-08T17:00",
   "fecha_apertura_tecnica": "2026-12-10T15:30",
   "n_oferentes": null,
@@ -3363,7 +3340,7 @@
   "adjudicacion_items": [],
   "moneda": "CLP",
   "primera_vez": "2026-11-19",
-  "fase": "activa",
+  "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar"
  },
@@ -4651,6 +4628,39 @@
   "adjudicacion_items": [],
   "moneda": "CLP",
   "primera_vez": "2026-11-26",
+  "fase": "activa",
+  "fuente": "Mercado Publico",
+  "nivel": "sin_determinar"
+ },
+ {
+  "codigo": "3506-121-LE26",
+  "nombre": "ELABORACION DE AVANCE DE PLAN DE CIERRE Y RECUPERACION DE EX VERTEDERO TOCOPILLA",
+  "puntaje": 3,
+  "categorias": [
+   "Datos / SIG / encuestas"
+  ],
+  "org_clave": false,
+  "rescatada_por_organismo": false,
+  "bip": "",
+  "organismo": "I MUNICIPALIDAD DE TOCOPILLA",
+  "unidad": "UNIDAD DE ADQUISICIONES",
+  "region": "Región de Antofagasta ",
+  "tipo": "LE",
+  "monto": "15.594.449 CLP",
+  "fecha_cierre": "2026-12-22T12:00",
+  "fecha_publicacion": "2026-12-10",
+  "descripcion": "La Ilustre Municipalidad de Totopilla requiere contratar los servicios de una empresa consultora para la ejecución de la primera etapa del proyecto 'elaboración de informe técnico de avance; de Plan de Cierre y Recuperación de Ex Vertedero Tocopilla' acotada exclusivamente al desarrollo y entrega del Hito 1: Informe Técnico de Avance N' 1. El servicio contempla el levantamiento topográfico georreferenciado del área (12 ha aprox], el análisis critico del expediente histórico de la DIA del año 2012 con su propuesta de subsanación la estimación metodológica de volumen y caracterización física inicial de residuos. y Ia ejecución en terreno de al menos cinco (5) calicatas de prospeccion volumétrica. consolidando dichos productos en un informe final aprobado por La unidad Técnica\r\nMunicipal'",
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3506-121-LE26",
+  "estado": "Publicada",
+  "codigo_estado": 5,
+  "fecha_adjudicacion": "2027-01-07T17:30",
+  "fecha_apertura_tecnica": "2026-12-22T12:05",
+  "n_oferentes": null,
+  "url_acta": "",
+  "adjudicatarios": [],
+  "adjudicacion_items": [],
+  "moneda": "CLP",
+  "primera_vez": "2026-12-11",
   "fase": "activa",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar"

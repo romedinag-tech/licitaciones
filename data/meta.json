@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-10T02:27:13+00:00",
- "total_activas": 4216,
+ "actualizado": "2026-12-11T05:24:41+00:00",
+ "total_activas": 4078,
  "candidatas": 304,
  "corte": {
-  "candidatas_totales": 327,
+  "candidatas_totales": 322,
   "candidatas_organismo_clave": 1,
   "candidatas_linea_prioritaria": 3,
-  "candidatas_fuera_del_tope": 23,
+  "candidatas_fuera_del_tope": 18,
   "puntaje_de_corte": 0,
-  "empatadas_en_el_corte": 136,
+  "empatadas_en_el_corte": 131,
   "organismos_que_mas_pierden": [
    {
     "prefijo": "994",
@@ -19,27 +19,11 @@
     "fuera": 2
    },
    {
-    "prefijo": "5048",
-    "fuera": 1
-   },
-   {
-    "prefijo": "5051",
-    "fuera": 1
-   },
-   {
-    "prefijo": "5268",
-    "fuera": 1
+    "prefijo": "861693",
+    "fuera": 2
    },
    {
     "prefijo": "5283",
-    "fuera": 1
-   },
-   {
-    "prefijo": "5588",
-    "fuera": 1
-   },
-   {
-    "prefijo": "589713",
     "fuera": 1
    },
    {
@@ -67,7 +51,15 @@
     "fuera": 1
    },
    {
-    "prefijo": "761391",
+    "prefijo": "816696",
+    "fuera": 1
+   },
+   {
+    "prefijo": "894863",
+    "fuera": 1
+   },
+   {
+    "prefijo": "966539",
     "fuera": 1
    }
   ]
@@ -76,10 +68,10 @@
  "activas_vigentes": 12,
  "en_seguimiento": 115,
  "seguidos_manual": 2,
- "adjudicadas": 52,
+ "adjudicadas": 53,
  "retencion_dias": 92,
- "archivadas": 73,
- "adjudicadas_archivo": 51,
+ "archivadas": 74,
+ "adjudicadas_archivo": 52,
  "proveedores_no_publicados": {
   "Persona natural": 10,
   "Proveedor no publicado": 4,
@@ -98,9 +90,9 @@
   "seguimiento_manual": 0,
   "reposicion": 0
  },
- "bytes_resultados": 194525,
- "bytes_archivo": 114377,
- "clave": 71,
+ "bytes_resultados": 195484,
+ "bytes_archivo": 115775,
+ "clave": 70,
  "rescatadas_por_organismo": 14,
  "modo_ticket": "personal",
  "regiones": [
@@ -139,7 +131,7 @@
   "Transporte / movilidad": 19,
   "Vialidad / transito": 14,
   "Demanda / EOD / aforos": 1,
-  "Datos / SIG / encuestas": 28,
+  "Datos / SIG / encuestas": 29,
   "Anteproyecto vial": 1,
   "Prefactibilidad vial": 3,
   "Concesiones / logistica": 6,
@@ -154,8 +146,8 @@
  "fuentes": {
   "Mercado Publico": {
    "estado": "ok",
-   "ultima_lectura_buena": "2026-12-10T02:27:13+00:00",
-   "avisos_leidos": 4216,
+   "ultima_lectura_buena": "2026-12-11T05:24:41+00:00",
+   "avisos_leidos": 4078,
    "seguimiento_post_cierre": true
   }
  }
