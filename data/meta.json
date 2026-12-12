@@ -1,22 +1,26 @@
 {
- "actualizado": "2026-12-11T05:24:41+00:00",
- "total_activas": 4078,
+ "actualizado": "2026-12-12T05:11:26+00:00",
+ "total_activas": 4124,
  "candidatas": 304,
  "corte": {
-  "candidatas_totales": 322,
+  "candidatas_totales": 330,
   "candidatas_organismo_clave": 1,
   "candidatas_linea_prioritaria": 3,
-  "candidatas_fuera_del_tope": 18,
+  "candidatas_fuera_del_tope": 26,
   "puntaje_de_corte": 0,
-  "empatadas_en_el_corte": 131,
+  "empatadas_en_el_corte": 135,
   "organismos_que_mas_pierden": [
+   {
+    "prefijo": "5048",
+    "fuera": 6
+   },
    {
     "prefijo": "994",
     "fuera": 4
    },
    {
     "prefijo": "621",
-    "fuera": 2
+    "fuera": 3
    },
    {
     "prefijo": "861693",
@@ -24,6 +28,10 @@
    },
    {
     "prefijo": "5283",
+    "fuera": 1
+   },
+   {
+    "prefijo": "635",
     "fuera": 1
    },
    {
@@ -146,8 +154,8 @@
  "fuentes": {
   "Mercado Publico": {
    "estado": "ok",
-   "ultima_lectura_buena": "2026-12-11T05:24:41+00:00",
-   "avisos_leidos": 4078,
+   "ultima_lectura_buena": "2026-12-12T05:11:26+00:00",
+   "avisos_leidos": 4124,
    "seguimiento_post_cierre": true
   }
  }
