@@ -1264,50 +1264,6 @@
   "nivel": "sin_determinar"
  },
  {
-  "codigo": "3567-30-LE26",
-  "nombre": "CARTOGRAFÍA PARA PLAN REGULADOR COMUNAL FLORIDA",
-  "puntaje": 7,
-  "categorias": [
-   "Datos / SIG / encuestas",
-   "Planificacion urbana / IPT"
-  ],
-  "org_clave": false,
-  "rescatada_por_organismo": false,
-  "bip": "",
-  "organismo": "I MUNICIPALIDAD DE FLORIDA",
-  "unidad": "Ilustre Municipalidad De Florida",
-  "region": "Región del Biobío ",
-  "tipo": "LE",
-  "monto": "",
-  "fecha_cierre": "2026-09-11T15:01",
-  "fecha_publicacion": "2026-08-31",
-  "descripcion": "El proyecto busca Lo requerido, debido a que actualmente la comuna cuenta con un Instrumento de Planificación Territorial IPT vigente, el que, entre otras falencias, no responde a las necesidades y realidad comunal. Es un insumo previo a la confección del diagnóstico, imagen objetivo y anteproyecto de\r\nla Actualización del Plan Regulador Comunal de Florida a efectuarse el año 2027.",
-  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3567-30-LE26",
-  "estado": "Adjudicada",
-  "codigo_estado": 8,
-  "fecha_adjudicacion": "2026-11-24T15:09",
-  "fecha_apertura_tecnica": "2026-09-11T15:02",
-  "n_oferentes": 4,
-  "url_acta": "http://www.mercadopublico.cl/Procurement/Modules/RFB/StepsProcessAward/PreviewAwardAct.aspx?qs=zPrsQsTH7Rd3GYQ8en56t89vCRvbcYC1373Jb6x1s9E=",
-  "adjudicatarios": [
-   "UASVISION SPA"
-  ],
-  "adjudicacion_items": [
-   {
-    "proveedor": "UASVISION SPA",
-    "cantidad": 1.0,
-    "monto_unitario": 31700000.0,
-    "unidad": "Unidad"
-   }
-  ],
-  "moneda": "CLP",
-  "primera_vez": "2026-08-31",
-  "repuesta": "2026-11-01",
-  "fase": "posterior",
-  "fuente": "Mercado Publico",
-  "nivel": "anteproyecto"
- },
- {
   "codigo": "619284-7-LP26",
   "nombre": "Análisis Táctico de Proyectos de Transporte Urbano Etapa VII",
   "puntaje": 7,
