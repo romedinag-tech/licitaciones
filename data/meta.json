@@ -1,22 +1,30 @@
 {
- "actualizado": "2026-12-16T05:44:23+00:00",
- "total_activas": 3838,
- "candidatas": 303,
+ "actualizado": "2026-12-16T20:57:09+00:00",
+ "total_activas": 3887,
+ "candidatas": 305,
  "corte": {
-  "candidatas_totales": 324,
-  "candidatas_organismo_clave": 1,
-  "candidatas_linea_prioritaria": 2,
-  "candidatas_fuera_del_tope": 21,
+  "candidatas_totales": 333,
+  "candidatas_organismo_clave": 2,
+  "candidatas_linea_prioritaria": 3,
+  "candidatas_fuera_del_tope": 28,
   "puntaje_de_corte": 0,
-  "empatadas_en_el_corte": 142,
+  "empatadas_en_el_corte": 144,
   "organismos_que_mas_pierden": [
+   {
+    "prefijo": "5048",
+    "fuera": 6
+   },
    {
     "prefijo": "621",
     "fuera": 3
    },
    {
-    "prefijo": "5048",
-    "fuera": 2
+    "prefijo": "4562",
+    "fuera": 1
+   },
+   {
+    "prefijo": "4810",
+    "fuera": 1
    },
    {
     "prefijo": "5315",
@@ -55,25 +63,17 @@
     "fuera": 1
    },
    {
-    "prefijo": "727202",
-    "fuera": 1
-   },
-   {
     "prefijo": "729509",
     "fuera": 1
    },
    {
     "prefijo": "816696",
     "fuera": 1
-   },
-   {
-    "prefijo": "861693",
-    "fuera": 1
    }
   ]
  },
- "resultados": 127,
- "activas_vigentes": 11,
+ "resultados": 130,
+ "activas_vigentes": 14,
  "en_seguimiento": 116,
  "seguidos_manual": 2,
  "adjudicadas": 56,
@@ -98,10 +98,10 @@
   "seguimiento_manual": 0,
   "reposicion": 0
  },
- "bytes_resultados": 196209,
+ "bytes_resultados": 199706,
  "bytes_archivo": 117401,
- "clave": 70,
- "rescatadas_por_organismo": 14,
+ "clave": 72,
+ "rescatadas_por_organismo": 15,
  "modo_ticket": "personal",
  "regiones": [
   "Región Aysén del General Carlos Ibáñez del Campo",
@@ -135,8 +135,8 @@
  ],
  "por_categoria": {
   "Espacio publico / PIEP": 4,
-  "Planificacion urbana / IPT": 37,
-  "Transporte / movilidad": 19,
+  "Planificacion urbana / IPT": 38,
+  "Transporte / movilidad": 20,
   "Vialidad / transito": 14,
   "Demanda / EOD / aforos": 1,
   "Datos / SIG / encuestas": 28,
@@ -146,7 +146,7 @@
   "Semaforizacion": 2
  },
  "por_nivel": {
-  "sin_determinar": 113,
+  "sin_determinar": 116,
   "prefactibilidad": 3,
   "anteproyecto": 1,
   "ingenieria": 10
@@ -154,8 +154,8 @@
  "fuentes": {
   "Mercado Publico": {
    "estado": "ok",
-   "ultima_lectura_buena": "2026-12-16T05:44:23+00:00",
-   "avisos_leidos": 3838,
+   "ultima_lectura_buena": "2026-12-16T20:57:09+00:00",
+   "avisos_leidos": 3887,
    "seguimiento_post_cierre": true
   }
  }
