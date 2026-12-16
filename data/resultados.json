@@ -465,7 +465,7 @@
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=926-11-LP26",
   "estado": "Cerrada",
   "codigo_estado": 6,
-  "fecha_adjudicacion": "2026-12-18T09:37",
+  "fecha_adjudicacion": "2026-12-31T09:48",
   "fecha_apertura_tecnica": "2026-09-30T11:00",
   "n_oferentes": null,
   "url_acta": "",
@@ -1150,14 +1150,23 @@
   "fecha_publicacion": "2026-11-11",
   "descripcion": "La Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de Coquimbo, atendiendo las funciones primordiales establecidas en el Articulo 2, letra b del Decreto N°397, del Reglamento Orgánico de las Secretarias Ministeriales de V. y U. D.O. 08.02.1977, referidas a “apoyar la planificación comunal”, llama a participar en esta licitación a proponentes personas naturales, personas jurídicas y uniones temporales de proveedores, con el objeto de contratar el desarrollo del estudio “ACTUALIZACIÓN PLAN REGULADOR COMUNAL DE CANELA”",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=658-8-LP26",
-  "estado": "Cerrada",
-  "codigo_estado": 6,
-  "fecha_adjudicacion": "2026-12-16T12:14",
+  "estado": "Adjudicada",
+  "codigo_estado": 8,
+  "fecha_adjudicacion": "2026-12-15T09:58",
   "fecha_apertura_tecnica": "2026-12-01T15:01",
-  "n_oferentes": null,
-  "url_acta": "",
-  "adjudicatarios": [],
-  "adjudicacion_items": [],
+  "n_oferentes": 2,
+  "url_acta": "http://www.mercadopublico.cl/Procurement/Modules/RFB/StepsProcessAward/PreviewAwardAct.aspx?qs=GOJWtXgCSaPW8j5umcHd/V1PPRAw2h8aqakNuPGDDH0=",
+  "adjudicatarios": [
+   "GEODESSUS SPA"
+  ],
+  "adjudicacion_items": [
+   {
+    "proveedor": "GEODESSUS SPA",
+    "cantidad": 1.0,
+    "monto_unitario": 99750000.0,
+    "unidad": "Unidad"
+   }
+  ],
   "moneda": "CLP",
   "primera_vez": "2026-11-12",
   "fase": "posterior",
@@ -1704,8 +1713,8 @@
   "fecha_publicacion": "2026-08-25",
   "descripcion": "definir la factibilidad de licitar la actual Ruta que conecta el Puente Industrial y la Ruta Interportuaria, para lo cual es necesario desarrollar una serie de estudios base referidos a Ingeniería, Demanda y Evaluación Social, Expropiaciones, Territorial con Participación Ciudadana, Asuntos Indígenas, Ambiental, Costos de Operación y Mantenimiento y Programa de Ejecución de las Obras. El desarrollo de dichos estudios indicará los mejoramientos, complementos y obras nuevas que se requieran implementar en la infraestructura existente de la ruta actual.",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2216-21-O126",
-  "estado": "Publicada",
-  "codigo_estado": 5,
+  "estado": "Cerrada",
+  "codigo_estado": 6,
   "fecha_adjudicacion": "2027-02-25T16:41",
   "fecha_apertura_tecnica": "2026-12-15T16:00",
   "n_oferentes": null,
@@ -1714,7 +1723,7 @@
   "adjudicacion_items": [],
   "moneda": "CLP",
   "primera_vez": "2026-10-22",
-  "fase": "activa",
+  "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar"
  },
@@ -4460,14 +4469,23 @@
   "fecha_publicacion": "2026-11-18",
   "descripcion": "El Instituto Nacional de Estadísticas es un servicio público funcionalmente descentralizado, encargado de generar las estadísticas oficiales del país y de articular el Sistema Estadístico Nacional. En este contexto, se hace necesario contratar un servicio de planes de telefonía y datos móviles para 14 líneas telefónicas para Smartphone liberados por un periodo de 12 meses, con opción de renovación por un año adicional, que permita asegurar la continuidad operativa del trabajo en terreno.",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=748-12-L126",
-  "estado": "Cerrada",
-  "codigo_estado": 6,
-  "fecha_adjudicacion": "2026-12-24T18:00",
+  "estado": "Adjudicada",
+  "codigo_estado": 8,
+  "fecha_adjudicacion": "2026-12-15T16:11",
   "fecha_apertura_tecnica": "2026-12-02T15:01",
-  "n_oferentes": null,
-  "url_acta": "",
-  "adjudicatarios": [],
-  "adjudicacion_items": [],
+  "n_oferentes": 2,
+  "url_acta": "http://www.mercadopublico.cl/Procurement/Modules/RFB/StepsProcessAward/PreviewAwardAct.aspx?qs=0p7pcCRL14FAhtPzU7XQzMCYNRg9B2rfhlMtN9RoqkM=",
+  "adjudicatarios": [
+   "CLARO CHILE SPA"
+  ],
+  "adjudicacion_items": [
+   {
+    "proveedor": "CLARO CHILE SPA",
+    "cantidad": 14.0,
+    "monto_unitario": 3671.0,
+    "unidad": "Unidad"
+   }
+  ],
   "moneda": "CLP",
   "primera_vez": "2026-11-18",
   "fase": "posterior",
