@@ -1,25 +1,25 @@
 {
- "actualizado": "2026-12-17T17:51:23+00:00",
- "total_activas": 4003,
+ "actualizado": "2026-12-18T17:33:22+00:00",
+ "total_activas": 4076,
  "candidatas": 305,
  "corte": {
-  "candidatas_totales": 344,
+  "candidatas_totales": 346,
   "candidatas_organismo_clave": 2,
   "candidatas_linea_prioritaria": 3,
-  "candidatas_fuera_del_tope": 39,
+  "candidatas_fuera_del_tope": 41,
   "puntaje_de_corte": 0,
-  "empatadas_en_el_corte": 151,
+  "empatadas_en_el_corte": 157,
   "organismos_que_mas_pierden": [
    {
     "prefijo": "5048",
     "fuera": 6
    },
    {
-    "prefijo": "589713",
-    "fuera": 3
+    "prefijo": "621",
+    "fuera": 5
    },
    {
-    "prefijo": "621",
+    "prefijo": "589713",
     "fuera": 3
    },
    {
@@ -63,23 +63,23 @@
     "fuera": 1
    },
    {
-    "prefijo": "4810",
+    "prefijo": "5315",
     "fuera": 1
    },
    {
-    "prefijo": "5315",
+    "prefijo": "5350",
     "fuera": 1
    }
   ]
  },
- "resultados": 130,
- "activas_vigentes": 14,
- "en_seguimiento": 116,
+ "resultados": 129,
+ "activas_vigentes": 12,
+ "en_seguimiento": 117,
  "seguidos_manual": 2,
- "adjudicadas": 55,
+ "adjudicadas": 56,
  "retencion_dias": 92,
- "archivadas": 76,
- "adjudicadas_archivo": 54,
+ "archivadas": 77,
+ "adjudicadas_archivo": 55,
  "proveedores_no_publicados": {
   "Persona natural": 11,
   "Proveedor no publicado": 4,
@@ -93,14 +93,14 @@
   "no_pasan_hoy": 0
  },
  "lecturas_fallidas": {
-  "detalle": 2,
+  "detalle": 5,
   "seguimiento": 0,
   "seguimiento_manual": 0,
   "reposicion": 0
  },
- "bytes_resultados": 198831,
- "bytes_archivo": 119342,
- "clave": 72,
+ "bytes_resultados": 198055,
+ "bytes_archivo": 120719,
+ "clave": 71,
  "rescatadas_por_organismo": 15,
  "modo_ticket": "personal",
  "regiones": [
@@ -149,13 +149,13 @@
   "sin_determinar": 116,
   "prefactibilidad": 3,
   "anteproyecto": 1,
-  "ingenieria": 10
+  "ingenieria": 9
  },
  "fuentes": {
   "Mercado Publico": {
    "estado": "ok",
-   "ultima_lectura_buena": "2026-12-17T17:51:23+00:00",
-   "avisos_leidos": 4003,
+   "ultima_lectura_buena": "2026-12-18T17:33:22+00:00",
+   "avisos_leidos": 4076,
    "seguimiento_post_cierre": true
   }
  }
