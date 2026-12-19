@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-18T17:33:22+00:00",
- "total_activas": 4076,
+ "actualizado": "2026-12-19T16:42:08+00:00",
+ "total_activas": 4108,
  "candidatas": 305,
  "corte": {
-  "candidatas_totales": 346,
+  "candidatas_totales": 344,
   "candidatas_organismo_clave": 2,
   "candidatas_linea_prioritaria": 3,
-  "candidatas_fuera_del_tope": 41,
+  "candidatas_fuera_del_tope": 39,
   "puntaje_de_corte": 0,
-  "empatadas_en_el_corte": 157,
+  "empatadas_en_el_corte": 155,
   "organismos_que_mas_pierden": [
    {
     "prefijo": "5048",
@@ -27,15 +27,7 @@
     "fuera": 2
    },
    {
-    "prefijo": "438",
-    "fuera": 1
-   },
-   {
     "prefijo": "4401",
-    "fuera": 1
-   },
-   {
-    "prefijo": "4406",
     "fuera": 1
    },
    {
@@ -69,17 +61,25 @@
    {
     "prefijo": "5350",
     "fuera": 1
+   },
+   {
+    "prefijo": "5416",
+    "fuera": 1
+   },
+   {
+    "prefijo": "620304",
+    "fuera": 1
    }
   ]
  },
- "resultados": 129,
+ "resultados": 128,
  "activas_vigentes": 12,
- "en_seguimiento": 117,
+ "en_seguimiento": 116,
  "seguidos_manual": 2,
- "adjudicadas": 56,
+ "adjudicadas": 55,
  "retencion_dias": 92,
- "archivadas": 77,
- "adjudicadas_archivo": 55,
+ "archivadas": 78,
+ "adjudicadas_archivo": 56,
  "proveedores_no_publicados": {
   "Persona natural": 11,
   "Proveedor no publicado": 4,
@@ -93,13 +93,13 @@
   "no_pasan_hoy": 0
  },
  "lecturas_fallidas": {
-  "detalle": 5,
+  "detalle": 8,
   "seguimiento": 0,
   "seguimiento_manual": 0,
   "reposicion": 0
  },
- "bytes_resultados": 198055,
- "bytes_archivo": 120719,
+ "bytes_resultados": 196210,
+ "bytes_archivo": 122485,
  "clave": 71,
  "rescatadas_por_organismo": 15,
  "modo_ticket": "personal",
@@ -139,14 +139,14 @@
   "Transporte / movilidad": 21,
   "Vialidad / transito": 14,
   "Demanda / EOD / aforos": 1,
-  "Datos / SIG / encuestas": 27,
+  "Datos / SIG / encuestas": 26,
   "Anteproyecto vial": 1,
   "Prefactibilidad vial": 3,
   "Concesiones / logistica": 6,
   "Semaforizacion": 2
  },
  "por_nivel": {
-  "sin_determinar": 116,
+  "sin_determinar": 115,
   "prefactibilidad": 3,
   "anteproyecto": 1,
   "ingenieria": 9
@@ -154,8 +154,8 @@
  "fuentes": {
   "Mercado Publico": {
    "estado": "ok",
-   "ultima_lectura_buena": "2026-12-18T17:33:22+00:00",
-   "avisos_leidos": 4076,
+   "ultima_lectura_buena": "2026-12-19T16:42:08+00:00",
+   "avisos_leidos": 4108,
    "seguimiento_post_cierre": true
   }
  }
