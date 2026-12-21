@@ -1,80 +1,48 @@
 {
- "actualizado": "2026-12-20T16:58:25+00:00",
- "total_activas": 4110,
+ "actualizado": "2026-12-21T20:59:38+00:00",
+ "total_activas": 3733,
  "candidatas": 305,
  "corte": {
-  "candidatas_totales": 344,
+  "candidatas_totales": 313,
   "candidatas_organismo_clave": 2,
   "candidatas_linea_prioritaria": 3,
-  "candidatas_fuera_del_tope": 39,
+  "candidatas_fuera_del_tope": 8,
   "puntaje_de_corte": 0,
-  "empatadas_en_el_corte": 155,
+  "empatadas_en_el_corte": 147,
   "organismos_que_mas_pierden": [
-   {
-    "prefijo": "5048",
-    "fuera": 6
-   },
-   {
-    "prefijo": "621",
-    "fuera": 5
-   },
-   {
-    "prefijo": "589713",
-    "fuera": 3
-   },
    {
     "prefijo": "966539",
     "fuera": 2
    },
    {
-    "prefijo": "4401",
+    "prefijo": "816696",
     "fuera": 1
    },
    {
-    "prefijo": "4412",
+    "prefijo": "861693",
     "fuera": 1
    },
    {
-    "prefijo": "4455",
+    "prefijo": "867990",
     "fuera": 1
    },
    {
-    "prefijo": "4464",
+    "prefijo": "894863",
     "fuera": 1
    },
    {
-    "prefijo": "4483",
+    "prefijo": "924",
     "fuera": 1
    },
    {
-    "prefijo": "4494",
-    "fuera": 1
-   },
-   {
-    "prefijo": "4562",
-    "fuera": 1
-   },
-   {
-    "prefijo": "5315",
-    "fuera": 1
-   },
-   {
-    "prefijo": "5350",
-    "fuera": 1
-   },
-   {
-    "prefijo": "5416",
-    "fuera": 1
-   },
-   {
-    "prefijo": "620304",
+    "prefijo": "928",
     "fuera": 1
    }
   ]
  },
- "resultados": 128,
+ "resultados": 129,
  "activas_vigentes": 12,
- "en_seguimiento": 116,
+ "en_seguimiento": 117,
  "seguidos_manual": 2,
  "adjudicadas": 55,
  "retencion_dias": 92,
@@ -98,7 +66,7 @@
   "seguimiento_manual": 0,
   "reposicion": 0
  },
- "bytes_resultados": 196210,
+ "bytes_resultados": 197877,
  "bytes_archivo": 122485,
  "clave": 71,
  "rescatadas_por_organismo": 15,
@@ -135,7 +103,7 @@
  ],
  "por_categoria": {
   "Espacio publico / PIEP": 4,
-  "Planificacion urbana / IPT": 38,
+  "Planificacion urbana / IPT": 39,
   "Transporte / movilidad": 21,
   "Vialidad / transito": 14,
   "Demanda / EOD / aforos": 1,
@@ -146,7 +114,7 @@
   "Semaforizacion": 2
  },
  "por_nivel": {
-  "sin_determinar": 115,
+  "sin_determinar": 116,
   "prefactibilidad": 3,
   "anteproyecto": 1,
   "ingenieria": 9
@@ -154,8 +122,8 @@
  "fuentes": {
   "Mercado Publico": {
    "estado": "ok",
-   "ultima_lectura_buena": "2026-12-20T16:58:25+00:00",
-   "avisos_leidos": 4110,
+   "ultima_lectura_buena": "2026-12-21T20:59:38+00:00",
+   "avisos_leidos": 3733,
    "seguimiento_post_cierre": true
   }
  }
