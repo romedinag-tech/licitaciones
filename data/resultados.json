@@ -45,6 +45,41 @@
   "nivel": "sin_determinar"
  },
  {
+  "codigo": "1234561-1-LP26",
+  "nombre": "Construcción desnivel rotonda Av. Salvador Allende - Parque Industrial Puerto Montt",
+  "puntaje": 17,
+  "categorias": [
+   "Anteproyecto vial",
+   "Prefactibilidad vial",
+   "Vialidad / transito"
+  ],
+  "org_clave": true,
+  "rescatada_por_organismo": false,
+  "bip": "",
+  "organismo": "SUBSECRETARIA DE TRANSPORTES",
+  "unidad": "COMPRAS CONVENIO GORE REGIÓN DE LOS LAGOS",
+  "region": "Región de los Lagos ",
+  "tipo": "LP",
+  "monto": "",
+  "fecha_cierre": "2027-01-11T15:00",
+  "fecha_publicacion": "2026-12-21",
+  "descripcion": "El objetivo principal del estudio materia de estas bases será realizar los análisis de prefactibilidad, desarrollo del anteproyecto y realización de la evaluación social definitiva del desnivel de la rotonda de acceso a Puerto Montt ubicada en la intersección de la Av. Salvador Allende y el Parque Industrial. ",
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1234561-1-LP26",
+  "estado": "Publicada",
+  "codigo_estado": 5,
+  "fecha_adjudicacion": "2027-03-12T23:59",
+  "fecha_apertura_tecnica": "2027-01-11T15:01",
+  "n_oferentes": null,
+  "url_acta": "",
+  "adjudicatarios": [],
+  "adjudicacion_items": [],
+  "moneda": "CLP",
+  "primera_vez": "2026-12-22",
+  "fase": "activa",
+  "fuente": "Mercado Publico",
+  "nivel": "prefactibilidad"
+ },
+ {
   "codigo": "5648-1-LP26",
   "nombre": "DIAGNÓSTICO Y PLAN MAESTRO: RED DE INFRAESTRUCTURA",
   "puntaje": 13,
@@ -1199,11 +1234,11 @@
   "n_oferentes": 2,
   "url_acta": "http://www.mercadopublico.cl/Procurement/Modules/RFB/StepsProcessAward/PreviewAwardAct.aspx?qs=GOJWtXgCSaPW8j5umcHd/V1PPRAw2h8aqakNuPGDDH0=",
   "adjudicatarios": [
-   "GEODESSUS SPA"
+   "GEODESSUS LIMITADA"
   ],
   "adjudicacion_items": [
    {
-    "proveedor": "GEODESSUS SPA",
+    "proveedor": "GEODESSUS LIMITADA",
     "cantidad": 1.0,
     "monto_unitario": 99750000.0,
     "unidad": "Unidad"
@@ -2967,23 +3002,14 @@
   "fecha_publicacion": "2026-11-04",
   "descripcion": "2. OBJETIVO  \r\nLa consultoría consiste en la elaboración de cinco productos, mediante un proceso participativo con la comunidad organizada, el \r\nconcejo municipal y los diferentes agentes sociales de la comuna, denominados: Informe Inicial, Mapa Comunal, matriz PLADECO, \r\nFichas Individuales de la Iniciativa e Informe final. A demás, este debe ser presentado y aprobado por el Alcalde y el Honorable \r\nConcejo Municipal. \r\nPara la elaboración del PLADECO, el adjudicatario deberá actualizar la información de población comunal contenida en los Términos \r\nde Referencia, particularmente aquella señalada en los numerales 1 y 5, utilizando para ello la información oficial más reciente \r\ndisponible del Instituto Nacional de Estadísticas INE.”.",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3706-48-LE26",
-  "estado": "Adjudicada",
-  "codigo_estado": 8,
+  "estado": "Cerrada",
+  "codigo_estado": 6,
   "fecha_adjudicacion": "2026-12-09T10:46",
   "fecha_apertura_tecnica": "2026-11-17T15:05",
-  "n_oferentes": 8,
-  "url_acta": "http://www.mercadopublico.cl/Procurement/Modules/RFB/StepsProcessAward/PreviewAwardAct.aspx?qs=kxw3qDf3aj831OvQ+0uM0u2kFF0/kxrrKIZtjqvxPWo=",
-  "adjudicatarios": [
-   "CABELLO Y FUENZALIDA CONSULTORES ASOCIADOS LIMITADA"
-  ],
-  "adjudicacion_items": [
-   {
-    "proveedor": "CABELLO Y FUENZALIDA CONSULTORES ASOCIADOS LIMITADA",
-    "cantidad": 1.0,
-    "monto_unitario": 22500000.0,
-    "unidad": "Unidad"
-   }
-  ],
+  "n_oferentes": null,
+  "url_acta": "",
+  "adjudicatarios": [],
+  "adjudicacion_items": [],
   "moneda": "CLP",
   "primera_vez": "2026-11-04",
   "fase": "posterior",
@@ -3155,7 +3181,7 @@
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=48-49-LE26",
   "estado": "Cerrada",
   "codigo_estado": 6,
-  "fecha_adjudicacion": "2026-12-22T19:00",
+  "fecha_adjudicacion": "2026-12-30T19:00",
   "fecha_apertura_tecnica": "2026-12-02T15:01",
   "n_oferentes": null,
   "url_acta": "",
@@ -3316,7 +3342,7 @@
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4134-54-LE26",
   "estado": "Cerrada",
   "codigo_estado": 6,
-  "fecha_adjudicacion": "2026-12-22T16:23",
+  "fecha_adjudicacion": "2027-01-08T17:20",
   "fecha_apertura_tecnica": "2026-12-09T16:23",
   "n_oferentes": null,
   "url_acta": "",
@@ -4730,8 +4756,8 @@
   "fecha_publicacion": "2026-12-10",
   "descripcion": "La Ilustre Municipalidad de Totopilla requiere contratar los servicios de una empresa consultora para la ejecución de la primera etapa del proyecto 'elaboración de informe técnico de avance; de Plan de Cierre y Recuperación de Ex Vertedero Tocopilla' acotada exclusivamente al desarrollo y entrega del Hito 1: Informe Técnico de Avance N' 1. El servicio contempla el levantamiento topográfico georreferenciado del área (12 ha aprox], el análisis critico del expediente histórico de la DIA del año 2012 con su propuesta de subsanación la estimación metodológica de volumen y caracterización física inicial de residuos. y Ia ejecución en terreno de al menos cinco (5) calicatas de prospeccion volumétrica. consolidando dichos productos en un informe final aprobado por La unidad Técnica\r\nMunicipal'",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3506-121-LE26",
-  "estado": "Publicada",
-  "codigo_estado": 5,
+  "estado": "Cerrada",
+  "codigo_estado": 6,
   "fecha_adjudicacion": "2027-01-07T17:30",
   "fecha_apertura_tecnica": "2026-12-22T12:05",
   "n_oferentes": null,
@@ -4740,7 +4766,7 @@
   "adjudicacion_items": [],
   "moneda": "CLP",
   "primera_vez": "2026-12-11",
-  "fase": "activa",
+  "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar"
  }
