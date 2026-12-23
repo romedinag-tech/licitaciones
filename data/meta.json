@@ -1,24 +1,49 @@
 {
- "actualizado": "2026-12-22T19:07:03+00:00",
- "total_activas": 3680,
- "candidatas": 347,
+ "actualizado": "2026-12-23T18:56:58+00:00",
+ "total_activas": 3755,
+ "candidatas": 355,
  "corte": {
-  "candidatas_totales": 347,
-  "candidatas_organismo_clave": 51,
+  "candidatas_totales": 361,
+  "candidatas_organismo_clave": 53,
   "candidatas_linea_prioritaria": 2,
-  "candidatas_fuera_del_tope": 0,
-  "puntaje_de_corte": null,
-  "empatadas_en_el_corte": 0,
-  "organismos_que_mas_pierden": []
+  "candidatas_fuera_del_tope": 6,
+  "puntaje_de_corte": 0,
+  "empatadas_en_el_corte": 144,
+  "organismos_que_mas_pierden": [
+   {
+    "prefijo": "861693",
+    "fuera": 1
+   },
+   {
+    "prefijo": "867990",
+    "fuera": 1
+   },
+   {
+    "prefijo": "894863",
+    "fuera": 1
+   },
+   {
+    "prefijo": "924",
+    "fuera": 1
+   },
+   {
+    "prefijo": "928",
+    "fuera": 1
+   },
+   {
+    "prefijo": "966539",
+    "fuera": 1
+   }
+  ]
  },
- "resultados": 132,
- "activas_vigentes": 14,
- "en_seguimiento": 118,
+ "resultados": 135,
+ "activas_vigentes": 18,
+ "en_seguimiento": 117,
  "seguidos_manual": 2,
  "adjudicadas": 54,
  "retencion_dias": 92,
- "archivadas": 78,
- "adjudicadas_archivo": 56,
+ "archivadas": 79,
+ "adjudicadas_archivo": 57,
  "proveedores_no_publicados": {
   "Persona natural": 11,
   "Proveedor no publicado": 4,
@@ -37,9 +62,9 @@
   "seguimiento_manual": 0,
   "reposicion": 0
  },
- "bytes_resultados": 201549,
- "bytes_archivo": 122485,
- "clave": 74,
+ "bytes_resultados": 205194,
+ "bytes_archivo": 124742,
+ "clave": 73,
  "rescatadas_por_organismo": 15,
  "modo_ticket": "personal",
  "regiones": [
@@ -74,18 +99,18 @@
  ],
  "por_categoria": {
   "Espacio publico / PIEP": 4,
-  "Planificacion urbana / IPT": 39,
-  "Transporte / movilidad": 21,
+  "Planificacion urbana / IPT": 40,
+  "Transporte / movilidad": 22,
   "Vialidad / transito": 15,
   "Anteproyecto vial": 2,
   "Prefactibilidad vial": 4,
   "Demanda / EOD / aforos": 1,
-  "Datos / SIG / encuestas": 26,
+  "Datos / SIG / encuestas": 27,
   "Concesiones / logistica": 6,
   "Semaforizacion": 2
  },
  "por_nivel": {
-  "sin_determinar": 118,
+  "sin_determinar": 121,
   "prefactibilidad": 4,
   "anteproyecto": 1,
   "ingenieria": 9
@@ -93,8 +118,8 @@
  "fuentes": {
   "Mercado Publico": {
    "estado": "ok",
-   "ultima_lectura_buena": "2026-12-22T19:07:03+00:00",
-   "avisos_leidos": 3680,
+   "ultima_lectura_buena": "2026-12-23T18:56:58+00:00",
+   "avisos_leidos": 3755,
    "seguimiento_post_cierre": true
   }
  }
