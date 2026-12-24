@@ -33,14 +33,6 @@
    "nombre": "SUM. 212M3 MEZCLA ASFÁLTICA CAMINO ROL N-368 DRVÑ"
   },
   {
-   "codigo": "2262-25-O126",
-   "nombre": "AIF LA CANDELARIA "
-  },
-  {
-   "codigo": "5048-95-O126",
-   "nombre": "EST. INGENIERÍA AMPLIACIÓN RUTA 150 CONCEPCIÓN-PENCO, R. BIOBÍO."
-  },
-  {
    "codigo": "4809-77-LP26",
    "nombre": "SERV. DE MANT. Y REP. CAMIONES MULTIMARCA"
   },
@@ -73,8 +65,8 @@
    "nombre": "RETIRO TRANSPORTE Y DISP. FINAL DE RESIDUOS HOSP."
   },
   {
-   "codigo": "3894-68-LE26",
-   "nombre": "SERVICIO DE TRANSPORTE DE PASAJEROS Y CARGA EN CAMIONETAS PARA EL PROGRAMA COMUNITARIO DE ASEO Y MANTENCIÓN DE ÁREAS VERDES Y ESPACIOS PÚBLICOS DE LA DIRECCIÓN DE ASEO Y ORNATO"
+   "codigo": "2387-121-LE26",
+   "nombre": "PRODUCCIÓN TÉCNICA RUTA DEL CAMPO VIVO 2027 PUCÓN"
   }
  ],
  "fuera_del_tope": [
@@ -408,6 +400,12 @@
    "codigo": "589713-23-O126",
    "nombre": "CONSERVACIÓN GLOBAL MIXTA NSPU, MAGALLANES, IV ETAPA, 3ER LLAMADO",
    "organismo": "Dirección de Vialidad - XII Región - Lic de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "2262-25-O126",
+   "nombre": "AIF LA CANDELARIA ",
+   "organismo": "Dirección de Vialidad - VI Región - Licitación de Obras",
    "razon": "obra/no-estudio"
   },
   {

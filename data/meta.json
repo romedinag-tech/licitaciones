@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-24T15:38:48+00:00",
- "total_activas": 3788,
+ "actualizado": "2026-12-24T18:38:46+00:00",
+ "total_activas": 3784,
  "candidatas": 392,
  "corte": {
   "candidatas_totales": 401,
@@ -48,8 +48,8 @@
    }
   ]
  },
- "resultados": 140,
- "activas_vigentes": 24,
+ "resultados": 141,
+ "activas_vigentes": 25,
  "en_seguimiento": 116,
  "seguidos_manual": 2,
  "adjudicadas": 53,
@@ -70,12 +70,12 @@
  },
  "organismos_sin_leer": [],
  "lecturas_fallidas": {
-  "detalle": 19,
+  "detalle": 17,
   "seguimiento": 0,
   "seguimiento_manual": 0,
   "reposicion": 0
  },
- "bytes_resultados": 224914,
+ "bytes_resultados": 226169,
  "bytes_archivo": 128052,
  "clave": 77,
  "rescatadas_por_organismo": 15,
@@ -111,9 +111,9 @@
   "Datos / SIG / encuestas"
  ],
  "por_categoria": {
-  "Espacio publico / PIEP": 4,
+  "Espacio publico / PIEP": 5,
   "Planificacion urbana / IPT": 42,
-  "Transporte / movilidad": 24,
+  "Transporte / movilidad": 25,
   "Vialidad / transito": 19,
   "Anteproyecto vial": 2,
   "Prefactibilidad vial": 5,
@@ -123,7 +123,7 @@
   "Semaforizacion": 2
  },
  "por_nivel": {
-  "sin_determinar": 122,
+  "sin_determinar": 123,
   "prefactibilidad": 5,
   "ingenieria": 12,
   "anteproyecto": 1
@@ -131,8 +131,8 @@
  "fuentes": {
   "Mercado Publico": {
    "estado": "ok",
-   "ultima_lectura_buena": "2026-12-24T15:38:48+00:00",
-   "avisos_leidos": 3788,
+   "ultima_lectura_buena": "2026-12-24T18:38:46+00:00",
+   "avisos_leidos": 3784,
    "seguimiento_post_cierre": true
   }
  }
