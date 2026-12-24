@@ -43,7 +43,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-27T13:00",
+  "fecha_visita": null
  },
  {
   "codigo": "1234561-1-LP26",
@@ -64,9 +66,11 @@
   "monto": "",
   "fecha_cierre": "2027-01-11T15:00",
   "fecha_publicacion": "2026-12-21",
+  "fecha_consultas": "2026-12-28T23:59",
+  "fecha_visita": null,
   "descripcion": "El objetivo principal del estudio materia de estas bases será realizar los análisis de prefactibilidad, desarrollo del anteproyecto y realización de la evaluación social definitiva del desnivel de la rotonda de acceso a Puerto Montt ubicada en la intersección de la Av. Salvador Allende y el Parque Industrial. ",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1234561-1-LP26",
-  "estado_desde": "2026-12-23",
+  "estado_desde": "2026-12-24",
   "estado": "Publicada",
   "codigo_estado": 5,
   "fecha_adjudicacion": "2027-03-12T23:59",
@@ -77,6 +81,44 @@
   "adjudicacion_items": [],
   "moneda": "CLP",
   "primera_vez": "2026-12-22",
+  "fase": "activa",
+  "fuente": "Mercado Publico",
+  "nivel": "prefactibilidad"
+ },
+ {
+  "codigo": "5048-97-O126",
+  "nombre": "EST. PRE. CONSTRUCCIÓN CONEXIÓN VIAL LAS MULATAS TOROBAYO, R. DE LOS RÍOS",
+  "puntaje": 16,
+  "categorias": [
+   "Planificacion urbana / IPT",
+   "Prefactibilidad vial",
+   "Vialidad / transito"
+  ],
+  "org_clave": true,
+  "rescatada_por_organismo": false,
+  "bip": "",
+  "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+  "unidad": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
+  "region": "Región de Los Ríos",
+  "tipo": "O1",
+  "monto": "",
+  "fecha_cierre": "2027-02-16T09:30",
+  "fecha_publicacion": "2026-12-24",
+  "fecha_consultas": "2027-01-19T17:00",
+  "fecha_visita": null,
+  "descripcion": "Desarrollar la prefactibilidad de una nueva conexión vial entre los sectores de Torobayo y Las Mulatas, resguardando la navegabilidad del río y generando una alternativa eficiente al tránsito a través de Isla Teja y el centro de Valdivia, fortaleciendo la conectividad y el desarrollo urbano del sector.",
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5048-97-O126",
+  "estado_desde": "2026-12-24",
+  "estado": "Publicada",
+  "codigo_estado": 5,
+  "fecha_adjudicacion": "2027-12-31T12:00",
+  "fecha_apertura_tecnica": "2027-02-16T10:00",
+  "n_oferentes": null,
+  "url_acta": "",
+  "adjudicatarios": [],
+  "adjudicacion_items": [],
+  "moneda": "CLP",
+  "primera_vez": "2026-12-24",
   "fase": "activa",
   "fuente": "Mercado Publico",
   "nivel": "prefactibilidad"
@@ -114,7 +156,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-12T13:00",
+  "fecha_visita": null
  },
  {
   "codigo": "218-59-LP26",
@@ -150,52 +194,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
- },
- {
-  "codigo": "5048-35-O126",
-  "nombre": "EP MEJ. RUTA 9 PUNTA ARENAS, R. MAGALLANES Y ANT. CHILENA",
-  "puntaje": 12,
-  "categorias": [
-   "Transporte / movilidad",
-   "Vialidad / transito"
-  ],
-  "org_clave": true,
-  "rescatada_por_organismo": false,
-  "bip": "",
-  "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
-  "unidad": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
-  "region": "Región de Magallanes y de la Antártica",
-  "tipo": "O1",
-  "monto": "",
-  "fecha_cierre": "2026-09-22T10:30",
-  "fecha_publicacion": "2026-07-31",
-  "descripcion": "Evaluar y desarrollar alternativas de mejoramiento de la conexión vial de la Ruta 9 en la ciudad de Punta Arenas, mediante análisis técnicos, económicos, ambientales y sociales, con el fin de fortalecer la conectividad, la seguridad vial y la movilidad urbana.",
-  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5048-35-O126",
-  "estado": "Adjudicada",
-  "codigo_estado": 8,
-  "fecha_adjudicacion": "2026-12-03T12:39",
-  "fecha_apertura_tecnica": "2026-09-22T11:00",
-  "n_oferentes": 9,
-  "url_acta": "http://www.mercadopublico.cl/Procurement/Modules/RFB/StepsProcessAward/PreviewAwardAct.aspx?qs=32VcOUZFugtyn7KewmCTKoenzRfugzk8w3b3EPhL+6s=",
-  "adjudicatarios": [
-   "SOLUTIVA CONSULTORES LIMITADA"
-  ],
-  "adjudicacion_items": [
-   {
-    "proveedor": "SOLUTIVA CONSULTORES LIMITADA",
-    "cantidad": 1.0,
-    "monto_unitario": 595000000.0,
-    "unidad": "Unidad"
-   }
-  ],
-  "moneda": "CLP",
-  "primera_vez": "2026-07-31",
-  "repuesta": "2026-11-01",
-  "fase": "posterior",
-  "fuente": "Mercado Publico",
-  "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-17T15:00",
+  "fecha_visita": null
  },
  {
   "codigo": "619284-8-LE26",
@@ -240,7 +241,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-09-14T23:59",
+  "fecha_visita": null
  },
  {
   "codigo": "577290-3-LP26",
@@ -275,7 +278,9 @@
   "nivel": "sin_determinar",
   "adjudicacion_items": [],
   "moneda": "CLP",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-07T23:59",
+  "fecha_visita": null
  },
  {
   "codigo": "632-11-LE26",
@@ -319,7 +324,9 @@
    }
   ],
   "moneda": "CLP",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-16T12:00",
+  "fecha_visita": null
  },
  {
   "codigo": "577290-6-LP26",
@@ -354,7 +361,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-15T23:59",
+  "fecha_visita": null
  },
  {
   "codigo": "5048-74-O126",
@@ -374,9 +383,11 @@
   "monto": "",
   "fecha_cierre": "2027-01-27T10:30",
   "fecha_publicacion": "2026-11-30",
+  "fecha_consultas": "2026-12-30T15:00",
+  "fecha_visita": null,
   "descripcion": "Mejoramiento integral de la Ruta 160 entre San Pedro de la Paz y Coronel, orientado a optimizar la conectividad, movilidad y seguridad vial de uno de los principales corredores de transporte del Gran Concepción.",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5048-74-O126",
-  "estado_desde": "2026-12-23",
+  "estado_desde": "2026-12-24",
   "estado": "Publicada",
   "codigo_estado": 5,
   "fecha_adjudicacion": "2027-08-11T15:24",
@@ -409,9 +420,11 @@
   "monto": "",
   "fecha_cierre": "2027-02-02T10:30",
   "fecha_publicacion": "2026-12-11",
+  "fecha_consultas": "2027-01-07T17:00",
+  "fecha_visita": null,
   "descripcion": "Ingeniería de detalle y actualización de diseños para mejorar la conectividad, seguridad vial y transporte público en ruta 150.",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5048-95-O126",
-  "estado_desde": "2026-12-23",
+  "estado_desde": "2026-12-24",
   "estado": "Publicada",
   "codigo_estado": 5,
   "fecha_adjudicacion": "2027-06-30T19:12",
@@ -444,9 +457,11 @@
   "monto": "",
   "fecha_cierre": "2027-02-03T09:30",
   "fecha_publicacion": "2026-12-11",
+  "fecha_consultas": "2027-01-07T17:00",
+  "fecha_visita": null,
   "descripcion": "Desarrollar el diseño de las obras para la ampliación de la Ruta 154, con el objetivo de mejorar la conectividad, movilidad y seguridad vial del Gran Concepción, mediante el aumento de capacidad y la optimización de este importante corredor vial metropolitano.",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5048-94-O126",
-  "estado_desde": "2026-12-23",
+  "estado_desde": "2026-12-24",
   "estado": "Publicada",
   "codigo_estado": 5,
   "fecha_adjudicacion": "2027-12-30T20:00",
@@ -504,7 +519,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-02T12:00",
+  "fecha_visita": null
  },
  {
   "codigo": "5048-27-O126",
@@ -526,8 +543,6 @@
   "fecha_publicacion": "2026-07-27",
   "descripcion": "El objetivo del presente estudio es desarrollar la prefactibilidad y anteproyecto de un nuevo puente sobre el río Biobío en el eje Alessandri y sus conexiones asociadas, mejorando la conectividad vial entre las comunas del Gran Concepción.",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5048-27-O126",
-  "seguido_manual": true,
-  "nota_seguimiento": "Seguimiento",
   "estado": "Adjudicada",
   "codigo_estado": 8,
   "fecha_adjudicacion": "2026-11-19T16:45",
@@ -550,7 +565,9 @@
   "primera_vez": "2026-11-01",
   "fuente": "Mercado Publico",
   "nivel": "prefactibilidad",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-08-12T17:00",
+  "fecha_visita": null
  },
  {
   "codigo": "926-13-LE26",
@@ -594,7 +611,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-09-09T23:59",
+  "fecha_visita": null
  },
  {
   "codigo": "926-11-LP26",
@@ -638,7 +657,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-09-02T23:59",
+  "fecha_visita": null
  },
  {
   "codigo": "2667-78-LR26",
@@ -683,7 +704,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-09-08T12:00",
+  "fecha_visita": null
  },
  {
   "codigo": "712307-76-LE26",
@@ -718,7 +741,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-06T15:00",
+  "fecha_visita": null
  },
  {
   "codigo": "577290-4-LP26",
@@ -752,7 +777,9 @@
   "nivel": "sin_determinar",
   "adjudicacion_items": [],
   "moneda": "CLP",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-09T23:59",
+  "fecha_visita": null
  },
  {
   "codigo": "926-14-LR26",
@@ -786,7 +813,9 @@
   "nivel": "sin_determinar",
   "adjudicacion_items": [],
   "moneda": "CLP",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-07T23:59",
+  "fecha_visita": null
  },
  {
   "codigo": "5048-55-O126",
@@ -820,7 +849,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "prefactibilidad",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-14T17:00",
+  "fecha_visita": null
  },
  {
   "codigo": "5048-54-O126",
@@ -854,7 +885,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "prefactibilidad",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-09T18:00",
+  "fecha_visita": null
  },
  {
   "codigo": "577290-2-LP26",
@@ -888,7 +921,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-09-23T23:59",
+  "fecha_visita": null
  },
  {
   "codigo": "2713-190-LP26",
@@ -923,7 +958,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-19T15:01",
+  "fecha_visita": null
  },
  {
   "codigo": "926-15-LR26",
@@ -957,7 +994,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-21T23:59",
+  "fecha_visita": null
  },
  {
   "codigo": "577290-5-LP26",
@@ -991,7 +1030,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-27T23:59",
+  "fecha_visita": null
  },
  {
   "codigo": "577290-8-LP26",
@@ -1010,9 +1051,11 @@
   "monto": "87.000.000 CLP",
   "fecha_cierre": "2026-12-28T15:01",
   "fecha_publicacion": "2026-12-16",
+  "fecha_consultas": "2026-12-18T23:59",
+  "fecha_visita": null,
   "descripcion": "La Subsecretaría de Transportes llama a participar en esta licitación a personas naturales y jurídicas, chilenas o extranjeras, con el objeto de adquirir las licencias de software Toad o equivalentes, Adobe o equivalentes, Devexpress o equivalentes y PowerDesigner o equivalentes, para la División de Transporte Público Regional.",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=577290-8-LP26",
-  "estado_desde": "2026-12-23",
+  "estado_desde": "2026-12-24",
   "estado": "Publicada",
   "codigo_estado": 5,
   "fecha_adjudicacion": "2027-01-27T23:59",
@@ -1044,9 +1087,11 @@
   "monto": "",
   "fecha_cierre": "2027-01-21T15:00",
   "fecha_publicacion": "2026-10-05",
+  "fecha_consultas": "2026-12-18T23:59",
+  "fecha_visita": null,
   "descripcion": "El desarrollo de dichos estudios indicará los mejoramientos, complementos y obras nuevas que se requieran implementar para la materialización del proyecto de teleférico, para lo cual es necesario desarrollar una serie de estudios base referidos a Ingeniería, Demanda y Evaluación Social, Expropiaciones, Urbano - Territorial con Participación Ciudadana, Asuntos Indígenas, Ambiental, Modelo de Negocio y Jurídico",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2216-28-O126",
-  "estado_desde": "2026-12-23",
+  "estado_desde": "2026-12-24",
   "estado": "Publicada",
   "codigo_estado": 5,
   "fecha_adjudicacion": "2027-04-29T17:26",
@@ -1102,7 +1147,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-16T21:00",
+  "fecha_visita": null
  },
  {
   "codigo": "3894-57-LE26",
@@ -1137,7 +1184,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-29T16:30",
+  "fecha_visita": null
  },
  {
   "codigo": "644-6-LP26",
@@ -1180,7 +1229,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-27T13:37",
+  "fecha_visita": null
  },
  {
   "codigo": "644-7-LP26",
@@ -1223,7 +1274,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-03T15:56",
+  "fecha_visita": null
  },
  {
   "codigo": "644-8-LP26",
@@ -1266,7 +1319,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-03T15:42",
+  "fecha_visita": null
  },
  {
   "codigo": "644-10-LE26",
@@ -1309,7 +1364,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-14T20:00",
+  "fecha_visita": null
  },
  {
   "codigo": "613-9-LR26",
@@ -1343,7 +1400,9 @@
   "nivel": "sin_determinar",
   "adjudicacion_items": [],
   "moneda": "CLP",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-09T12:00",
+  "fecha_visita": null
  },
  {
   "codigo": "658-8-LP26",
@@ -1386,7 +1445,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-18T21:00",
+  "fecha_visita": null
  },
  {
   "codigo": "613-10-LR26",
@@ -1420,7 +1481,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-17T12:00",
+  "fecha_visita": null
  },
  {
   "codigo": "658-6-LP26",
@@ -1454,7 +1517,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-22T21:00",
+  "fecha_visita": null
  },
  {
   "codigo": "658-7-LP26",
@@ -1488,7 +1553,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-22T20:00",
+  "fecha_visita": null
  },
  {
   "codigo": "926-12-LR26",
@@ -1532,7 +1599,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-09-08T23:59",
+  "fecha_visita": null
  },
  {
   "codigo": "2713-186-LE26",
@@ -1568,7 +1637,9 @@
   "nivel": "sin_determinar",
   "adjudicacion_items": [],
   "moneda": "CLP",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-12T15:30",
+  "fecha_visita": null
  },
  {
   "codigo": "3755-6-LP26",
@@ -1611,7 +1682,9 @@
    }
   ],
   "moneda": "CLP",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-09T23:59",
+  "fecha_visita": null
  },
  {
   "codigo": "5895-24-O126",
@@ -1645,7 +1718,9 @@
   "nivel": "ingenieria",
   "adjudicacion_items": [],
   "moneda": "CLP",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-14T23:59",
+  "fecha_visita": null
  },
  {
   "codigo": "5048-24-O126",
@@ -1679,7 +1754,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-01T18:00",
+  "fecha_visita": null
  },
  {
   "codigo": "2261-32-O126",
@@ -1713,7 +1790,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-20T23:59",
+  "fecha_visita": null
  },
  {
   "codigo": "640-8-LE26",
@@ -1756,7 +1835,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-02T15:00",
+  "fecha_visita": null
  },
  {
   "codigo": "640-9-LE26",
@@ -1799,7 +1880,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-02T15:00",
+  "fecha_visita": null
  },
  {
   "codigo": "5783-31-LE26",
@@ -1843,7 +1926,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "ingenieria",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-10T15:00",
+  "fecha_visita": null
  },
  {
   "codigo": "2916-6-LE26",
@@ -1877,7 +1962,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-30T23:59",
+  "fecha_visita": null
  },
  {
   "codigo": "2216-21-O126",
@@ -1911,7 +1998,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-10T23:59",
+  "fecha_visita": null
  },
  {
   "codigo": "1369-21-O126",
@@ -1930,9 +2019,11 @@
   "monto": "",
   "fecha_cierre": "2027-01-11T18:00",
   "fecha_publicacion": "2026-11-30",
+  "fecha_consultas": "2026-12-18T16:00",
+  "fecha_visita": null,
   "descripcion": "El presente estudio tiene como propósito desarrollar el proyecto de mejoramiento de la Ruta B-165, en una longitud aproximada de 83 kilómetros. La consultoría deberá abordar integralmente las distintas disciplinas técnicas requeridas, tales como diseño geométrico, drenaje, saneamiento, seguridad vial, entre otras especialidades. El objetivo es definir y proyectar las soluciones técnicas necesarias que permitan mejorar el nivel de servicio y el estándar funcional de la ruta, conforme a los lineamientos establecidos según las bases de licitación y en estricto cumplimiento de las disposiciones y directrices técnicas de finidas por la Dirección de Vialidad, en su calidad de mandante.",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1369-21-O126",
-  "estado_desde": "2026-12-23",
+  "estado_desde": "2026-12-24",
   "estado": "Publicada",
   "codigo_estado": 5,
   "fecha_adjudicacion": "2027-03-31T18:00",
@@ -1988,7 +2079,9 @@
    }
   ],
   "moneda": "USD",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-14T09:00",
+  "fecha_visita": null
  },
  {
   "codigo": "2794-39-LP26",
@@ -2007,9 +2100,11 @@
   "monto": "",
   "fecha_cierre": "2027-01-12T14:00",
   "fecha_publicacion": "2026-12-23",
+  "fecha_consultas": "2026-12-28T10:00",
+  "fecha_visita": null,
   "descripcion": "Estudio de Transporte y Movilidad Urbana,Comuna de Los Andes",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2794-39-LP26",
-  "estado_desde": "2026-12-23",
+  "estado_desde": "2026-12-24",
   "estado": "Publicada",
   "codigo_estado": 5,
   "fecha_adjudicacion": "2027-02-05T17:00",
@@ -2041,9 +2136,11 @@
   "monto": "365.130.000 CLP",
   "fecha_cierre": "2027-01-19T15:30",
   "fecha_publicacion": "2026-12-17",
+  "fecha_consultas": "2027-01-04T15:00",
+  "fecha_visita": null,
   "descripcion": "SERVICIOS DE CONSULTORÍA DEL ESTUDIO “ANÁLISIS ESTRATEGIA INTEGRAL DE TRANSPORTE PÚBLICO RURAL RMS” CÓDIGO BIP 40078698-0",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1261-43-LR26",
-  "estado_desde": "2026-12-23",
+  "estado_desde": "2026-12-24",
   "estado": "Publicada",
   "codigo_estado": 5,
   "fecha_adjudicacion": "2027-05-19T15:40",
@@ -2089,7 +2186,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "ingenieria",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-07-27T14:00",
+  "fecha_visita": null
  },
  {
   "codigo": "5268-17-O126",
@@ -2122,7 +2221,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-07-29T23:59",
+  "fecha_visita": null
  },
  {
   "codigo": "1068829-19-O126",
@@ -2155,7 +2256,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "ingenieria",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-08-19T23:59",
+  "fecha_visita": null
  },
  {
   "codigo": "5283-10-O126",
@@ -2188,7 +2291,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-08-26T23:59",
+  "fecha_visita": null
  },
  {
   "codigo": "1068829-20-O126",
@@ -2221,7 +2326,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "ingenieria",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-08-24T23:59",
+  "fecha_visita": null
  },
  {
   "codigo": "5048-38-O126",
@@ -2263,7 +2370,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-08-24T17:00",
+  "fecha_visita": null
  },
  {
   "codigo": "5895-17-O126",
@@ -2296,7 +2405,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "ingenieria",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-08-31T23:59",
+  "fecha_visita": null
  },
  {
   "codigo": "2387-79-LE26",
@@ -2340,7 +2451,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-09-18T23:59",
+  "fecha_visita": null
  },
  {
   "codigo": "5895-21-O126",
@@ -2382,7 +2495,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "ingenieria",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-09-03T23:59",
+  "fecha_visita": null
  },
  {
   "codigo": "3847-41-LE26",
@@ -2426,7 +2541,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-09-14T17:00",
+  "fecha_visita": null
  },
  {
   "codigo": "2216-22-O126",
@@ -2459,7 +2576,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-08-27T23:59",
+  "fecha_visita": null
  },
  {
   "codigo": "5048-41-O126",
@@ -2501,7 +2620,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-09-09T17:00",
+  "fecha_visita": null
  },
  {
   "codigo": "5048-42-O126",
@@ -2543,7 +2664,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-09-21T17:00",
+  "fecha_visita": null
  },
  {
   "codigo": "5048-46-O126",
@@ -2585,7 +2708,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "ingenieria",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-09-23T17:00",
+  "fecha_visita": null
  },
  {
   "codigo": "2408-49-LR26",
@@ -2629,7 +2754,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-09-24T12:00",
+  "fecha_visita": null
  },
  {
   "codigo": "2699-36-LE26",
@@ -2663,7 +2790,9 @@
   "nivel": "sin_determinar",
   "adjudicacion_items": [],
   "moneda": "CLP",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-14T16:00",
+  "fecha_visita": null
  },
  {
   "codigo": "5048-44-O126",
@@ -2704,7 +2833,9 @@
    }
   ],
   "moneda": "CLP",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-09-21T17:00",
+  "fecha_visita": null
  },
  {
   "codigo": "3755-4-LP26",
@@ -2736,7 +2867,9 @@
   "nivel": "sin_determinar",
   "adjudicacion_items": [],
   "moneda": "CLP",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-01T23:59",
+  "fecha_visita": null
  },
  {
   "codigo": "5048-52-O126",
@@ -2768,7 +2901,9 @@
   "nivel": "sin_determinar",
   "adjudicacion_items": [],
   "moneda": "CLP",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-02T17:00",
+  "fecha_visita": null
  },
  {
   "codigo": "2898-15-LE26",
@@ -2802,7 +2937,9 @@
   "nivel": "sin_determinar",
   "adjudicacion_items": [],
   "moneda": "CLP",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-15T18:00",
+  "fecha_visita": null
  },
  {
   "codigo": "1070997-1-LE26",
@@ -2843,7 +2980,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-24T13:00",
+  "fecha_visita": null
  },
  {
   "codigo": "3755-5-LP26",
@@ -2875,7 +3014,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-09T23:59",
+  "fecha_visita": null
  },
  {
   "codigo": "2262-11-O126",
@@ -2907,7 +3048,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "ingenieria",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-09-28T14:00",
+  "fecha_visita": null
  },
  {
   "codigo": "4031-19-LE26",
@@ -2950,7 +3093,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-26T13:00",
+  "fecha_visita": null
  },
  {
   "codigo": "1213301-16-LE26",
@@ -2984,7 +3129,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-29T14:00",
+  "fecha_visita": null
  },
  {
   "codigo": "1736-124-LE26",
@@ -3027,7 +3174,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-02T17:30",
+  "fecha_visita": null
  },
  {
   "codigo": "5048-66-O126",
@@ -3059,7 +3208,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-22T17:00",
+  "fecha_visita": null
  },
  {
   "codigo": "642-38-L126",
@@ -3091,7 +3242,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-25T13:30",
+  "fecha_visita": null
  },
  {
   "codigo": "3729-82-LE26",
@@ -3125,7 +3278,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-05T12:00",
+  "fecha_visita": null
  },
  {
   "codigo": "3775-35-LP26",
@@ -3159,7 +3314,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-26T15:30",
+  "fecha_visita": null
  },
  {
   "codigo": "5048-59-O126",
@@ -3191,7 +3348,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-20T17:00",
+  "fecha_visita": null
  },
  {
   "codigo": "3706-48-LE26",
@@ -3225,7 +3384,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-09T15:00",
+  "fecha_visita": null
  },
  {
   "codigo": "2661-43-LP26",
@@ -3259,7 +3420,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-31T12:00",
+  "fecha_visita": null
  },
  {
   "codigo": "3908-51-LE26",
@@ -3302,7 +3465,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-16T12:00",
+  "fecha_visita": null
  },
  {
   "codigo": "660-18-LE26",
@@ -3343,7 +3508,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-16T12:00",
+  "fecha_visita": null
  },
  {
   "codigo": "660-19-LE26",
@@ -3384,7 +3551,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-17T12:00",
+  "fecha_visita": null
  },
  {
   "codigo": "48-49-LE26",
@@ -3416,7 +3585,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-17T12:00",
+  "fecha_visita": null
  },
  {
   "codigo": "3595-42-LE26",
@@ -3450,7 +3621,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-24T17:00",
+  "fecha_visita": null
  },
  {
   "codigo": "2916-5-LE26",
@@ -3482,7 +3655,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-11T23:59",
+  "fecha_visita": null
  },
  {
   "codigo": "48-56-LP26",
@@ -3514,7 +3689,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-20T12:00",
+  "fecha_visita": null
  },
  {
   "codigo": "2490-116-LP26",
@@ -3548,7 +3725,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-23T11:00",
+  "fecha_visita": null
  },
  {
   "codigo": "4134-54-LE26",
@@ -3582,7 +3761,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-12-02T13:04",
+  "fecha_visita": null
  },
  {
   "codigo": "761984-30-LP26",
@@ -3616,7 +3797,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-26T13:00",
+  "fecha_visita": null
  },
  {
   "codigo": "2600-33-LE26",
@@ -3650,7 +3833,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-12-09T15:30",
+  "fecha_visita": null
  },
  {
   "codigo": "2693-48-LP26",
@@ -3684,7 +3869,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-27T17:30",
+  "fecha_visita": null
  },
  {
   "codigo": "733913-20-LE26",
@@ -3703,9 +3890,11 @@
   "monto": "40.000.000 CLP",
   "fecha_cierre": "2026-12-24T11:55",
   "fecha_publicacion": "2026-12-14",
+  "fecha_consultas": "2026-12-20T15:11",
+  "fecha_visita": null,
   "descripcion": "1.\tLa necesidad de actualizar el Plan de Desarrollo Comunal de la Comuna de El Monte, periodo 2026-2032.",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=733913-20-LE26",
-  "estado_desde": "2026-12-23",
+  "estado_desde": "2026-12-24",
   "estado": "Publicada",
   "codigo_estado": 5,
   "fecha_adjudicacion": "2027-03-24T15:33",
@@ -3737,9 +3926,11 @@
   "monto": "30.000.000 CLP",
   "fecha_cierre": "2026-12-28T15:01",
   "fecha_publicacion": "2026-12-16",
+  "fecha_consultas": "2026-12-21T10:00",
+  "fecha_visita": null,
   "descripcion": "SEGUNDO LLAMADO ACTUALIZACIÓN DE PLADECO 2027-2032, COMUNA DE MACHALÍ",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3181-51-LE26",
-  "estado_desde": "2026-12-23",
+  "estado_desde": "2026-12-24",
   "estado": "Publicada",
   "codigo_estado": 5,
   "fecha_adjudicacion": "2027-01-22T19:00",
@@ -3769,9 +3960,11 @@
   "monto": "80.000.000 CLP",
   "fecha_cierre": "2026-12-28T15:10",
   "fecha_publicacion": "2026-11-26",
+  "fecha_consultas": "2026-12-03T12:00",
+  "fecha_visita": null,
   "descripcion": "Contratar el estudio de “Consultoría para la actualización de la zonificación climática nacional, en contexto cambio climático orientada al desarrollo de criterios técnicos y propuestas normativas para la elaboración de la reglamentación de baja o nula demanda térmica”, con el propósito de desarrollar los antecedentes técnicos, diagnósticos climáticos y propuestas de ajustes normativos.",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=587-36-LP26",
-  "estado_desde": "2026-12-23",
+  "estado_desde": "2026-12-24",
   "estado": "Publicada",
   "codigo_estado": 5,
   "fecha_adjudicacion": "2027-02-09T16:00",
@@ -3801,9 +3994,11 @@
   "monto": "85.800.000 CLP",
   "fecha_cierre": "2026-12-29T10:00",
   "fecha_publicacion": "2026-12-18",
+  "fecha_consultas": "2026-12-22T12:00",
+  "fecha_visita": null,
   "descripcion": "Contratación de Servicios de Asistencia Técnica para la Elaboración y Entrega de Productos Técnicos Verificables destinados al Diagnóstico, Fiscalización Documental, Verificación de Avance y Postventa de Proyectos Habitacionales de los Programas DS01, DS10, DS19 y DS49",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=712307-96-LP26",
-  "estado_desde": "2026-12-23",
+  "estado_desde": "2026-12-24",
   "estado": "Publicada",
   "codigo_estado": 5,
   "fecha_adjudicacion": "2027-01-15T18:00",
@@ -3833,9 +4028,11 @@
   "monto": "90.677.899 CLP",
   "fecha_cierre": "2026-12-30T12:00",
   "fecha_publicacion": "2026-12-09",
+  "fecha_consultas": "2026-12-17T15:00",
+  "fecha_visita": null,
   "descripcion": "contratación de servicios de consultoría para la elaboración, ingreso, tramitación y obtención de resolución de calificación ambiental favorable de una declaración de impacto ambiental para el megaproyecto habitacional Chumay, comuna de Traiguén, región de La Araucanía",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=712307-98-LP26",
-  "estado_desde": "2026-12-23",
+  "estado_desde": "2026-12-24",
   "estado": "Publicada",
   "codigo_estado": 5,
   "fecha_adjudicacion": "2027-01-20T15:10",
@@ -3865,9 +4062,11 @@
   "monto": "5.000.000 CLP",
   "fecha_cierre": "2027-01-04T15:29",
   "fecha_publicacion": "2026-12-16",
+  "fecha_consultas": "2026-12-19T12:00",
+  "fecha_visita": null,
   "descripcion": "Estudios preliminares mecánica de suelos, Jardines de Doñihue, Doñihue",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=642-41-L126",
-  "estado_desde": "2026-12-23",
+  "estado_desde": "2026-12-24",
   "estado": "Publicada",
   "codigo_estado": 5,
   "fecha_adjudicacion": "2027-01-14T16:00",
@@ -3897,9 +4096,11 @@
   "monto": "",
   "fecha_cierre": "2027-01-07T10:30",
   "fecha_publicacion": "2026-11-30",
+  "fecha_consultas": "2026-12-15T18:00",
+  "fecha_visita": null,
   "descripcion": "El presente estudio básico es caracterizar, analizar y diagnosticar la conectividad de la red vial nacional asociada a las áreas protegidas definidas por el Servicio de Biodiversidad y Áreas Protegidas",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5048-75-O126",
-  "estado_desde": "2026-12-23",
+  "estado_desde": "2026-12-24",
   "estado": "Publicada",
   "codigo_estado": 5,
   "fecha_adjudicacion": "2027-12-31T15:00",
@@ -3910,6 +4111,40 @@
   "adjudicacion_items": [],
   "moneda": "CLP",
   "primera_vez": "2026-12-01",
+  "fase": "activa",
+  "fuente": "Mercado Publico",
+  "nivel": "sin_determinar"
+ },
+ {
+  "codigo": "712307-106-LE26",
+  "nombre": "Diseño Alcantarillado domiciliario Tucapel Temuco",
+  "puntaje": 4,
+  "categorias": [],
+  "org_clave": true,
+  "rescatada_por_organismo": false,
+  "bip": "",
+  "organismo": "SERVICIO DE VIVIENDA Y URBANIZACION IX REGION",
+  "unidad": "Licitaciones y Costos",
+  "region": "Región de la Araucanía ",
+  "tipo": "LE",
+  "monto": "",
+  "fecha_cierre": "2027-01-08T12:00",
+  "fecha_publicacion": "2026-12-24",
+  "fecha_consultas": "2027-01-04T10:00",
+  "fecha_visita": null,
+  "descripcion": "DISEÑO DE INSTALACIONES DOMICILIARIAS DE ALCANTARILLADO SECTOR TUCAPEL, TEMUCO",
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=712307-106-LE26",
+  "estado_desde": "2026-12-24",
+  "estado": "Publicada",
+  "codigo_estado": 5,
+  "fecha_adjudicacion": "2027-02-08T16:00",
+  "fecha_apertura_tecnica": "2027-01-08T12:00",
+  "n_oferentes": null,
+  "url_acta": "",
+  "adjudicatarios": [],
+  "adjudicacion_items": [],
+  "moneda": "CLP",
+  "primera_vez": "2026-12-24",
   "fase": "activa",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar"
@@ -3931,9 +4166,11 @@
   "monto": "20.000.000 CLP",
   "fecha_cierre": "2027-01-08T12:00",
   "fecha_publicacion": "2026-12-23",
+  "fecha_consultas": "2026-12-30T15:00",
+  "fecha_visita": null,
   "descripcion": "La Ilustre Municipalidad de Quillón requiere contratar el “Servicio de Consultoría para la Confección del Plan de Desarrollo Turístico”, cuyo objetivo es disponer de un instrumento de planificación estratégica que oriente el desarrollo turístico sustentable de la comuna, considerando sus características territoriales, patrimonio natural y cultural, oferta turística y potencialidades de desarrollo.\r\nEl servicio deberá contemplar un diagnóstico de la situación turística comunal, instancias de participación de actores públicos, privados y comunitarios, y la definición de objetivos, lineamientos estratégicos y un plan de acción con iniciativas priorizadas, plazos, responsables e indicadores de seguimiento, en concordancia con los instrumentos de planificación comunal vigentes.\r\nLa consultoría deberá ejecutarse conforme a los alcances, metodología, productos, plazos y demás condiciones establ",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1213301-21-LE26",
-  "estado_desde": "2026-12-23",
+  "estado_desde": "2026-12-24",
   "estado": "Publicada",
   "codigo_estado": 5,
   "fecha_adjudicacion": "2027-01-22T16:30",
@@ -3965,9 +4202,11 @@
   "monto": "",
   "fecha_cierre": "2027-01-13T16:00",
   "fecha_publicacion": "2026-12-21",
+  "fecha_consultas": "2027-01-04T15:52",
+  "fecha_visita": null,
   "descripcion": "La Municipalidad de Pencahue llama a Licitación Pública para contratar los servicios de una persona natural o jurídica, individualmente o mediante una Unión Temporal de Proveedores, que cuente con la capacidad técnica y profesional necesaria para desarrollar la consultoría denominada “ACTUALIZACIÓN DEL PLADECO 2027-2034 Y ELABORACIÓN DEL PLAN DE ACCIÓN COMUNAL DE CAMBIO CLIMÁTICO DE LA COMUNA DE PENCAHUE”, conforme a los requerimientos establecidos en las presentes Bases Administrativas, los Términos de Referencia Técnicos y sus respectivos anexos, de acuerdo con las disposiciones de la Ley N.º 19.886 y su Reglamento, aprobado mediante Decreto Supremo N.º 661, de 2024, del Ministerio de Hacienda.",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3559-28-LE26",
-  "estado_desde": "2026-12-23",
+  "estado_desde": "2026-12-24",
   "estado": "Publicada",
   "codigo_estado": 5,
   "fecha_adjudicacion": "2027-02-24T16:30",
@@ -3997,9 +4236,11 @@
   "monto": "",
   "fecha_cierre": "2027-01-14T10:00",
   "fecha_publicacion": "2026-11-30",
+  "fecha_consultas": "2026-12-23T17:00",
+  "fecha_visita": null,
   "descripcion": "Estudio para diagnosticar, evaluar y definir las zonas donde se permite adelantar y las zonas donde debe existir una prohibición o restricción de adelantamiento, específicamente en vías bidireccionales, con el fin de establecer  la señalización horizontal y vertical reglamentaria a ejecutar.",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5048-88-O126",
-  "estado_desde": "2026-12-23",
+  "estado_desde": "2026-12-24",
   "estado": "Publicada",
   "codigo_estado": 5,
   "fecha_adjudicacion": "2027-05-30T15:03",
@@ -4029,9 +4270,11 @@
   "monto": "",
   "fecha_cierre": "2027-03-01T15:05",
   "fecha_publicacion": "2026-11-11",
+  "fecha_consultas": "2026-11-26T15:05",
+  "fecha_visita": null,
   "descripcion": "“DISEÑO Y ESTUDIO DE IMPACTO AMBIENTAL PROYECTO CONEXIÓN VIAL: CIRCUNVALACIÓN SUR TRAMO ORIENTE”",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5751-35-I226",
-  "estado_desde": "2026-12-23",
+  "estado_desde": "2026-12-24",
   "estado": "Publicada",
   "codigo_estado": 5,
   "fecha_adjudicacion": "2027-04-30T18:00",
@@ -4079,7 +4322,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-09-08T13:00",
+  "fecha_visita": null
  },
  {
   "codigo": "889473-52-LE26",
@@ -4114,7 +4359,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-09-21T12:00",
+  "fecha_visita": null
  },
  {
   "codigo": "633-59-L126",
@@ -4158,7 +4405,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-09-24T16:00",
+  "fecha_visita": null
  },
  {
   "codigo": "4127-50-LE26",
@@ -4202,7 +4451,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-09-28T16:00",
+  "fecha_visita": null
  },
  {
   "codigo": "2467-105-L126",
@@ -4246,7 +4497,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-05T15:21",
+  "fecha_visita": null
  },
  {
   "codigo": "1810-5-L126",
@@ -4290,7 +4543,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-09-29T16:01",
+  "fecha_visita": null
  },
  {
   "codigo": "730566-25-LR26",
@@ -4334,7 +4589,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-09-23T18:00",
+  "fecha_visita": null
  },
  {
   "codigo": "1049-78-LE26",
@@ -4378,7 +4635,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-06T16:00",
+  "fecha_visita": null
  },
  {
   "codigo": "2772-26-L126",
@@ -4399,8 +4658,6 @@
   "fecha_publicacion": "2026-10-13",
   "descripcion": "El presente estudio tiene por objetivo determinar técnicamente la velocidad máxima de circulación que resulte adecuada para el tramo de Calle 8 Oriente, en una extensión aproximada de tres 3 kms, comprendidos entre el cruce con calle Wilhelm Schaub y el cruce con Santa Sofía 8 Oriente, en la comuna de Chiguayante. \r\nEl estudio deberá entregar los antecedentes técnicos necesarios para que la Municipalidad pueda evaluar y, cuando corresponda, implementar la velocidad máxima propuesta, considerando las condiciones de operación y seguridad vial existentes en el tramo.",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2772-26-L126",
-  "seguido_manual": true,
-  "nota_seguimiento": "Seguimiento",
   "estado": "Adjudicada",
   "codigo_estado": 8,
   "fecha_adjudicacion": "2026-11-17T17:07",
@@ -4423,7 +4680,9 @@
    }
   ],
   "moneda": "CLP",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-16T09:00",
+  "fecha_visita": null
  },
  {
   "codigo": "3445-11-LE26",
@@ -4466,7 +4725,9 @@
    }
   ],
   "moneda": "CLP",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-12T19:59",
+  "fecha_visita": null
  },
  {
   "codigo": "1593-28-LE26",
@@ -4500,7 +4761,9 @@
   "nivel": "sin_determinar",
   "adjudicacion_items": [],
   "moneda": "CLP",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-22T12:00",
+  "fecha_visita": null
  },
  {
   "codigo": "879-19-L126",
@@ -4543,7 +4806,9 @@
    }
   ],
   "moneda": "CLP",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-26T17:00",
+  "fecha_visita": null
  },
  {
   "codigo": "1057500-83-LE26",
@@ -4586,7 +4851,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-29T10:00",
+  "fecha_visita": null
  },
  {
   "codigo": "2982-60-L126",
@@ -4629,7 +4896,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-10-30T17:03",
+  "fecha_visita": null
  },
  {
   "codigo": "599-43-LE26",
@@ -4672,7 +4941,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-02T19:14",
+  "fecha_visita": null
  },
  {
   "codigo": "1447929-7-L126",
@@ -4715,7 +4986,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-09T12:00",
+  "fecha_visita": null
  },
  {
   "codigo": "1062018-34-LP26",
@@ -4758,7 +5031,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-12T19:40",
+  "fecha_visita": null
  },
  {
   "codigo": "1561172-3-L126",
@@ -4801,7 +5076,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-12T16:13",
+  "fecha_visita": null
  },
  {
   "codigo": "742475-7-L126",
@@ -4844,7 +5121,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-22T15:00",
+  "fecha_visita": null
  },
  {
   "codigo": "5300-68-L126",
@@ -4887,7 +5166,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-25T18:00",
+  "fecha_visita": null
  },
  {
   "codigo": "748-12-L126",
@@ -4930,7 +5211,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-20T15:00",
+  "fecha_visita": null
  },
  {
   "codigo": "1593-30-CO26",
@@ -4964,7 +5247,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-26T18:01",
+  "fecha_visita": null
  },
  {
   "codigo": "630-31-CO26",
@@ -4998,7 +5283,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-11-19T20:00",
+  "fecha_visita": null
  },
  {
   "codigo": "742-13-LE26",
@@ -5032,7 +5319,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-12-09T18:00",
+  "fecha_visita": null
  },
  {
   "codigo": "746-13-L126",
@@ -5075,7 +5364,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-12-10T16:01",
+  "fecha_visita": null
  },
  {
   "codigo": "2490-117-LP26",
@@ -5109,7 +5400,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-12-02T10:00",
+  "fecha_visita": null
  },
  {
   "codigo": "3506-121-LE26",
@@ -5143,41 +5436,9 @@
   "fase": "posterior",
   "fuente": "Mercado Publico",
   "nivel": "sin_determinar",
-  "estado_desde": "2026-12-23"
- },
- {
-  "codigo": "975-73-LR26",
-  "nombre": "SERV. ACTUALIZACION ESTUDIOS FAUNA EM. LA PUNILLA",
-  "puntaje": 3,
-  "categorias": [
-   "Datos / SIG / encuestas"
-  ],
-  "org_clave": false,
-  "rescatada_por_organismo": false,
-  "bip": "",
-  "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
-  "unidad": "Dirección de Obras Hidráulicas - MOP",
-  "region": "Región Metropolitana de Santiago",
-  "tipo": "LR",
-  "monto": "559.528.208 CLP",
-  "fecha_cierre": "2027-01-22T15:00",
-  "fecha_publicacion": "2026-12-23",
-  "descripcion": "La DOH, requiere contratar el servicio denominado ACTUALIZACIÓN DE LA LÍNEA DE BASE Y ESTUDIOS ESPECÍFICOS DE FAUNA TERRESTRE DEL PROYECTO EMBALSE NUEVA LA PUNILLA, REGIÓN DE ÑUBLE. Este servicio, se efectuará a través de Licitación Pública, de acuerdo con lo establecido en las BA, BT, Formularios, Respuestas a las preguntas, Aclaraciones yo Modificaciones, si las hubiere",
-  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=975-73-LR26",
   "estado_desde": "2026-12-23",
-  "estado": "Publicada",
-  "codigo_estado": 5,
-  "fecha_adjudicacion": "2027-03-02T11:07",
-  "fecha_apertura_tecnica": "2027-01-22T15:01",
-  "n_oferentes": null,
-  "url_acta": "",
-  "adjudicatarios": [],
-  "adjudicacion_items": [],
-  "moneda": "CLP",
-  "primera_vez": "2026-12-23",
-  "fase": "activa",
-  "fuente": "Mercado Publico",
-  "nivel": "sin_determinar"
+  "fecha_consultas": "2026-12-14T16:30",
+  "fecha_visita": null
  },
  {
   "codigo": "1415862-26-B226",
@@ -5196,12 +5457,50 @@
   "monto": "120.350.000 CLP",
   "fecha_cierre": "2027-01-22T15:00",
   "fecha_publicacion": "2026-12-23",
+  "fecha_consultas": "2027-01-04T15:00",
+  "fecha_visita": null,
   "descripcion": "Se requiere contratar: Plan de telefonía móvil para 187 líneas, planes de bancha ancha móvil para 150 dispositivos y potabilidad numérica para las 187 líneas telefónicas. Conforme a las bases técnicas de la Resolución Exenta N°1219-2026",
   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1415862-26-B226",
-  "estado_desde": "2026-12-23",
+  "estado_desde": "2026-12-24",
   "estado": "Publicada",
   "codigo_estado": 5,
   "fecha_adjudicacion": "2027-02-26T19:00",
+  "fecha_apertura_tecnica": "2027-01-22T15:01",
+  "n_oferentes": null,
+  "url_acta": "",
+  "adjudicatarios": [],
+  "adjudicacion_items": [],
+  "moneda": "CLP",
+  "primera_vez": "2026-12-23",
+  "fase": "activa",
+  "fuente": "Mercado Publico",
+  "nivel": "sin_determinar"
+ },
+ {
+  "codigo": "975-73-LR26",
+  "nombre": "SERV. ACTUALIZACION ESTUDIOS FAUNA EM. LA PUNILLA",
+  "puntaje": 3,
+  "categorias": [
+   "Datos / SIG / encuestas"
+  ],
+  "org_clave": false,
+  "rescatada_por_organismo": false,
+  "bip": "",
+  "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+  "unidad": "Dirección de Obras Hidráulicas - MOP",
+  "region": "Región Metropolitana de Santiago",
+  "tipo": "LR",
+  "monto": "559.528.208 CLP",
+  "fecha_cierre": "2027-01-22T15:00",
+  "fecha_publicacion": "2026-12-23",
+  "fecha_consultas": "2026-12-31T11:30",
+  "fecha_visita": null,
+  "descripcion": "La DOH, requiere contratar el servicio denominado ACTUALIZACIÓN DE LA LÍNEA DE BASE Y ESTUDIOS ESPECÍFICOS DE FAUNA TERRESTRE DEL PROYECTO EMBALSE NUEVA LA PUNILLA, REGIÓN DE ÑUBLE. Este servicio, se efectuará a través de Licitación Pública, de acuerdo con lo establecido en las BA, BT, Formularios, Respuestas a las preguntas, Aclaraciones yo Modificaciones, si las hubiere",
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=975-73-LR26",
+  "estado_desde": "2026-12-24",
+  "estado": "Publicada",
+  "codigo_estado": 5,
+  "fecha_adjudicacion": "2027-03-02T11:07",
   "fecha_apertura_tecnica": "2027-01-22T15:01",
   "n_oferentes": null,
   "url_acta": "",

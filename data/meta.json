@@ -1,53 +1,61 @@
 {
- "actualizado": "2026-12-24T03:09:18+00:00",
- "total_activas": 3822,
- "candidatas": 386,
+ "actualizado": "2026-12-24T13:43:18+00:00",
+ "total_activas": 3797,
+ "candidatas": 390,
  "corte": {
-  "candidatas_totales": 393,
-  "candidatas_organismo_clave": 84,
+  "candidatas_totales": 399,
+  "candidatas_organismo_clave": 88,
   "candidatas_linea_prioritaria": 2,
-  "candidatas_fuera_del_tope": 7,
+  "candidatas_fuera_del_tope": 9,
   "puntaje_de_corte": 0,
-  "empatadas_en_el_corte": 143,
+  "empatadas_en_el_corte": 142,
   "organismos_que_mas_pierden": [
    {
-    "prefijo": "3947",
+    "prefijo": "1697",
     "fuera": 1
    },
    {
-    "prefijo": "762",
-    "fuera": 1
-   },
-   {
-    "prefijo": "1488587",
-    "fuera": 1
-   },
-   {
-    "prefijo": "1404452",
-    "fuera": 1
-   },
-   {
-    "prefijo": "609",
-    "fuera": 1
-   },
-   {
-    "prefijo": "2719",
+    "prefijo": "3764",
     "fuera": 1
    },
    {
     "prefijo": "1057536",
     "fuera": 1
+   },
+   {
+    "prefijo": "1049",
+    "fuera": 1
+   },
+   {
+    "prefijo": "2405",
+    "fuera": 1
+   },
+   {
+    "prefijo": "2423",
+    "fuera": 1
+   },
+   {
+    "prefijo": "1070620",
+    "fuera": 1
+   },
+   {
+    "prefijo": "4170",
+    "fuera": 1
+   },
+   {
+    "prefijo": "1028897",
+    "fuera": 1
    }
   ]
  },
- "resultados": 139,
- "activas_vigentes": 22,
- "en_seguimiento": 117,
+ "resultados": 140,
+ "activas_vigentes": 24,
+ "en_seguimiento": 116,
  "seguidos_manual": 2,
- "adjudicadas": 55,
+ "adjudicadas": 54,
  "retencion_dias": 92,
- "archivadas": 79,
- "adjudicadas_archivo": 57,
+ "archivadas": 80,
+ "adjudicadas_archivo": 58,
  "proveedores_no_publicados": {
   "Persona natural": 11,
   "Proveedor no publicado": 4,
@@ -67,9 +75,9 @@
   "seguimiento_manual": 0,
   "reposicion": 0
  },
- "bytes_resultados": 215519,
- "bytes_archivo": 124742,
- "clave": 77,
+ "bytes_resultados": 225415,
+ "bytes_archivo": 126449,
+ "clave": 78,
  "rescatadas_por_organismo": 15,
  "modo_ticket": "personal",
  "regiones": [
@@ -104,11 +112,11 @@
  ],
  "por_categoria": {
   "Espacio publico / PIEP": 4,
-  "Planificacion urbana / IPT": 40,
-  "Transporte / movilidad": 25,
+  "Planificacion urbana / IPT": 41,
+  "Transporte / movilidad": 24,
   "Vialidad / transito": 19,
   "Anteproyecto vial": 2,
-  "Prefactibilidad vial": 4,
+  "Prefactibilidad vial": 5,
   "Demanda / EOD / aforos": 1,
   "Datos / SIG / encuestas": 27,
   "Concesiones / logistica": 6,
@@ -116,15 +124,15 @@
  },
  "por_nivel": {
   "sin_determinar": 122,
-  "prefactibilidad": 4,
+  "prefactibilidad": 5,
   "ingenieria": 12,
   "anteproyecto": 1
  },
  "fuentes": {
   "Mercado Publico": {
    "estado": "ok",
-   "ultima_lectura_buena": "2026-12-24T03:09:18+00:00",
-   "avisos_leidos": 3822,
+   "ultima_lectura_buena": "2026-12-24T13:43:18+00:00",
+   "avisos_leidos": 3797,
    "seguimiento_post_cierre": true
   }
  }

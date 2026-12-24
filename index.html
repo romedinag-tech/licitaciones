@@ -33,7 +33,7 @@ main.m{padding-block:18px 50px;min-height:60vh}
 #lista{padding:14px 0 4px}.lc{display:flex;gap:10px 14px;align-items:center;flex-wrap:wrap;padding:0 18px 12px}.seg{display:inline-flex;border:1px solid var(--bor);border-radius:9px;overflow:hidden;flex-wrap:wrap}.seg button{border:0;background:none;min-height:38px;padding:5px 13px}.seg button+button{border-left:1px solid var(--fil)}.seg [aria-pressed=true]{background:var(--marca2);color:#fff;font-weight:700}
 .ley{margin-left:auto;font-size:13px;color:var(--sec);display:flex;gap:12px;align-items:center}.ley i{display:inline-block;width:12px;height:8px;border-radius:2px;margin-right:5px}
 .f,.fh{display:grid;grid-template-columns:88px minmax(200px,1fr) 128px 104px 168px 52px 164px;gap:14px;padding:11px 18px;align-items:start}.api .f,.api .fh{grid-template-columns:78px minmax(200px,1fr) 150px 240px 164px}
-.fh{padding-block:7px;font-size:13px;color:var(--sec);border-block:1px solid var(--fil)}.gr{display:flex;gap:10px;align-items:baseline;padding:14px 18px 6px;font-size:15px;scroll-margin-top:130px}.gr b{color:var(--k)}
+.fh{padding-block:7px;font-size:13px;color:var(--sec);border-block:1px solid var(--fil)}.gr{display:flex;gap:10px;align-items:baseline;padding:14px 18px 6px;font-size:15px;scroll-margin-top:130px}.gr b{color:var(--k)}.nada{padding:4px 18px 14px}
 .f{border-bottom:1px solid var(--fil);cursor:pointer;position:relative}.f:hover{background:var(--hun)}.f.on{background:var(--hun);box-shadow:inset 4px 0 var(--marca2)}.f .d b{font-size:20px;line-height:1.1;color:var(--k);display:block;letter-spacing:-.02em}.f .d small,.f small{color:var(--sec)}
 .f .n a{font-weight:700;text-decoration:none;line-height:1.3;overflow-wrap:anywhere}.f .n a:hover{text-decoration:underline}.f .n small{display:block;margin-top:2px}.f .v{font-variant-numeric:tabular-nums}.f .v b{display:block;font-weight:700}
 .et{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}.et span{font-size:13px;padding:1px 8px;border-radius:6px;background:var(--hun);color:var(--tinta)}.et .no{background:var(--impF);font-weight:700;border:1px solid var(--imp)}.et .oj{background:var(--prioF);color:var(--prio)}.f.on .et span,.f:hover .et span:not(.no):not(.oj){background:var(--tarj)}
@@ -111,6 +111,11 @@ const activa=x=>(x.fase||'activa')!=='posterior';
 const vigentes=()=>DATA.filter(x=>activa(x)&&!esDesc(x));
 const terminadas=()=>DATA.filter(x=>!activa(x)).concat(ARCH).filter(x=>!esDesc(x));
 const cerro=x=>{const d=fd(x.fecha_cierre);return !!d&&d<new Date();};
+// Mis prioridades, en dos grupos: por preparar oferta (p) y en seguimiento (s). Las de seguimiento propio entran sólo en tu PC.
+const propia=x=>LOCAL&&!!x.seguido_manual, gp=x=>activa(x)&&!cerro(x)?'p':'s';
+const enPrio=x=>!esDesc(x)&&(esPrio(x.codigo)||propia(x)&&gp(x)==='s');
+const marcadas=g=>PRIO.filter(c=>{const x=busca(c);return x&&!esDesc(x)&&gp(x)===g;});   // códigos con bandera del grupo, en su orden
+const GP={p:['Por preparar oferta','siguen en licitación','Ninguna por preparar'],s:['En seguimiento','ya cerraron','Ninguna en seguimiento']};
 const ale=x=>(IDX[x.codigo]||{}).alertas||[];
 const grupo=x=>cerro(x)?'c':ale(x).length?'i':(dias(x.fecha_cierre)??99)<=7?'u':'t';
 const GR={t:['Con tiempo para preparar','cierran en 8 días o más'],u:['Cierran en 7 días o menos','para decidir hoy'],i:['Con impedimento','leído en las bases; siguen a la vista'],c:['Ya cerraron','pasan a Resultados con la próxima corrida']};
@@ -166,7 +171,7 @@ function etiquetas(x){
   if(f&&f.posteriores)e.push('<span class="oj">Documentos nuevos después de la lectura</span>');
   if(NIV[x.nivel])e.push(`<span>${NIV[x.nivel]}</span>`); else if((x.categorias||[]).includes('Semaforizacion'))e.push('<span title="Sólo las bases aclaran el nivel.">Nivel sin determinar</span>');
   if(x.rescatada_por_organismo)e.push('<span title="El filtro por palabras no la reconoce como estudio. Está porque la licita una institución clave: revísala antes de descartarla.">Entró por la institución</span>');
-  if(x.seguido_manual)e.push(`<span>${esc(x.nota_seguimiento||'En seguimiento')}</span>`);
+  if(propia(x))e.push(`<span>${esc(x.nota_seguimiento||'En seguimiento')}</span>`);
   return e.length?`<div class="et">${e.join('')}</div>`:'';
 }
 
@@ -181,7 +186,7 @@ function botones(x){
 function fila(x){
   const g=grupo(x),n=dias(x.fecha_cierre),m=monto(x),p=plazo(x),fin=!activa(x),car=((FIC[x.codigo]||{}).cargos||{}).lista;
   const d=fin?`<b style="font-size:15px">${esc(estado(x))}</b><small>${fecha(x.fecha_cierre)}</small>`:g==='c'?`<b>Cerró</b><small>${fecha(x.fecha_cierre,1)}</small>`:`<b>${n===null?'—':n===0?'Hoy':n===1?'1 día':n+' días'}</b><small>${fecha(x.fecha_cierre,1)}</small>`;
-  const rk=MODO==='prio'?`<div class="rk"><b>N.º ${PRIO.indexOf(x.codigo)+1}</b><button data-a="sube" data-c="${esc(x.codigo)}" aria-label="Subir">▲</button><button data-a="baja" data-c="${esc(x.codigo)}" aria-label="Bajar">▼</button></div>`:'';
+  const rk=MODO==='prio'&&esPrio(x.codigo)?`<div class="rk"><b>N.º ${marcadas(gp(x)).indexOf(x.codigo)+1}</b><button data-a="sube" data-c="${esc(x.codigo)}" aria-label="Subir">▲</button><button data-a="baja" data-c="${esc(x.codigo)}" aria-label="Bajar">▼</button></div>`:'';
   const v=`<div class="v" data-l="Presupuesto" title="${esc(m.l)}"><b>${esc(m.t)}</b>${m.n?`<small>${esc(m.n)}</small>`:''}${m.t==='No publicado'&&x.bip&&x.bip!=='0'?`<small>BIP ${esc(x.bip)}</small>`:''}</div>`;
   const r=sinBases()?v+`<div class="p" data-l="Categorías"><small>${esc((x.categorias||[]).join(', ')||'Sin categoría')}</small></div>`
     :v+`<div class="v" data-l="Plazo" title="${esc(p.l)}">${esc(p.t)}</div><div class="p" data-l="Lo que más pesa">${tira(x)}</div><div class="v ca">${car?(car.length||'—'):'—'}</div>`;
@@ -190,15 +195,16 @@ function fila(x){
 const orden=L=>[...L].sort((a,b)=>$('#ord').value==='score'?b.puntaje-a.puntaje||String(a.fecha_cierre||'9').localeCompare(b.fecha_cierre||'9'):String(a.fecha_cierre||'9').localeCompare(b.fecha_cierre||'9'));
 function decidir(){
   const V=vigentes().filter(pasa),n=g=>V.filter(x=>grupo(x)===g).length;
-  let L=MODO==='prio'?todas().filter(x=>esPrio(x.codigo)&&!esDesc(x)&&pasa(x)).sort((a,b)=>PRIO.indexOf(a.codigo)-PRIO.indexOf(b.codigo)):orden(MODO==='pend'?V.filter(x=>!esPrio(x.codigo)):V);
-  const nP=todas().filter(x=>esPrio(x.codigo)&&!esDesc(x)).length;
+  const lugar=x=>esPrio(x.codigo)?PRIO.indexOf(x.codigo):1e9,M=todas().filter(enPrio);
+  const L=MODO==='prio'?M.filter(pasa).sort((a,b)=>gp(a).localeCompare(gp(b))||lugar(a)-lugar(b)||String(a.fecha_cierre||'9').localeCompare(b.fecha_cierre||'9')):orden(MODO==='pend'?V.filter(x=>!esPrio(x.codigo)):V);
   const cif=(g,t)=>`<button class="k-${g}" data-g="${g}"><b>${n(g)}</b><span>${t}</span></button>`;
-  const cuerpo=!L.length?`<div class="vac"><h3>${MODO==='prio'?'Aún no marcas prioridades':'Ninguna licitación en esta lista'}</h3><p>${MODO==='prio'?'Márcalas con la bandera de cada fila; aquí se ordenan.':nFil()||$('#q').value?'Ninguna cumple los filtros.':'Ya decidiste todas las vigentes.'}</p>${nFil()||$('#q').value?'<button class="bot" data-a="limpia">Limpiar filtros</button>':''}</div>`
-    :MODO==='prio'?L.map(fila).join(''):['t','u','i','c'].map(g=>{const S=L.filter(x=>grupo(x)===g);return S.length?`<div class="gr k-${g}" id="g-${g}"><b>${GR[g][0]} · ${S.length}</b><span class="nt">${GR[g][1]}</span></div>`+S.map(fila).join(''):'';}).join('');
   if(!angosto()&&L.length&&!L.some(x=>x.codigo===SEL))SEL=(MODO==='prio'?L[0]:L.find(x=>grupo(x)==='t')||L.find(x=>grupo(x)==='u')||L[0]).codigo;
+  const cuerpo=!L.length?`<div class="vac"><h3>${MODO==='prio'?'Aún no marcas prioridades':'Ninguna licitación en esta lista'}</h3><p>${MODO==='prio'?'Márcalas con la bandera de cada fila; aquí se ordenan.':nFil()||$('#q').value?'Ninguna cumple los filtros.':'Ya decidiste todas las vigentes.'}</p>${nFil()||$('#q').value?'<button class="bot" data-a="limpia">Limpiar filtros</button>':''}</div>`
+    :MODO==='prio'?['p','s'].map(g=>{const S=L.filter(x=>gp(x)===g);return `<div class="gr k-${g==='p'?'t':'s'}" id="g-${g}"><b>${GP[g][0]} · ${S.length}</b><span class="nt">${GP[g][1]}</span></div>`+(S.map(fila).join('')||`<p class="nt nada">${GP[g][2]}${M.some(x=>gp(x)===g)?' con estos filtros':''}.</p>`);}).join('')
+    :['t','u','i','c'].map(g=>{const S=L.filter(x=>grupo(x)===g);return S.length?`<div class="gr k-${g}" id="g-${g}"><b>${GR[g][0]} · ${S.length}</b><span class="nt">${GR[g][1]}</span></div>`+S.map(fila).join(''):'';}).join('');
   const sb=sinBases();
   $('#vista').innerHTML=`<section class="c" id="hoy"><div class="cif">${cif('u','cierran en 7 días o menos')}${cif('t','con tiempo para preparar')}${sb?'':cif('i','con impedimento')}</div><div id="lin" aria-label="Línea de cierres"></div></section>
-  <div id="dos"${L.length?'':' class="sin"'}><section class="c${sb?' api':''}" id="lista"><div class="lc"><div class="seg" role="group" aria-label="Qué mostrar">${[['pend','Por decidir',V.filter(x=>!esPrio(x.codigo)).length],['prio','Mis prioridades',nP],['todo','Todas',V.length]].map(([k,t,c])=>`<button data-m="${k}" aria-pressed="${MODO===k}">${t} · ${c}</button>`).join('')}</div>${sb?'':'<span class="ley"><span><i style="background:var(--precio)"></i>precio</span><span><i style="background:var(--tie)"></i>lo que más pesa</span><span><i style="background:var(--resto)"></i>lo demás</span></span>'}</div>
+  <div id="dos"${L.length?'':' class="sin"'}><section class="c${sb?' api':''}" id="lista"><div class="lc"><div class="seg" role="group" aria-label="Qué mostrar">${[['pend','Por decidir',V.filter(x=>!esPrio(x.codigo)).length],['prio','Mis prioridades',M.length],['todo','Todas',V.length]].map(([k,t,c])=>`<button data-m="${k}" aria-pressed="${MODO===k}">${t} · ${c}</button>`).join('')}</div>${sb?'':'<span class="ley"><span><i style="background:var(--precio)"></i>precio</span><span><i style="background:var(--tie)"></i>lo que más pesa</span><span><i style="background:var(--resto)"></i>lo demás</span></span>'}</div>
   <div class="fh">${(sb?['Cierra en','Licitación','Monto estimado','Categorías','']:['Cierra en','Licitación','Presupuesto','Plazo','Evaluación','Cargos','']).map(t=>`<span>${t}</span>`).join('')}</div>${cuerpo}</section>${L.length?'<aside class="c" id="det" aria-label="Detalle"></aside>':''}</div>`;
   linea(V); if(L.length)lado();
 }
@@ -274,7 +280,7 @@ function resultados(){
   const T=terminadas().filter(pasa),E=cuenta(T.map(estado)),A=T.filter(x=>estado(x)==='Adjudicada'),of=A.map(x=>x.n_oferentes).filter(n=>n!=null).sort((a,b)=>a-b);
   const me=of.length?(of[(of.length-1)>>1]+of[of.length>>1])/2:null,G=cuenta(A.flatMap(x=>[...new Set(x.adjudicatarios||[])])),emp=G.filter(([k])=>!ROT.includes(k)).slice(0,7),rot=G.filter(([k])=>ROT.includes(k)),org=cuenta(T.map(x=>x.organismo||'—')).slice(0,7);
   const br=(L,f=k=>k)=>L.map(([k,n])=>`<button class="br" data-b="${esc(k)}" title="Ver las de ${esc(k)}"><span>${esc(f(k))}</span><b>${n}</b><i style="width:${n/L[0][1]*100}%"></i></button>`).join('')||'<p class="nt">Sin datos con estos filtros.</p>';
-  const H=[...Array(10)].map((_,i)=>of.filter(n=>i<9?n===i+1:n>=10).length),mx=Math.max(1,...H),mias=DATA.concat(ARCH).filter(x=>x.seguido_manual&&!esDesc(x));
+  const H=[...Array(10)].map((_,i)=>of.filter(n=>i<9?n===i+1:n>=10).length),mx=Math.max(1,...H),mias=todas().filter(x=>propia(x)&&!esDesc(x));
   const ven=T.filter(vencida).length;let L=T.filter(x=>!ESTADO||(ESTADO==='~arch'?!!x.archivada||ARCH.includes(x):ESTADO==='~ven'?vencida(x):estado(x)===ESTADO)).sort((a,b)=>String(b.fecha_cierre||'').localeCompare(a.fecha_cierre||''));
   const b=(k,n,t)=>`<button data-e="${esc(k)}" aria-pressed="${ESTADO===k}"><b>${n}</b>${esc(t)}</button>`;
   $('#vista').innerHTML=`<section class="c"><h2>Estado de las licitaciones cerradas</h2><div id="est">${b('',T.length,'Todas')}${E.map(([k,n])=>b(k,n,k)).join('')}${ven?b('~ven',ven,'pasaron su adjudicación estimada'):''}${b('~arch',T.filter(x=>ARCH.includes(x)).length,'en el archivo')}</div></section>
@@ -296,8 +302,8 @@ function fuera(){
 
 // ---------- acciones ----------
 let tT;function toast(t,f){const b=$('#toast');b.innerHTML=`<span>${esc(t)}</span>${f?'<button>Deshacer</button>':''}`;b.hidden=false;if(f)b.querySelector('button').onclick=()=>{b.hidden=true;f();};clearTimeout(tT);tT=setTimeout(()=>b.hidden=true,6000);}
-function prio(c){const i=PRIO.indexOf(c),antes=[...PRIO];i>=0?PRIO.splice(i,1):PRIO.push(c);guardaPrio();pinta();toast(i>=0?'Salió de Mis prioridades':'Quedó en Mis prioridades',()=>{PRIO=antes;guardaPrio();pinta();});}
-function mueve(c,d){const L=PRIO.filter(k=>{const x=busca(k);return x&&!esDesc(x);}),i=L.indexOf(c),j=i+d;if(i<0||j<0||j>=L.length)return;const a=PRIO.indexOf(c),b=PRIO.indexOf(L[j]);[PRIO[a],PRIO[b]]=[PRIO[b],PRIO[a]];guardaPrio();pinta();const f=$(`[data-a="${d<0?'sube':'baja'}"][data-c="${CSS.escape(c)}"]`);if(f)f.focus();}
+function prio(c){const i=PRIO.indexOf(c),antes=[...PRIO];i>=0?PRIO.splice(i,1):PRIO.push(c);guardaPrio();pinta();toast(i>=0?(enPrio(busca(c)||{})?'Sin prioridad; sigue en seguimiento propio':'Salió de Mis prioridades'):'Quedó en Mis prioridades',()=>{PRIO=antes;guardaPrio();pinta();});}
+function mueve(c,d){const x=busca(c);if(!x)return;const L=marcadas(gp(x)),i=L.indexOf(c),j=i+d;if(i<0||j<0||j>=L.length)return;const a=PRIO.indexOf(c),b=PRIO.indexOf(L[j]);[PRIO[a],PRIO[b]]=[PRIO[b],PRIO[a]];guardaPrio();pinta();const f=$(`[data-a="${d<0?'sube':'baja'}"][data-c="${CSS.escape(c)}"]`);if(f)f.focus();}
 function descarta(c,v,calla){
   return fetch('/descartar?codigo='+encodeURIComponent(c)+'&valor='+(v?1:0),{method:'POST'}).then(r=>{if(!r.ok)throw 0;
     const antes=[...PRIO];if(v){DESC[c]=new Date().toLocaleDateString('sv-SE');PRIO=PRIO.filter(k=>k!==c);guardaPrio();CMP=CMP.filter(k=>k!==c);if(SEL===c)SEL=null;}else delete DESC[c];
@@ -347,7 +353,7 @@ async function carga(){
   // Los demás pueden faltar: su ausencia no impide ver lo vigente. Las fichas y los descartes sólo existen en tu PC.
   [ARCH,META,NOM,IDX,DESC]=await Promise.all([lee('data/archivo.json',[]),lee('data/meta.json',{}),lee('data/no_mostradas.json',null),lee('data/fichas/_index.json',{}),LOCAL?lee('data/descartadas.json',{}):{}]);
   FIC={};opciones();avisos();pinta();
-  const C=DATA.filter(x=>activa(x)||esPrio(x.codigo)).map(x=>x.codigo).filter(c=>IDX[c]);if(C.length){await Promise.all(C.map(ficha));pinta();}
+  const C=todas().filter(x=>activa(x)||enPrio(x)).map(x=>x.codigo).filter(c=>IDX[c]);if(C.length){await Promise.all(C.map(ficha));pinta();}
 }
 function tema(t,g){document.documentElement.dataset.theme=t;$('#tema').textContent=t==='dark'?'Tema claro':'Tema oscuro';if(g)try{localStorage.setItem('radar_tema',t)}catch(e){}}
 tema((()=>{try{return localStorage.getItem('radar_tema')}catch(e){}})()||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'));
