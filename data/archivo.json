@@ -1809,6 +1809,51 @@
   "nivel": "sin_determinar"
  },
  {
+  "codigo": "5048-38-O126",
+  "nombre": "EP CONST P FRONT OLLAGÜE. RUTA 21 CH. SECTOR: CHIU CHIU-ESTACIÓN SAN PEDRO",
+  "puntaje": 4,
+  "categorias": [],
+  "org_clave": true,
+  "rescatada_por_organismo": false,
+  "bip": "",
+  "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+  "unidad": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
+  "region": "Región de Antofagasta ",
+  "tipo": "O1",
+  "monto": "",
+  "fecha_cierre": "2026-09-22T11:30",
+  "fecha_publicacion": "2026-07-31",
+  "descripcion": "El presente estudio tiene por objeto evaluar la factibilidad de un nuevo emplazamiento para la ruta 21 CH entre Chiu Chiu y Estación San Pedro, considerando criterios técnicos, económicos, ambientales, territoriales y sociales.",
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5048-38-O126",
+  "estado": "Adjudicada",
+  "codigo_estado": 8,
+  "fecha_adjudicacion": "2026-12-10T15:25",
+  "fecha_apertura_tecnica": "2026-09-22T12:00",
+  "n_oferentes": 7,
+  "url_acta": "http://www.mercadopublico.cl/Procurement/Modules/RFB/StepsProcessAward/PreviewAwardAct.aspx?qs=BYWM3Cmb2QCmjPMwhDynIRXGg2vpmthluiWYhRn4v8M=",
+  "adjudicatarios": [
+   "INGEROP CHILE S.A"
+  ],
+  "adjudicacion_items": [
+   {
+    "proveedor": "INGEROP CHILE S.A",
+    "cantidad": 1.0,
+    "monto_unitario": 847469519.0,
+    "unidad": "Unidad"
+   }
+  ],
+  "moneda": "CLP",
+  "primera_vez": "2026-07-31",
+  "repuesta": "2026-11-01",
+  "fase": "posterior",
+  "fuente": "Mercado Publico",
+  "nivel": "sin_determinar",
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-08-24T17:00",
+  "fecha_visita": null,
+  "archivada": "2026-12-24"
+ },
+ {
   "codigo": "5048-8-O126",
   "nombre": "EI CONST. PUENTE HUMIRE Y MEJ. PUENTE COCHIZA REGION ARICA Y PARINACOTA ",
   "puntaje": 4,

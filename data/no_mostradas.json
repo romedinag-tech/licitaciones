@@ -33,6 +33,14 @@
    "nombre": "SUM. 212M3 MEZCLA ASFÁLTICA CAMINO ROL N-368 DRVÑ"
   },
   {
+   "codigo": "2262-25-O126",
+   "nombre": "AIF LA CANDELARIA "
+  },
+  {
+   "codigo": "5048-95-O126",
+   "nombre": "EST. INGENIERÍA AMPLIACIÓN RUTA 150 CONCEPCIÓN-PENCO, R. BIOBÍO."
+  },
+  {
    "codigo": "4809-77-LP26",
    "nombre": "SERV. DE MANT. Y REP. CAMIONES MULTIMARCA"
   },
@@ -217,6 +225,12 @@
    "razon": "obra/no-estudio"
   },
   {
+   "codigo": "5750-17-LE26",
+   "nombre": "Adquisición de terminales de abatimiento para barreras prefabricadas",
+   "organismo": "Dirección de Vialidad - XV Región - Dirección Regional",
+   "razon": "obra/no-estudio"
+  },
+  {
    "codigo": "2216-34-O126",
    "nombre": "AIF Ruta 57 Santiago Colina Los andes ",
    "organismo": "MOP Dirección General de Concesiones",
@@ -319,6 +333,12 @@
    "razon": "obra/no-estudio"
   },
   {
+   "codigo": "712307-102-LR26",
+   "nombre": "Fiscalización Técnica de Obras DS 49 “Comité El Sueño de Vivir Megaproyecto La Hacienda Portal Bello Renacer Kutralhue",
+   "organismo": "Licitaciones y Costos",
+   "razon": "obra/no-estudio"
+  },
+  {
    "codigo": "1004-82-LP26",
    "nombre": "SUMINISTRO DE EMULSIONES ASFALTICAS RUTA X-687",
    "organismo": "Dirección de Vialidad - XI Región - Provincia de Coyhaique",
@@ -388,12 +408,6 @@
    "codigo": "589713-23-O126",
    "nombre": "CONSERVACIÓN GLOBAL MIXTA NSPU, MAGALLANES, IV ETAPA, 3ER LLAMADO",
    "organismo": "Dirección de Vialidad - XII Región - Lic de Obras",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "2262-25-O126",
-   "nombre": "AIF LA CANDELARIA ",
-   "organismo": "Dirección de Vialidad - VI Región - Licitación de Obras",
    "razon": "obra/no-estudio"
   },
   {
