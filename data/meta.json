@@ -1,61 +1,57 @@
 {
- "actualizado": "2026-12-24T18:38:46+00:00",
- "total_activas": 3784,
- "candidatas": 392,
+ "actualizado": "2026-12-25T18:40:18+00:00",
+ "total_activas": 3785,
+ "candidatas": 393,
  "corte": {
   "candidatas_totales": 401,
   "candidatas_organismo_clave": 90,
-  "candidatas_linea_prioritaria": 2,
-  "candidatas_fuera_del_tope": 9,
+  "candidatas_linea_prioritaria": 3,
+  "candidatas_fuera_del_tope": 8,
   "puntaje_de_corte": 0,
-  "empatadas_en_el_corte": 142,
+  "empatadas_en_el_corte": 141,
   "organismos_que_mas_pierden": [
    {
-    "prefijo": "1697",
+    "prefijo": "3177",
     "fuera": 1
    },
    {
-    "prefijo": "3764",
+    "prefijo": "439",
     "fuera": 1
    },
    {
-    "prefijo": "1057536",
+    "prefijo": "589713",
     "fuera": 1
    },
    {
-    "prefijo": "1049",
+    "prefijo": "735949",
     "fuera": 1
    },
    {
-    "prefijo": "2405",
+    "prefijo": "2799",
     "fuera": 1
    },
    {
-    "prefijo": "2423",
+    "prefijo": "1028871",
     "fuera": 1
    },
    {
-    "prefijo": "1070620",
+    "prefijo": "1072229",
     "fuera": 1
    },
    {
-    "prefijo": "4170",
-    "fuera": 1
-   },
-   {
-    "prefijo": "1028897",
+    "prefijo": "966539",
     "fuera": 1
    }
   ]
  },
- "resultados": 141,
+ "resultados": 140,
  "activas_vigentes": 25,
- "en_seguimiento": 116,
+ "en_seguimiento": 115,
  "seguidos_manual": 2,
- "adjudicadas": 53,
+ "adjudicadas": 52,
  "retencion_dias": 92,
- "archivadas": 81,
- "adjudicadas_archivo": 59,
+ "archivadas": 82,
+ "adjudicadas_archivo": 60,
  "proveedores_no_publicados": {
   "Persona natural": 11,
   "Proveedor no publicado": 4,
@@ -70,15 +66,15 @@
  },
  "organismos_sin_leer": [],
  "lecturas_fallidas": {
-  "detalle": 17,
+  "detalle": 18,
   "seguimiento": 0,
   "seguimiento_manual": 0,
   "reposicion": 0
  },
- "bytes_resultados": 226169,
- "bytes_archivo": 128052,
- "clave": 77,
- "rescatadas_por_organismo": 15,
+ "bytes_resultados": 224343,
+ "bytes_archivo": 129793,
+ "clave": 76,
+ "rescatadas_por_organismo": 14,
  "modo_ticket": "personal",
  "regiones": [
   "Región Aysén del General Carlos Ibáñez del Campo",
@@ -113,7 +109,7 @@
  "por_categoria": {
   "Espacio publico / PIEP": 5,
   "Planificacion urbana / IPT": 42,
-  "Transporte / movilidad": 25,
+  "Transporte / movilidad": 24,
   "Vialidad / transito": 19,
   "Anteproyecto vial": 2,
   "Prefactibilidad vial": 5,
@@ -123,7 +119,7 @@
   "Semaforizacion": 2
  },
  "por_nivel": {
-  "sin_determinar": 123,
+  "sin_determinar": 122,
   "prefactibilidad": 5,
   "ingenieria": 12,
   "anteproyecto": 1
@@ -131,8 +127,8 @@
  "fuentes": {
   "Mercado Publico": {
    "estado": "ok",
-   "ultima_lectura_buena": "2026-12-24T18:38:46+00:00",
-   "avisos_leidos": 3784,
+   "ultima_lectura_buena": "2026-12-25T18:40:18+00:00",
+   "avisos_leidos": 3785,
    "seguimiento_post_cierre": true
   }
  }
