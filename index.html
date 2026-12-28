@@ -82,6 +82,18 @@ body.est{--papel:#fff;--tarj:#fff;--hun:#fff;--tinta:#111;--sec:#444;--fil:#bbb;
 .est #cab,.est #bar,.est #aviso,.est #toast,.est footer,.est .pas1,.est .ind,.est .bot,.est .dbot,.est details{display:none!important}
 .est main.m{padding:0}.est .c{border:0;box-shadow:none;padding:0}.est .esh h2{font-size:17pt}.est .est2{display:block;margin-top:6pt}.est .hec{grid-template-columns:repeat(auto-fit,minmax(36mm,1fr))}.est .hec b{font-size:13pt}.est .cui,.est .ale{padding:0 0 0 8px;border-left:3px solid #999;border-radius:0}
 .est .cue section{padding:10pt 0}.est .eh{position:static;break-after:avoid}.est .cue h2,.est .cue h3{break-after:avoid}.est tr,.est li li,.est .pb,.est .hec>div{break-inside:avoid}.est .pb i,.est .hec>div{print-color-adjust:exact;-webkit-print-color-adjust:exact}.est .imp{display:block;margin-top:12pt;font-size:9pt;color:#444}}
+
+.k-o{--k:var(--post)}:root{--post:#3D3A8C}[data-theme=dark]{--post:#B9B4FF}
+.po{display:inline-flex;align-items:center;gap:6px;width:fit-content;max-width:100%;margin:0 0 5px;padding:3px 10px 3px 8px;border-radius:7px;background:var(--post);color:var(--tarj);font-size:13.5px;font-weight:700;line-height:1.35;overflow-wrap:anywhere}.po svg{width:15px;height:15px}.po+a{display:block;width:fit-content}.dh .po{margin:0;max-width:calc(100% - 44px)}.esh .po{margin:0}
+.ppo{grid-column:2/-1;min-width:0;display:grid;gap:8px}.db>.ppo{margin:12px 0 4px}.rs{font-weight:700;margin:0!important}.rs.ga{color:var(--tie)}
+.etp{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 6px;font-size:14px;line-height:1.35}.etp li{flex:1 1 145px;max-width:250px;border-top:4px dotted var(--bor);padding-top:5px}.etp li>*{display:block}.etp .ya{border-top-style:solid;color:var(--sec)}.etp .ya b{font-weight:400}.etp .px{border-top:4px solid var(--post)}.etp .px small{color:var(--post);font-weight:700}.etp .ve{border-top:4px solid var(--urg)}.etp .ve small{color:var(--urg);font-weight:700}
+.nov{display:flex;gap:10px;align-items:flex-start;background:var(--prioF);color:var(--prio);border-left:4px solid var(--precio);border-radius:0 9px 9px 0;padding:9px 12px;font-size:14px}.nov ul{list-style:none;margin:0;padding:0;flex:1;min-width:0;overflow-wrap:anywhere}.nov li{margin:0 0 2px}.nov .bot{min-height:34px;padding:3px 10px;color:var(--tinta);white-space:nowrap}.nov svg{margin-top:1px}#avp{padding-top:12px}
+.lk{border:0;background:none;padding:0;min-height:24px;color:inherit;text-decoration:underline;font-weight:700;text-align:left}.nt .lk{color:var(--enl)}
+.ac .pp[aria-pressed=true]{background:var(--post);border-color:var(--post);color:var(--tarj)}@media(min-width:1541px){.mp .f,.mp .fh{grid-template-columns:88px minmax(200px,1fr) 128px 104px 160px 48px 206px}.api.mp .f,.api.mp .fh{grid-template-columns:78px minmax(200px,1fr) 150px 220px 206px}}
+#mispost .nt{margin:4px 0 10px}.acc{display:flex;gap:6px;justify-content:flex-end}.acc .bot{min-height:34px;padding:2px 10px;white-space:nowrap;font-weight:400}
+#dpo{width:min(460px,94vw);height:fit-content;border-radius:14px;margin:auto}#dpo form{padding:18px 20px;display:grid;gap:12px}#dpo h2{font-size:19px}#dpo fieldset{border:0;margin:0;padding:0;display:grid;gap:4px}#dpo label{display:flex;gap:10px;align-items:center;min-height:44px;padding:5px 10px;border:1px solid var(--fil);border-radius:9px;cursor:pointer}#dpo label:has(:checked){border-color:var(--post);box-shadow:inset 0 0 0 1px var(--post)}#dpo label small{display:block;color:var(--sec)}#dpo [type=radio]{width:18px;height:18px;flex:none;accent-color:var(--post)}#pot{min-height:44px;padding:6px 12px;border:1px solid var(--bor);border-radius:9px;background:var(--papel)}.oc{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:820px){.ppo{grid-column:1/-1}.nov{flex-wrap:wrap}.nov ul{flex-basis:calc(100% - 30px)}.etp li{flex-basis:130px}#mispost td:last-child{grid-column:1/-1}#mispost .acc{justify-content:flex-start}}
+@media print{.est #avp,.est .nov{display:none}.est .po{background:none;color:#111;padding:0;border:0}}
 </style>
 </head>
 <body>
@@ -97,8 +109,9 @@ body.est{--papel:#fff;--tarj:#fff;--hun:#fff;--tinta:#111;--sec:#444;--fil:#bbb;
 <label>Fuente<select id="fue"><option value="">Todas</option></select></label><label>Orden de las vigentes<select id="ord"><option value="cierre">Cierre más próximo</option><option value="score">Relevancia</option></select></label>
 <label class="ch"><input type="checkbox" id="clave">Sólo instituciones clave</label><button class="bot" id="limpia">Limpiar</button></div></div></div>
 <div class="m" id="aviso" role="status"></div>
+<div class="m" id="avp" role="status" hidden></div>
 <main class="m" id="vista"><div class="vac"><p>Cargando…</p></div></main>
-<dialog id="dlg" aria-label="Detalle de la licitación"></dialog><div id="toast" role="status" hidden></div>
+<dialog id="dpo" aria-label="Postulación"></dialog><dialog id="dlg" aria-label="Detalle de la licitación"></dialog><div id="toast" role="status" hidden></div>
 <footer>Datos: <a href="https://api.mercadopublico.cl" target="_blank" rel="noopener">API Mercado Público (ChileCompra)</a> · <span id="act"></span> · <a href="data/resultados.csv">descargar CSV</a> · <a href="data/archivo.csv">CSV del archivo</a></footer>
 <footer class="pie-licencia">© 2026 Rodrigo Medina González · Radar de Licitaciones · Contenido bajo <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license">CC BY-NC 4.0</a> (citar la fuente; uso comercial sólo con autorización) · Código: todos los derechos reservados · Datos de base: sus instituciones de origen.</footer>
 <script>
@@ -117,7 +130,7 @@ const fd=iso=>{const d=new Date(String(iso||'').trim().replace(' ','T').replace(
 const hoy0=()=>{const d=new Date();d.setHours(0,0,0,0);return d;};
 const dias=iso=>{const d=fd(iso);if(!d)return null;const e=new Date(d);e.setHours(0,0,0,0);return Math.round((e-hoy0())/864e5);};
 const fecha=(iso,hora)=>{const d=fd(iso);if(!d)return '—';const a=d.getFullYear()!==new Date().getFullYear()&&!(d>new Date()&&d-new Date()<150*864e5)?' '+d.getFullYear():'';return d.getDate()+' '+MES[d.getMonth()]+a+(hora&&/\d\d:\d\d/.test(iso)?', '+String(iso).slice(11,16):'');};
-const ICO={ver:'<path d="M4 5h16M4 12h16M4 19h10"/>',prio:'<path d="M6 21V4h11l-2 4 2 4H6"/>',no:'<circle cx="12" cy="12" r="8.5"/><path d="m6 6 12 12"/>',cmp:'<path d="M4 5h6v14H4zM14 5h6v14h-6z"/>',x:'<path d="m6 6 12 12M18 6 6 18"/>'};
+const ICO={ver:'<path d="M4 5h16M4 12h16M4 19h10"/>',prio:'<path d="M6 21V4h11l-2 4 2 4H6"/>',no:'<circle cx="12" cy="12" r="8.5"/><path d="m6 6 12 12"/>',cmp:'<path d="M4 5h6v14H4zM14 5h6v14h-6z"/>',x:'<path d="m6 6 12 12M18 6 6 18"/>',post:'<path d="M21 3 3 10.5l7 2.5 2.5 7z"/><path d="m10 13 5-5"/>',nov:'<path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 21h4"/>'};
 const ic=k=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${ICO[k]}</svg>`;
 
 // Prioridades: códigos EN ORDEN. En el sitio, en este navegador (misma llave de siempre). En tu PC manda data/prioridades.json,
@@ -137,18 +150,33 @@ async function leePrio(){
   LEIDA=true;if(PEND||L===null){if(PRIO.length||PEND)guardaPrio();return;}         // no existe, o quedó algo sin guardar
   PRIO=[...new Set(L.map(String))];try{localStorage.setItem(PKEY,JSON.stringify(PRIO))}catch(e){}
 }
-const esPrio=c=>PRIO.includes(c), esDesc=x=>!!DESC[x.codigo];
+const esPrio=c=>PRIO.includes(c), esDesc=x=>!!DESC[x.codigo]&&!post(x);
+// Postulaciones: a qué licitaciones se presentó Rodrigo y con quién. Sólo en tu PC (data/participaciones.json, lo guarda el Panel).
+// Si el archivo no se pudo leer, no se deja marcar: el tablero no sabe qué hay guardado.
+let PART={firmas:{},ofertas:{}},PLEE='',COLAP=Promise.resolve();
+const obj=v=>v&&typeof v==='object'&&!Array.isArray(v)?v:null;
+const ponPart=d=>{if(!obj(d)||d.ofertas!=null&&!obj(d.ofertas)||d.firmas!=null&&!obj(d.firmas))throw 0;PART={firmas:d.firmas||{},ofertas:d.ofertas||{}};PLEE='ok';};
+async function leePart(){await COLAP;try{const r=await fetch('data/participaciones.json?_='+Date.now());if(r.status===404)ponPart({});else if(r.ok)ponPart(await r.json());else throw 0;}catch(e){PLEE='falla';}}
+const post=x=>LOCAL&&x&&Object.hasOwn(PART.ofertas,x.codigo)?PART.ofertas[x.codigo]:null;
+const noved=x=>(post(x)||{}).novedades||[];
+const conQuien=o=>o.con?'Postulamos con '+o.con:'Postulamos directamente';
+const marcaP=x=>{const o=post(x);return o?`<span class="po">${ic('post')}${esc(conQuien(o))}</span>`:'';};
+const resuelta=x=>!!(post(x)||{}).resultado||['Adjudicada','Desierta','Revocada'].includes(estado(x));
+const ganador=x=>(x.adjudicatarios||[]).join(', ');
+// Adjudicada y sin resultado: no se puede saber si ganó, y no se dice que perdió
+const RES={ganada:'Ganada',perdida:'Perdida'}, res=x=>RES[(post(x)||{}).resultado]||estado(x);
+const resTxt=x=>res(x)==='Adjudicada'?'Adjudicada'+(ganador(x)?' a '+ganador(x):''):res(x)+(res(x)==='Perdida'&&ganador(x)?'. Se adjudicó a '+ganador(x):'');
 const todas=()=>DATA.concat(ARCH), busca=c=>todas().find(x=>x.codigo===c);
 const activa=x=>(x.fase||'activa')!=='posterior';
 const vigentes=()=>DATA.filter(x=>activa(x)&&!esDesc(x));
 const terminadas=()=>DATA.filter(x=>!activa(x)).concat(ARCH).filter(x=>!esDesc(x));
 const cerro=x=>{const d=fd(x.fecha_cierre);return !!d&&d<new Date();};
-// Mis prioridades, en dos grupos: por preparar oferta (p) y en seguimiento (s). Las de seguimiento propio entran sólo en tu PC.
-const propia=x=>LOCAL&&!!x.seguido_manual, gp=x=>activa(x)&&!cerro(x)?'p':'s';
-const enPrio=x=>!esDesc(x)&&(esPrio(x.codigo)||propia(x)&&gp(x)==='s');
+// Mis prioridades: por preparar oferta (p), postulaciones en curso (o, sólo en tu PC) y en seguimiento (s). Las de seguimiento propio entran sólo en tu PC.
+const propia=x=>LOCAL&&!!x.seguido_manual, gp=x=>activa(x)&&!cerro(x)?'p':post(x)&&(!resuelta(x)||noved(x).length)?'o':'s';
+const enPrio=x=>!esDesc(x)&&(esPrio(x.codigo)||gp(x)==='o'||propia(x)&&gp(x)==='s');
 const marcadas=g=>PRIO.filter(c=>{const x=busca(c);return x&&!esDesc(x)&&gp(x)===g;});   // códigos con bandera del grupo, en su orden
 const abierto=x=>esPrio(x.codigo)&&!esDesc(x)&&gp(x)==='p';            // tiene su espacio propio, #estudio/<código>
-const GP={p:['Por preparar oferta','siguen en licitación','Ninguna por preparar'],s:['En seguimiento','ya cerraron','Ninguna en seguimiento']};
+const GP={p:['Por preparar oferta','siguen en licitación','Ninguna por preparar'],o:['Postulaciones en curso','esperan el resultado o tienen novedades sin leer','Ninguna postulación en curso'],s:['En seguimiento','ya cerraron','Ninguna en seguimiento']};
 const ale=x=>(IDX[x.codigo]||{}).alertas||[];
 const grupo=x=>cerro(x)?'c':ale(x).length?'i':(dias(x.fecha_cierre)??99)<=7?'u':'t';
 const GR={t:['Con tiempo para preparar','cierran en 8 días o más'],u:['Cierran en 7 días o menos','para decidir hoy'],i:['Con impedimento','leído en las bases; siguen a la vista'],c:['Ya cerraron','pasan a Resultados con la próxima corrida']};
@@ -204,40 +232,62 @@ function etiquetas(x){
   if(f&&f.posteriores)e.push('<span class="oj">Documentos nuevos después de la lectura</span>');
   if(NIV[x.nivel])e.push(`<span>${NIV[x.nivel]}</span>`); else if((x.categorias||[]).includes('Semaforizacion'))e.push('<span title="Sólo las bases aclaran el nivel.">Nivel sin determinar</span>');
   if(x.rescatada_por_organismo)e.push('<span title="El filtro por palabras no la reconoce como estudio. Está porque la licita una institución clave: revísala antes de descartarla.">Entró por la institución</span>');
-  if(propia(x))e.push(`<span>${esc(x.nota_seguimiento||'En seguimiento')}</span>`);
+  if(propia(x)&&!post(x))e.push(`<span>${esc(x.nota_seguimiento||'En seguimiento')}</span>`);
   return e.length?`<div class="et">${e.join('')}</div>`:'';
 }
+
+// ---------- lo propio de una postulación: etapas, resultado y novedades ----------
+const pasada=iso=>/\d\d:\d\d/.test(iso)?fd(iso)<new Date():dias(iso)<0;
+const cuanto=n=>n===0?'hoy':n===1?'mañana':`en ${n} días`;
+function etapas(x){
+  const e=estado(x),ad=e==='Adjudicada',nula=['Desierta','Revocada'].includes(e),F=[['Cierre',x.fecha_cierre],['Apertura técnica',x.fecha_apertura_tecnica],['Apertura económica',x.fecha_apertura_economica]];
+  if(!nula)F.push([ad?'Adjudicación':'Adjudicación estimada',x.fecha_adjudicacion,1]);
+  const L=[];F.filter(([,f])=>fd(f)).sort((a,b)=>fd(a[1])-fd(b[1])).forEach(([t,f,k])=>{const u=L[L.length-1];if(u&&+fd(u.f)===+fd(f)){u.t.push(t);u.k=u.k||k;}else L.push({t:[t],f,k});});
+  const px=ad||nula?-1:L.findIndex(q=>!pasada(q.f));
+  const H=L.map((q,i)=>{const p=pasada(q.f),v=q.k&&p&&!ad,t=q.t.map((s,j)=>j?s.toLowerCase():s),n=dias(q.f);
+    return `<li class="${v?'ve':i===px?'px':p?'ya':''}"><b>${t.length>1?t.slice(0,-1).join(', ')+' y '+t[t.length-1]:t[0]}</b><span>${fecha(q.f,1)}</span><small>${v?'Venció el plazo estimado':i===px?'Próxima etapa, '+cuanto(n):p?(q.k?'Adjudicada':'Ya pasó'):cuanto(n)}</small></li>`;});
+  if(!nula&&!fd(x.fecha_adjudicacion))H.push(`<li class="${ad?'ya':''}"><b>Adjudicación</b><span>Sin fecha publicada</span></li>`);
+  return `<ol class="etp" aria-label="Etapas de la licitación, según sus fechas programadas">${H.join('')}</ol>`;
+}
+function lasNov(x){
+  const N=noved(x);
+  return N.length?`<div class="nov">${ic('nov')}<ul>${N.map(n=>`<li><b>${fecha(n.fecha)}</b> ${esc(n.texto)}</li>`).join('')}</ul><button class="bot" data-a="leida" data-c="${esc(x.codigo)}">Marcar leída${N.length>1?'s':''}</button></div>`:'';
+}
+const propio=x=>post(x)?`<div class="ppo">${lasNov(x)}${resuelta(x)?`<p class="rs${res(x)==='Ganada'?' ga':''}">${esc(resTxt(x))}</p>`:''}${etapas(x)}</div>`:'';
+const botPost=x=>LOCAL?`<button class="bot" data-a="post" data-c="${esc(x.codigo)}">${post(x)?'Cambiar postulación':'Marcar postulación'}</button>`:'';
 
 // ---------- Decidir ----------
 const sinBases=()=>!Object.keys(IDX).length;
 function botones(x){
   const c=esc(x.codigo),n=esc(x.nombre);
   return `<button data-a="ver" data-c="${c}" title="Ver detalle" aria-label="Ver detalle de ${n}">${ic('ver')}</button><button data-a="prio" data-c="${c}" aria-pressed="${esPrio(x.codigo)}" title="${esPrio(x.codigo)?'Quitar de mis prioridades':'Marcar como prioridad'}" aria-label="Prioridad: ${n}">${ic('prio')}</button>`
-   +(LOCAL?`<button data-a="no" data-c="${c}" aria-pressed="false" title="No me interesa: sale de la lista y sus bases van a la Papelera en la próxima puesta al día" aria-label="No me interesa: ${n}">${ic('no')}</button>`:'')
+   +(LOCAL&&MODO==='prio'?`<button class="pp" data-a="post" data-c="${c}" aria-pressed="${!!post(x)}" title="${post(x)?'Cambiar o quitar la postulación':'Marcar que postulamos'}" aria-label="Postulación: ${n}">${ic('post')}</button>`:'')
+   +(LOCAL&&!post(x)?`<button data-a="no" data-c="${c}" aria-pressed="false" title="No me interesa: sale de la lista y sus bases van a la Papelera en la próxima puesta al día" aria-label="No me interesa: ${n}">${ic('no')}</button>`:'')
    +`<button class="cp" data-a="cmp" data-c="${c}" aria-pressed="${CMP.includes(x.codigo)}" title="Comparar" aria-label="Comparar: ${n}">${ic('cmp')}</button>`;
 }
 function fila(x){
   const g=grupo(x),n=dias(x.fecha_cierre),m=monto(x),p=plazo(x),fin=!activa(x),car=((FIC[x.codigo]||{}).cargos||{}).lista;
   const d=fin?`<b style="font-size:15px">${esc(estado(x))}</b><small>${fecha(x.fecha_cierre)}</small>`:g==='c'?`<b>Cerró</b><small>${fecha(x.fecha_cierre,1)}</small>`:`<b>${n===null?'—':n===0?'Hoy':n===1?'1 día':n+' días'}</b><small>${fecha(x.fecha_cierre,1)}</small>`;
-  const rk=MODO==='prio'&&esPrio(x.codigo)?`<div class="rk"><b>N.º ${marcadas(gp(x)).indexOf(x.codigo)+1}</b><button data-a="sube" data-c="${esc(x.codigo)}" aria-label="Subir">▲</button><button data-a="baja" data-c="${esc(x.codigo)}" aria-label="Bajar">▼</button></div>`:'';
+  const rk=MODO==='prio'&&esPrio(x.codigo)&&gp(x)!=='o'?`<div class="rk"><b>N.º ${marcadas(gp(x)).indexOf(x.codigo)+1}</b><button data-a="sube" data-c="${esc(x.codigo)}" aria-label="Subir">▲</button><button data-a="baja" data-c="${esc(x.codigo)}" aria-label="Bajar">▼</button></div>`:'';
   const v=`<div class="v" data-l="Presupuesto" title="${esc(m.l)}"><b>${esc(m.t)}</b>${m.n?`<small>${esc(m.n)}</small>`:''}${m.t==='No publicado'&&x.bip&&x.bip!=='0'?`<small>BIP ${esc(x.bip)}</small>`:''}</div>`;
   const r=sinBases()?v+`<div class="p" data-l="Categorías"><small>${esc((x.categorias||[]).join(', ')||'Sin categoría')}</small></div>`
     :v+`<div class="v" data-l="Plazo" title="${esc(p.l)}">${esc(p.t)}</div><div class="p" data-l="Lo que más pesa">${tira(x)}</div><div class="v ca">${car?(car.length||'—'):'—'}</div>`;
-  return `<div class="f k-${fin?'i':g}${SEL===x.codigo?' on':''}" data-f="${esc(x.codigo)}"><div class="d">${d}${rk}</div><div class="n"><a href="${url(x.url)}" target="_blank" rel="noopener" title="Abrir en Mercado Público, con sus anexos">${esc(x.nombre)}</a><small>${esc(inst(x.organismo))} · ${esc(region(x)||'—')}${x.org_clave?' · <b>institución clave</b>':''}</small>${etiquetas(x)}${MODO==='prio'&&abierto(x)?`<button class="bot abr" data-a="est" data-c="${esc(x.codigo)}">Abrir estudio</button>`:''}</div>${r}<div class="ac">${botones(x)}</div></div>`;
+  return `<div class="f k-${fin?'i':g}${SEL===x.codigo?' on':''}" data-f="${esc(x.codigo)}"><div class="d">${d}${rk}</div><div class="n">${marcaP(x)}<a href="${url(x.url)}" target="_blank" rel="noopener" title="Abrir en Mercado Público, con sus anexos">${esc(x.nombre)}</a><small>${esc(inst(x.organismo))} · ${esc(region(x)||'—')}${x.org_clave?' · <b>institución clave</b>':''}</small>${etiquetas(x)}${MODO==='prio'&&abierto(x)?`<button class="bot abr" data-a="est" data-c="${esc(x.codigo)}">Abrir estudio</button>`:''}</div>${r}<div class="ac">${botones(x)}</div>${propio(x)}</div>`;
 }
 const orden=L=>[...L].sort((a,b)=>$('#ord').value==='score'?b.puntaje-a.puntaje||String(a.fecha_cierre||'9').localeCompare(b.fecha_cierre||'9'):String(a.fecha_cierre||'9').localeCompare(b.fecha_cierre||'9'));
+const ORG='pos',curso=(a,b)=>!!noved(b).length-!!noved(a).length||String(a.fecha_adjudicacion||'9').localeCompare(b.fecha_adjudicacion||'9');   // en curso: con novedades primero y después la adjudicación más cercana
 function decidir(){
   const V=vigentes().filter(pasa),n=g=>V.filter(x=>grupo(x)===g).length;
   const lugar=x=>esPrio(x.codigo)?PRIO.indexOf(x.codigo):1e9,M=todas().filter(enPrio);
-  const L=MODO==='prio'?M.filter(pasa).sort((a,b)=>gp(a).localeCompare(gp(b))||lugar(a)-lugar(b)||String(a.fecha_cierre||'9').localeCompare(b.fecha_cierre||'9')):orden(MODO==='pend'?V.filter(x=>!esPrio(x.codigo)):V);
+  const L=MODO==='prio'?M.filter(pasa).sort((a,b)=>ORG.indexOf(gp(a))-ORG.indexOf(gp(b))||(gp(a)==='o'?curso(a,b):lugar(a)-lugar(b))||String(a.fecha_cierre||'9').localeCompare(b.fecha_cierre||'9')):orden(MODO==='pend'?V.filter(x=>!esPrio(x.codigo)):V);
   const cif=(g,t)=>`<button class="k-${g}" data-g="${g}"><b>${n(g)}</b><span>${t}</span></button>`;
   if(!angosto()&&L.length&&!L.some(x=>x.codigo===SEL))SEL=(MODO==='prio'?L[0]:L.find(x=>grupo(x)==='t')||L.find(x=>grupo(x)==='u')||L[0]).codigo;
   const cuerpo=!L.length?`<div class="vac"><h3>${MODO==='prio'?'Aún no marcas prioridades':'Ninguna licitación en esta lista'}</h3><p>${MODO==='prio'?'Márcalas con la bandera de cada fila; aquí se ordenan.':nFil()||$('#q').value?'Ninguna cumple los filtros.':'Ya decidiste todas las vigentes.'}</p>${nFil()||$('#q').value?'<button class="bot" data-a="limpia">Limpiar filtros</button>':''}</div>`
-    :MODO==='prio'?['p','s'].map(g=>{const S=L.filter(x=>gp(x)===g);return `<div class="gr k-${g==='p'?'t':'s'}" id="g-${g}"><b>${GP[g][0]} · ${S.length}</b><span class="nt">${GP[g][1]}</span></div>`+(S.map(fila).join('')||`<p class="nt nada">${GP[g][2]}${M.some(x=>gp(x)===g)?' con estos filtros':''}.</p>`);}).join('')
+    :MODO==='prio'?['p','o','s'].filter(g=>g!=='o'||M.some(x=>gp(x)==='o')).map(g=>{const S=L.filter(x=>gp(x)===g);return `<div class="gr k-${g==='p'?'t':g}" id="g-${g}"><b>${GP[g][0]} · ${S.length}</b><span class="nt">${GP[g][1]}</span></div>`+(S.map(fila).join('')||`<p class="nt nada">${GP[g][2]}${M.some(x=>gp(x)===g)?' con estos filtros':''}.</p>`);}).join('')
     :['t','u','i','c'].map(g=>{const S=L.filter(x=>grupo(x)===g);return S.length?`<div class="gr k-${g}" id="g-${g}"><b>${GR[g][0]} · ${S.length}</b><span class="nt">${GR[g][1]}</span></div>`+S.map(fila).join(''):'';}).join('');
   const sb=sinBases();
   $('#vista').innerHTML=`<section class="c" id="hoy"><div class="cif">${cif('u','cierran en 7 días o menos')}${cif('t','con tiempo para preparar')}${sb?'':cif('i','con impedimento')}</div><div id="lin" aria-label="Línea de cierres"></div></section>
-  <div id="dos"${L.length?'':' class="sin"'}><section class="c${sb?' api':''}" id="lista"><div class="lc"><div class="seg" role="group" aria-label="Qué mostrar">${[['pend','Por decidir',V.filter(x=>!esPrio(x.codigo)).length],['prio','Mis prioridades',M.length],['todo','Todas',V.length]].map(([k,t,c])=>`<button data-m="${k}" aria-pressed="${MODO===k}">${t} · ${c}</button>`).join('')}</div>${sb?'':'<span class="ley"><span><i style="background:var(--precio)"></i>precio</span><span><i style="background:var(--tie)"></i>lo que más pesa</span><span><i style="background:var(--resto)"></i>lo demás</span></span>'}</div>
+  <div id="dos"${L.length?'':' class="sin"'}><section class="c${sb?' api':''}${LOCAL&&MODO==='prio'?' mp':''}" id="lista"><div class="lc"><div class="seg" role="group" aria-label="Qué mostrar">${[['pend','Por decidir',V.filter(x=>!esPrio(x.codigo)).length],['prio','Mis prioridades',M.length],['todo','Todas',V.length]].map(([k,t,c])=>`<button data-m="${k}" aria-pressed="${MODO===k}">${t} · ${c}</button>`).join('')}</div>${sb?'':'<span class="ley"><span><i style="background:var(--precio)"></i>precio</span><span><i style="background:var(--tie)"></i>lo que más pesa</span><span><i style="background:var(--resto)"></i>lo demás</span></span>'}</div>
   <div class="fh">${(sb?['Cierra en','Licitación','Monto estimado','Categorías','']:['Cierra en','Licitación','Presupuesto','Plazo','Evaluación','Cargos','']).map(t=>`<span>${t}</span>`).join('')}</div>${cuerpo}</section>${L.length?'<aside class="c" id="det" aria-label="Detalle"></aside>':''}</div>`;
   linea(V); if(L.length)lado();
 }
@@ -279,7 +329,7 @@ function fichaMP(x){
   const c=esc(x.codigo),ad=estado(x)==='Adjudicada',D=[];
   const pon=(t,v)=>{if(v!=null&&v!=='')D.push(`<dt>${t}</dt><dd>${v}</dd>`);};
   pon('Código',c);pon('Unidad',esc(x.unidad));pon('Región',esc(region(x)));pon('Publicación',x.fecha_publicacion&&fecha(x.fecha_publicacion));pon('Cierre',fecha(x.fecha_cierre,1));
-  pon('Apertura técnica',x.fecha_apertura_tecnica&&fecha(x.fecha_apertura_tecnica,1));pon(ad?'Adjudicación':'Adjudicación estimada',x.fecha_adjudicacion&&fecha(x.fecha_adjudicacion));
+  pon('Apertura técnica',x.fecha_apertura_tecnica&&fecha(x.fecha_apertura_tecnica,1));if(LOCAL)pon('Apertura económica',x.fecha_apertura_economica&&fecha(x.fecha_apertura_economica,1));pon(ad?'Adjudicación':'Adjudicación estimada',x.fecha_adjudicacion&&fecha(x.fecha_adjudicacion));
   pon('Monto estimado',x.monto?esc(x.monto):'Reservado'+(x.bip&&x.bip!=='0'?` · <a href="https://bip.ministeriodesarrollosocial.gob.cl/bip2-consulta/" target="_blank" rel="noopener">ver en el BIP</a>, código ${esc(x.bip)}`:''));
   pon('Oferentes',x.n_oferentes);pon('Adjudicatario',(x.adjudicatarios||[]).map(esc).join(', '));
   pon('Cantidad × precio unitario',(x.adjudicacion_items||[]).filter(i=>i.monto_unitario!=null&&i.cantidad!=null).map(i=>`${esc(i.proveedor)}: ${nf(i.cantidad)}${i.unidad?' '+esc(i.unidad):''} × ${nf(i.monto_unitario)} ${esc(x.moneda||'')}`).join('<br>'));
@@ -288,8 +338,8 @@ function fichaMP(x){
 }
 function detalle(x,cerrar){
   const c=esc(x.codigo),fin=!activa(x);
-  return `<div class="dh"><h2>${esc(x.nombre)}</h2>${cerrar?`<button class="ico" data-a="cierra" aria-label="Cerrar">${ic('x')}</button>`:''}<p class="nt">${esc(inst(x.organismo))}</p><div class="dbot">${abierto(x)?`<button class="bot abr" data-a="est" data-c="${c}">Abrir estudio</button>`:''}<a class="bot" href="${url(x.url)}" target="_blank" rel="noopener">Mercado Público y anexos</a>${x.url_acta&&fin?`<a class="bot" href="${url(x.url_acta)}" target="_blank" rel="noopener">Acta de adjudicación</a>`:''}<button class="bot" data-a="prio" data-c="${c}" aria-pressed="${esPrio(x.codigo)}">${esPrio(x.codigo)?'Quitar prioridad':'Marcar prioridad'}</button>${LOCAL?`<button class="bot" data-a="no" data-c="${c}">${esDesc(x)?'Recuperar':'No me interesa'}</button>`:''}</div></div>
-  <div class="db">${ale(x).map(a=>`<p class="ale">${esc(a)}</p>`).join('')}${previas(x).map(([,t])=>`<p class="cui">${esc(t)}</p>`).join('')}${fin&&!IDX[x.codigo]?'':bases(x)}${fichaMP(x)}</div>`;
+  return `<div class="dh">${marcaP(x)}<h2>${esc(x.nombre)}</h2>${cerrar?`<button class="ico" data-a="cierra" aria-label="Cerrar">${ic('x')}</button>`:''}<p class="nt">${esc(inst(x.organismo))}</p><div class="dbot">${abierto(x)?`<button class="bot abr" data-a="est" data-c="${c}">Abrir estudio</button>`:''}<a class="bot" href="${url(x.url)}" target="_blank" rel="noopener">Mercado Público y anexos</a>${x.url_acta&&fin?`<a class="bot" href="${url(x.url_acta)}" target="_blank" rel="noopener">Acta de adjudicación</a>`:''}<button class="bot" data-a="prio" data-c="${c}" aria-pressed="${esPrio(x.codigo)}">${esPrio(x.codigo)?'Quitar prioridad':'Marcar prioridad'}</button>${botPost(x)}${LOCAL&&!post(x)?`<button class="bot" data-a="no" data-c="${c}">${esDesc(x)?'Recuperar':'No me interesa'}</button>`:''}</div></div>
+  <div class="db">${propio(x)}${ale(x).map(a=>`<p class="ale">${esc(a)}</p>`).join('')}${previas(x).map(([,t])=>`<p class="cui">${esc(t)}</p>`).join('')}${fin&&!IDX[x.codigo]?'':bases(x)}${fichaMP(x)}</div>`;
 }
 const angosto=()=>matchMedia('(max-width:1280px)').matches;
 function lado(){const d=$('#det');if(!d)return;const x=SEL&&busca(SEL);d.innerHTML=x?detalle(x):'<div class="vac"><h3>Elige una fila</h3></div>';}
@@ -325,7 +375,7 @@ function equipo(f){
 function estudio(){
   const x=busca(EST),V=$('#vista'),vol='<button class="bot" data-a="lista">Volver a la lista</button>';
   if(!x||!abierto(x)){
-    const m=!x?['No encontramos este estudio',`El código ${esc(EST)} no está entre las licitaciones del radar.`]:esDesc(x)?['Este estudio está en «No me interesan»','Recupéralo desde «Lo que quedó fuera» para volver a prepararlo.']:gp(x)==='s'?['Este estudio ya cerró',`${esc(x.nombre)}. ${esPrio(x.codigo)?'Está en «En seguimiento», dentro de Mis prioridades.':'Está en Resultados.'}`]:['Este estudio no está entre tus prioridades',`${esc(x.nombre)}. Márcalo como prioridad para abrir su espacio.`];
+    const m=!x?['No encontramos este estudio',`El código ${esc(EST)} no está entre las licitaciones del radar.`]:esDesc(x)?['Este estudio está en «No me interesan»','Recupéralo desde «Lo que quedó fuera» para volver a prepararlo.']:gp(x)!=='p'?['Este estudio ya cerró',`${esc(x.nombre)}. ${gp(x)==='o'?'Está en «Postulaciones en curso», dentro de Mis prioridades.':esPrio(x.codigo)?'Está en «En seguimiento», dentro de Mis prioridades.':'Está en Resultados.'}`]:['Este estudio no está entre tus prioridades',`${esc(x.nombre)}. Márcalo como prioridad para abrir su espacio.`];
     V.innerHTML=`<section class="c vac"><h2>${m[0]}</h2><p>${m[1]}</p><div class="dbot">${x&&!esDesc(x)&&gp(x)==='p'?`<button class="bot abr" data-a="prio" data-c="${esc(x.codigo)}">Marcar prioridad</button>`:''}${vol}</div></section>`;return;}
   const c=esc(x.codigo),L=marcadas('p'),i=L.indexOf(x.codigo),f=FIC[x.codigo],o=f&&f.objetivos||{},S=[],P=f&&partes(x),sin=t=>t.replace(/^<h3>.*?<\/h3>/,'');
   const pasa1=(j,t)=>`<button class="bot" data-a="est" data-c="${esc(L[j]||'')}"${L[j]?` title="${esc((busca(L[j])||{}).nombre)}"`:' disabled'}>${t}</button>`;
@@ -341,9 +391,9 @@ function estudio(){
     S.push(['ev','Evaluación','',sin(P.po)]);S.push(['pr','Presupuesto y plazos','',P.pr+P.pl]);S.push(['do','Documentos','',sin(P.do)+P.pie]);
   }else S.push(['og','Descripción publicada','',(x.descripcion?`<p class="og">${esc(x.descripcion)}</p>`:'<p class="cui">Mercado Público no trae descripción de esta licitación.</p>')+`<p class="cui">${!LOCAL?'Los objetivos específicos, las tareas, el equipo mínimo y la evaluación se leen de las bases y no se publican en este sitio: están en el Panel del computador.':!IDX[x.codigo]?'Bases sin analizar: faltan los objetivos, las tareas y el equipo mínimo. En el Panel, «Bajar y analizar bases» las lee.':SINF.has(x.codigo)?'No se pudo leer la ficha de este estudio. Prueba con «Recargar».':'Leyendo la ficha…'}</p>`]);
   S.push(['mp','Ficha de Mercado Público','',f?sin(fichaMP(x)):sin(fichaMP({...x,descripcion:''}))]);
-  V.innerHTML=`${nav('Entre estudios')}<header class="c esh"><h2><a href="${url(x.url)}" target="_blank" rel="noopener" title="Abrir en Mercado Público, con sus anexos">${esc(x.nombre)}</a></h2><p class="nt">${esc(inst(x.organismo))} · ${esc(region(x)||'—')} · ${c}</p>
-  ${ale(x).map(a=>`<p class="ale">${esc(a)}</p>`).join('')}${P?P.av:''}${f&&!f.leida?'<p class="cui">Ficha extraída por patrones, sin lectura todavía: puede traer plazos o cargos equivocados.</p>':''}${hechos(x)}
-  <div class="dbot"><a class="bot" href="${url(x.url)}" target="_blank" rel="noopener">Mercado Público y anexos</a><button class="bot" data-a="imprime">Imprimir</button><button class="bot" data-a="prio" data-c="${c}">Quitar prioridad</button></div></header>
+  V.innerHTML=`${nav('Entre estudios')}<header class="c esh">${marcaP(x)}<h2><a href="${url(x.url)}" target="_blank" rel="noopener" title="Abrir en Mercado Público, con sus anexos">${esc(x.nombre)}</a></h2><p class="nt">${esc(inst(x.organismo))} · ${esc(region(x)||'—')} · ${c}</p>
+  ${ale(x).map(a=>`<p class="ale">${esc(a)}</p>`).join('')}${P?P.av:''}${f&&!f.leida?'<p class="cui">Ficha extraída por patrones, sin lectura todavía: puede traer plazos o cargos equivocados.</p>':''}${propio(x)}${hechos(x)}
+  <div class="dbot"><a class="bot" href="${url(x.url)}" target="_blank" rel="noopener">Mercado Público y anexos</a><button class="bot" data-a="imprime">Imprimir</button><button class="bot" data-a="prio" data-c="${c}">Quitar prioridad</button>${botPost(x)}</div></header>
   <div class="est2"><nav class="c ind" aria-label="Contenido del estudio">${S.map(([k,t])=>`<button data-s="${k}">${t}</button>${k==='ta'?E.map((e,j)=>`<button class="se" data-s="e${j}">${j+1}. ${esc(e.nombre||'Etapa '+(j+1))}</button>`).join(''):''}`).join('')}</nav>
   <div class="c cue">${S.map(([k,t,s,h])=>`<section id="s-${k}"><h2>${t}${s?` <small>${s}</small>`:''}</h2>${h}</section>`).join('')}</div></div>${nav('Entre estudios, al final')}
   <p class="imp">Radar de Licitaciones · by Rodrigo Medina · Datos ${esc($('#act').textContent.toLowerCase())}</p>`;
@@ -357,26 +407,35 @@ function comparar(){
     [sb?'Monto estimado':'Presupuesto',x=>{const m=monto(x);return `<b class="g">${esc(m.t)}</b><small>${esc(m.n)}</small>`;}],
     ...(sb?[['Categorías',x=>esc((x.categorias||[]).join(', ')||'—')],['Descripción',x=>esc(x.descripcion||'—')]]:[['Plazo',x=>esc(plazo(x).l||'—')],['Impedimentos',x=>ale(x).map(esc).join('<br>')||'Ninguno leído'],['Evaluación',x=>pond(x).length?barras([...pond(x)].sort((a,b)=>b.pct-a.pct)):'Sin porcentajes en las bases'],
     ['Cargos',x=>{const l=((FIC[x.codigo]||{}).cargos||{}).lista||[];return l.length?`<b>${l.length}</b><ul>${l.map(t=>`<li title="${esc(t)}">${esc(t.split(':')[0])}</li>`).join('')}</ul>`:'—';}],['Objetivo',x=>esc(((FIC[x.codigo]||{}).objetivos||{}).principal||x.descripcion||'—')]])];
-  V.innerHTML=`<section class="c cmp">${X.length===1?'<p class="nt">Agrega otra desde Decidir para compararla.</p>':''}<table><colgroup><col>${X.map(()=>'<col>').join('')}</colgroup><thead><tr><td></td>${X.map(x=>`<th scope="col"><a href="${url(x.url)}" target="_blank" rel="noopener">${esc(x.nombre)}</a><div class="dbot" style="margin-top:8px"><button class="bot" data-a="prio" data-c="${esc(x.codigo)}">${esPrio(x.codigo)?'Quitar prioridad':'Marcar prioridad'}</button><button class="bot" data-a="cmp" data-c="${esc(x.codigo)}">Sacar</button></div></th>`).join('')}</tr></thead><tbody>${F.map(([t,f])=>`<tr><th scope="row">${t}</th>${X.map(x=>`<td>${f(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></section>`;
+  V.innerHTML=`<section class="c cmp">${X.length===1?'<p class="nt">Agrega otra desde Decidir para compararla.</p>':''}<table><colgroup><col>${X.map(()=>'<col>').join('')}</colgroup><thead><tr><td></td>${X.map(x=>`<th scope="col">${marcaP(x)}<a href="${url(x.url)}" target="_blank" rel="noopener">${esc(x.nombre)}</a><div class="dbot" style="margin-top:8px"><button class="bot" data-a="prio" data-c="${esc(x.codigo)}">${esPrio(x.codigo)?'Quitar prioridad':'Marcar prioridad'}</button><button class="bot" data-a="cmp" data-c="${esc(x.codigo)}">Sacar</button></div></th>`).join('')}</tr></thead><tbody>${F.map(([t,f])=>`<tr><th scope="row">${t}</th>${X.map(x=>`<td>${f(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></section>`;
 }
 
 // ---------- Resultados ----------
 const ROT=['Persona natural','Proveedor no publicado','Empresa individual'];
 const cuenta=L=>{const m=new Map();L.forEach(k=>m.set(k,(m.get(k)||0)+1));return [...m].sort((a,b)=>b[1]-a[1]);};
 const vencida=x=>estado(x)==='En evaluación'&&x.fecha_adjudicacion&&dias(x.fecha_adjudicacion)<0;
+// Las postulaciones con resultado, juntas. Las que el radar ya no trae se nombran por su código: no desaparecen calladas.
+function misPost(){
+  if(!LOCAL)return '';
+  const P=todas().filter(post),L=P.filter(resuelta).sort((a,b)=>String(b.fecha_adjudicacion||'').localeCompare(a.fecha_adjudicacion||'')),n=P.length-L.length,sin=Object.keys(PART.ofertas).filter(c=>!busca(c));
+  if(!P.length&&!sin.length)return '';
+  const K=cuenta(L.map(res)).map(([k,v])=>`${v} ${k.toLowerCase()}${v>1?'s':''}`).join(', ');
+  return `<section class="c" id="mispost" style="margin-top:16px"><h2>Postulaciones resueltas · ${L.length}</h2><p class="nt">${K?K+'. ':''}${n?`${n===1?'Otra sigue':'Otras '+n+' siguen'} sin resultado: <button class="lk" data-a="curso">ver en Mis prioridades</button>`:''}</p>${sin.length?`<p class="cui">Sin datos en el radar: ${sin.map(c=>`${esc(c)} (${esc(conQuien(PART.ofertas[c]))})`).join(', ')}.</p>`:''}
+  ${L.length?`<table class="te"><thead><tr><th>Resultado</th><th>Licitación</th><th>Adjudicación</th><th>Oferentes</th><th>Adjudicada a</th><th></th></tr></thead><tbody>${L.map(x=>`<tr data-c="${esc(x.codigo)}"><td><span class="pas ${res(x)==='Ganada'?'e-a':''}">${esc(res(x))}</span></td><td>${marcaP(x)}<a href="${url(x.url)}" target="_blank" rel="noopener">${esc(x.nombre)}</a><small>${esc(inst(x.organismo))} · ${esc(region(x))}</small></td><td class="nw" data-l="Adjudicación">${estado(x)==='Adjudicada'?fecha(x.fecha_adjudicacion):'—'}</td><td data-l="Oferentes">${x.n_oferentes??'—'}</td><td data-l="Adjudicada a">${esc(ganador(x))||'—'}</td><td><div class="acc">${x.url_acta?`<a class="bot" href="${url(x.url_acta)}" target="_blank" rel="noopener">Acta</a>`:''}<button class="bot" data-a="dlg" data-c="${esc(x.codigo)}" aria-label="Ver detalle de ${esc(x.nombre)}">Ver detalle</button></div></td></tr>`).join('')}</tbody></table>`:''}</section>`;
+}
 function resultados(){
   const T=terminadas().filter(pasa),E=cuenta(T.map(estado)),A=T.filter(x=>estado(x)==='Adjudicada'),of=A.map(x=>x.n_oferentes).filter(n=>n!=null).sort((a,b)=>a-b);
   const me=of.length?(of[(of.length-1)>>1]+of[of.length>>1])/2:null,G=cuenta(A.flatMap(x=>[...new Set(x.adjudicatarios||[])])),emp=G.filter(([k])=>!ROT.includes(k)).slice(0,7),rot=G.filter(([k])=>ROT.includes(k)),org=cuenta(T.map(x=>x.organismo||'—')).slice(0,7);
   const br=(L,f=k=>k)=>L.map(([k,n])=>`<button class="br" data-b="${esc(k)}" title="Ver las de ${esc(k)}"><span>${esc(f(k))}</span><b>${n}</b><i style="width:${n/L[0][1]*100}%"></i></button>`).join('')||'<p class="nt">Sin datos con estos filtros.</p>';
-  const H=[...Array(10)].map((_,i)=>of.filter(n=>i<9?n===i+1:n>=10).length),mx=Math.max(1,...H),mias=todas().filter(x=>propia(x)&&!esDesc(x));
+  const H=[...Array(10)].map((_,i)=>of.filter(n=>i<9?n===i+1:n>=10).length),mx=Math.max(1,...H),mias=todas().filter(x=>propia(x)&&!esDesc(x)&&!post(x));
   const ven=T.filter(vencida).length;let L=T.filter(x=>!ESTADO||(ESTADO==='~arch'?!!x.archivada||ARCH.includes(x):ESTADO==='~ven'?vencida(x):estado(x)===ESTADO)).sort((a,b)=>String(b.fecha_cierre||'').localeCompare(a.fecha_cierre||''));
   const b=(k,n,t)=>`<button data-e="${esc(k)}" aria-pressed="${ESTADO===k}"><b>${n}</b>${esc(t)}</button>`;
   $('#vista').innerHTML=`<section class="c"><h2>Estado de las licitaciones cerradas</h2><div id="est">${b('',T.length,'Todas')}${E.map(([k,n])=>b(k,n,k)).join('')}${ven?b('~ven',ven,'pasaron su adjudicación estimada'):''}${b('~arch',T.filter(x=>ARCH.includes(x)).length,'en el archivo')}</div></section>
-  ${mias.length?`<section class="c" style="margin-top:16px"><h2>Seguimiento propio</h2><ul class="mi">${mias.map(x=>`<li><button class="br" style="display:block;padding:0" data-a="dlg" data-c="${esc(x.codigo)}"><b>${esc(x.nombre)}</b></button><small>${esc(x.nota_seguimiento||'En seguimiento')} · ${esc(activa(x)?'Vigente':estado(x))}${x.n_oferentes!=null?` · ${x.n_oferentes} oferente${x.n_oferentes===1?'':'s'}`:''}</small>${(x.adjudicatarios||[]).length?`<small>Adjudicatario: ${x.adjudicatarios.map(esc).join(', ')}</small>`:''}</li>`).join('')}</ul></section>`:''}
+  ${misPost()}${mias.length?`<section class="c" style="margin-top:16px"><h2>Seguimiento propio</h2><ul class="mi">${mias.map(x=>`<li><button class="br" style="display:block;padding:0" data-a="dlg" data-c="${esc(x.codigo)}"><b>${esc(x.nombre)}</b></button><small>${esc(x.nota_seguimiento||'En seguimiento')} · ${esc(activa(x)?'Vigente':estado(x))}${x.n_oferentes!=null?` · ${x.n_oferentes} oferente${x.n_oferentes===1?'':'s'}`:''}</small>${(x.adjudicatarios||[]).length?`<small>Adjudicatario: ${x.adjudicatarios.map(esc).join(', ')}</small>`:''}</li>`).join('')}</ul></section>`:''}
   <div class="tr"><section class="c"><h2>Adjudicatarios</h2><p class="nt">Licitaciones ganadas, no montos</p>${br(emp)}${rot.length?`<p class="nt">Sin nombre publicado: ${rot.map(([k,n])=>`${esc(k.toLowerCase())} ${n}`).join(', ')}.</p>`:''}</section>
   <section class="c"><h2>Competencia</h2><p class="nt">${of.length} adjudicadas según su número de oferentes${me!==null?`; mediana ${nf(me)}`:''}</p><div class="hi" role="img" aria-label="${H.map((n,i)=>`${i<9?i+1:'10 o más'} oferentes: ${n}`).join('; ')}">${H.map((n,i)=>`<div class="${me!==null&&Math.round(me)===i+1?'me':''}">${n}<i style="height:${n/mx*112}px"></i>${i<9?i+1:'10+'}</div>`).join('')}</div><p class="nt">Oferentes por licitación</p></section>
   <section class="c"><h2>Instituciones</h2><p class="nt">Licitaciones cerradas de cada una</p>${br(org,inst)}</section></div>
-  <section class="c"><h2>Detalle de las licitaciones · ${L.length}</h2>${L.length?`<table class="te"><thead><tr><th>Estado</th><th>Licitación</th><th>Cierre</th><th>Oferentes</th><th>Adjudicatario</th><th></th></tr></thead><tbody>${L.slice(0,TOPE).map(x=>{const s=estado(x);return `<tr data-c="${esc(x.codigo)}"><td><span class="pas ${s==='Adjudicada'?'e-a':s==='En evaluación'?'e-e':''}">${esc(s)}</span>${vencida(x)?`<small>estimada: ${fecha(x.fecha_adjudicacion)}</small>`:''}</td><td><a href="${url(x.url)}" target="_blank" rel="noopener">${esc(x.nombre)}</a><small>${esc(inst(x.organismo))} · ${esc(region(x))}</small></td><td class="nw" data-l="Cierre">${fecha(x.fecha_cierre)}</td><td data-l="Oferentes">${x.n_oferentes??'—'}</td><td>${(x.adjudicatarios||[]).map(esc).join(', ')||'—'}</td><td><button class="bot" style="min-height:34px;padding:2px 10px;white-space:nowrap" data-a="dlg" data-c="${esc(x.codigo)}" aria-label="Ver detalle de ${esc(x.nombre)}">Ver detalle</button></td></tr>`;}).join('')}</tbody></table>${L.length>TOPE?`<p style="text-align:center;margin-top:14px"><button class="bot" data-a="mas">Mostrar ${Math.min(40,L.length-TOPE)} más de ${L.length-TOPE}</button></p>`:''}`:'<div class="vac"><h3>Ninguna licitación cumple los filtros</h3><button class="bot" data-a="limpia">Limpiar filtros</button></div>'}</section>`;
+  <section class="c"><h2>Detalle de las licitaciones · ${L.length}</h2>${L.length?`<table class="te"><thead><tr><th>Estado</th><th>Licitación</th><th>Cierre</th><th>Oferentes</th><th>Adjudicatario</th><th></th></tr></thead><tbody>${L.slice(0,TOPE).map(x=>{const s=estado(x);return `<tr data-c="${esc(x.codigo)}"><td><span class="pas ${s==='Adjudicada'?'e-a':s==='En evaluación'?'e-e':''}">${esc(s)}</span>${vencida(x)?`<small>estimada: ${fecha(x.fecha_adjudicacion)}</small>`:''}</td><td>${marcaP(x)}<a href="${url(x.url)}" target="_blank" rel="noopener">${esc(x.nombre)}</a><small>${esc(inst(x.organismo))} · ${esc(region(x))}</small></td><td class="nw" data-l="Cierre">${fecha(x.fecha_cierre)}</td><td data-l="Oferentes">${x.n_oferentes??'—'}</td><td>${(x.adjudicatarios||[]).map(esc).join(', ')||'—'}</td><td><button class="bot" style="min-height:34px;padding:2px 10px;white-space:nowrap" data-a="dlg" data-c="${esc(x.codigo)}" aria-label="Ver detalle de ${esc(x.nombre)}">Ver detalle</button></td></tr>`;}).join('')}</tbody></table>${L.length>TOPE?`<p style="text-align:center;margin-top:14px"><button class="bot" data-a="mas">Mostrar ${Math.min(40,L.length-TOPE)} más de ${L.length-TOPE}</button></p>`:''}`:'<div class="vac"><h3>Ninguna licitación cumple los filtros</h3><button class="bot" data-a="limpia">Limpiar filtros</button></div>'}</section>`;
 }
 
 // ---------- Lo que quedó fuera ----------
@@ -390,7 +449,7 @@ function fuera(){
 
 // ---------- acciones ----------
 let tT;function toast(t,f){const b=$('#toast');b.innerHTML=`<span>${esc(t)}</span>${f?'<button>Deshacer</button>':''}`;b.hidden=false;if(f)b.querySelector('button').onclick=()=>{b.hidden=true;f();};clearTimeout(tT);tT=setTimeout(()=>b.hidden=true,6000);}
-function prio(c){const i=PRIO.indexOf(c),antes=[...PRIO];i>=0?PRIO.splice(i,1):PRIO.push(c);guardaPrio();pinta();toast(i>=0?(enPrio(busca(c)||{})?'Sin prioridad; sigue en seguimiento propio':'Salió de Mis prioridades'):'Quedó en Mis prioridades',()=>{PRIO=antes;guardaPrio();pinta();});}
+function prio(c){const i=PRIO.indexOf(c),antes=[...PRIO];i>=0?PRIO.splice(i,1):PRIO.push(c);guardaPrio();pinta();toast(i>=0?(enPrio(busca(c)||{})?(gp(busca(c))==='o'?'Sin prioridad; sigue en Postulaciones en curso':'Sin prioridad; sigue en seguimiento propio'):'Salió de Mis prioridades'):'Quedó en Mis prioridades',()=>{PRIO=antes;guardaPrio();pinta();});}
 function mueve(c,d){const x=busca(c);if(!x)return;const L=marcadas(gp(x)),i=L.indexOf(c),j=i+d;if(i<0||j<0||j>=L.length)return;const a=PRIO.indexOf(c),b=PRIO.indexOf(L[j]);[PRIO[a],PRIO[b]]=[PRIO[b],PRIO[a]];guardaPrio();pinta();const f=$(`[data-a="${d<0?'sube':'baja'}"][data-c="${CSS.escape(c)}"]`);if(f)f.focus();}
 function descarta(c,v,calla){
   return fetch('/descartar?codigo='+encodeURIComponent(c)+'&valor='+(v?1:0),{method:'POST'}).then(r=>{if(!r.ok)throw 0;
@@ -399,10 +458,49 @@ function descarta(c,v,calla){
   }).catch(()=>toast('No se pudo guardar la marca. ¿Está abierto el Panel Radar?'));
 }
 function compara(c){if(CMP.includes(c))CMP=CMP.filter(k=>k!==c);else if(CMP.length>=3)return toast('Se comparan hasta tres. Saca una para agregar otra.');else CMP.push(c);pinta();if(VISTA==='decidir')toast(`${CMP.length} para comparar`);}
-const ACC={ver:c=>abre(c),dlg:c=>abre(c,1),prio,sube:c=>mueve(c,-1),baja:c=>mueve(c,1),cmp:compara,no:c=>{const x=busca(c);if(x)descarta(c,!esDesc(x));},est:c=>{if($('#dlg').open)$('#dlg').close();ve('estudio/'+c,1);},lista:()=>ve('decidir',1),imprime:()=>print(),cierra:()=>$('#dlg').close(),limpia,mas:()=>{TOPE+=40;pinta();},
+// ---------- marcar una postulación ----------
+const llano=s=>String(s||'').normalize('NFKD').replace(/[^\x00-\x7f]/g,'').toLowerCase().replace(/[^a-z0-9& ]/g,' ').split(/\s+/).filter(Boolean).join(' ');
+const firma=con=>Object.keys(PART.firmas).find(f=>llano(f)===llano(con));
+const ordenP=q=>{const p=COLAP.then(()=>fetch(q,{method:'POST'})).then(r=>{if(!r.ok)throw 0;return r.json();}).then(ponPart);COLAP=p.catch(()=>{});return p;};
+const noLeido=()=>PLEE!=='ok'&&(toast('No se pudo leer la lista de tus postulaciones, así que no se puede cambiar. Pulsa «Recargar».'),true);
+// Marcar una que sigue abierta también la deja en Mis prioridades: así no se pierde de vista.
+function postula(c,valor,con,calla,prios){
+  if(noLeido())return Promise.resolve();
+  const x=busca(c),o=x&&post(x),antes=o&&(o.con||''),P=[...PRIO];
+  return ordenP('/participacion?codigo='+encodeURIComponent(c)+'&valor='+(valor?1:0)+(valor?'&con='+encodeURIComponent(con):'')).then(()=>{
+    if(prios){PRIO=prios;guardaPrio();}else if(valor&&antes==null&&x&&gp(x)==='p'&&!esPrio(c)&&DISCO==='ok'){PRIO.push(c);guardaPrio();}
+    pinta();if(calla)return toast('Quedó como estaba');
+    toast(valor?conQuien({con})+(con&&!firma(con)?'. El tablero no podrá saber solo si ganó':''):'Ya no figura como postulación',()=>postula(c,antes!=null,antes||'',1,P));
+  }).catch(()=>toast('No se pudo guardar la postulación. ¿Está abierto el Panel Radar?'));
+}
+function pregunta(c){
+  const x=busca(c);if(!x||noLeido())return;
+  const o=post(x),D=$('#dpo'),us=[...new Set(Object.values(PART.ofertas).map(q=>q.con).filter(k=>k&&!firma(k)))],F=[...Object.keys(PART.firmas),...us],ya=o?(o.con?firma(o.con)||o.con:''):null;
+  const op=(v,t,s)=>`<label><input type="radio" name="con" value="${esc(v)}"${ya===v.slice(1)&&v[0]==='='?' checked':''}><span>${esc(t)}${s?`<small>${esc(s)}</small>`:''}</span></label>`;
+  D.innerHTML=`<form><h2>¿Con quién postulamos?</h2><p class="nt">${esc(x.nombre)}</p><fieldset><legend class="oc">Con quién</legend>${F.map(f=>op('='+f,'Con '+f,PART.firmas[f]||'')).join('')}${op('=','Directamente','A nombre propio')}${op('otra','Con otra empresa','')}</fieldset>
+   <input id="pot" maxlength="60" placeholder="Nombre de la empresa" aria-label="Nombre de la otra empresa" hidden><p class="cui" id="pno" role="status" hidden></p>
+   <div class="dbot"><button class="bot abr" type="submit">Guardar</button>${o?'<button class="bot" type="button" id="pqu">Quitar la postulación</button>':''}<button class="bot" type="button" id="pca">Cancelar</button></div></form>`;
+  const f=D.querySelector('form'),i=$('#pot'),n=$('#pno'),el=()=>(f.querySelector('[name=con]:checked')||{}).value;
+  const con=()=>{const v=el();return v==null?null:v==='otra'?i.value.trim().replace(/\s+/g,' '):v.slice(1);};
+  const mira=()=>{i.hidden=el()!=='otra';const k=con();n.hidden=!k||!!firma(k);n.textContent=n.hidden?'':`No está registrada la razón social de ${k}: el tablero no podrá saber solo si ganó y dirá «Adjudicada a …».`;};
+  f.onchange=()=>{mira();if(el()==='otra')i.focus();};i.oninput=mira;mira();
+  f.onsubmit=e=>{e.preventDefault();const k=con();if(k===null||el()==='otra'&&!k){n.hidden=false;n.textContent=k===null?'Elige con quién postulamos.':'Escribe el nombre de la empresa.';if(k==='')i.focus();return;}D.close();if(o&&(o.con||'')===k)return;postula(c,1,k);};
+  $('#pca').onclick=()=>D.close();if(o)$('#pqu').onclick=()=>{D.close();postula(c,0,'');};
+  D.onclose=()=>COLAP.then(()=>setTimeout(()=>{if($('#dlg').open&&$('#dlg').contains(document.activeElement)&&document.activeElement!==$('#dlg'))return;const b=($('#dlg').open?$('#dlg'):document).querySelector(`[data-a=post][data-c="${CSS.escape(c)}"]`);if(b)b.focus({preventScroll:true});}));
+  D.showModal();
+}
+// Aviso de novedades, en cualquier vista
+function avisoNov(){
+  const B=$('#avp'),C=LOCAL?Object.keys(PART.ofertas).filter(c=>(PART.ofertas[c].novedades||[]).length):[];
+  B.hidden=!C.length;if(!C.length){B.innerHTML='';return;}
+  const n=C.reduce((a,c)=>a+PART.ofertas[c].novedades.length,0);
+  B.innerHTML=`<div class="nov">${ic('nov')}<ul><li><b>${n===1?'Hay una novedad':'Hay '+n+' novedades'} en tus postulaciones</b></li>${C.map(c=>{const x=busca(c),N=PART.ofertas[c].novedades,u=N[N.length-1];return `<li>${x?`<button class="lk" data-a="irnov" data-c="${esc(c)}">${esc(x.nombre)}</button>`:esc(c)}: ${esc(u.texto)}, ${fecha(u.fecha)}${N.length>1?` (y ${N.length-1} más)`:''}${x?'':` <button class="lk" data-a="leida" data-c="${esc(c)}">Marcar leída</button>`}</li>`;}).join('')}</ul></div>`;
+}
+const irA=q=>{MODO='prio';ve('decidir',1);let e=$(q);if(!e&&(nFil()||$('#q').value)){limpia();e=$(q);}if(e)e.scrollIntoView({block:'center'});return e;};
+const ACC={post:pregunta,leida:c=>{if(noLeido())return;ordenP('/participacion/leida?codigo='+encodeURIComponent(c)).then(()=>{pinta();toast('Novedades leídas');}).catch(()=>toast('No se pudo guardar. ¿Está abierto el Panel Radar?'));},curso:()=>irA('#g-o'),irnov:c=>{if($('#dlg').open)$('#dlg').close();if(irA(`.f[data-f="${CSS.escape(c)}"]`)&&!angosto())abre(c);},ver:c=>abre(c),dlg:c=>abre(c,1),prio,sube:c=>mueve(c,-1),baja:c=>mueve(c,1),cmp:compara,no:c=>{const x=busca(c);if(x)descarta(c,!esDesc(x));},est:c=>{if($('#dlg').open)$('#dlg').close();ve('estudio/'+c,1);},lista:()=>ve('decidir',1),imprime:()=>print(),cierra:()=>$('#dlg').close(),limpia,mas:()=>{TOPE+=40;pinta();},
   carpeta:c=>fetch('/abrir-carpeta?codigo='+encodeURIComponent(c),{method:'POST'}).then(r=>{if(!r.ok)throw 0;}).catch(()=>toast('No se pudo abrir la carpeta. ¿Está abierto el Panel Radar?'))};
 document.addEventListener('click',e=>{
-  if(e.target===$('#dlg'))return $('#dlg').close();
+  if(e.target===$('#dlg')||e.target===$('#dpo'))return e.target.close();
   const t=e.target.closest('[data-a],[data-ir],[data-m],[data-g],[data-p],[data-e],[data-b],[data-s]');
   if(t){const d=t.dataset;if(d.s)return $('#s-'+d.s).scrollIntoView({block:'start'});if(d.a)return ACC[d.a](d.c);if(d.ir)return ve(d.ir);if(d.m){MODO=d.m;return pinta();}if(d.e!==undefined){ESTADO=d.e;TOPE=40;return pinta();}if(d.b){$('#q').value=d.b;TOPE=40;return pinta();}
     if(d.g){const h=()=>$('#g-'+d.g);if(!h()){MODO='todo';pinta();}if(h())h().scrollIntoView({block:'start'});return;}
@@ -426,7 +524,7 @@ try{history.scrollRestoration='manual';}catch(e){}
 function pinta(){
   const y=$('#det')?$('#det').scrollTop:0;
   $('#menu').innerHTML=[['decidir','Decidir',vigentes().length],['comparar','Comparar',CMP.length],['resultados','Resultados',terminadas().length],['fuera','Lo que quedó fuera','']].map(([k,t,n])=>`<button data-ir="${k}"${VISTA===k||VISTA==='estudio'&&k==='decidir'?' aria-current="page"':''}>${t}${n===''?'':`<span>${n}</span>`}</button>`).join('');
-  $('#bfil').textContent='Filtros'+(nFil()?' · '+nFil():'');VIS[VISTA]();document.body.classList.toggle('est',VISTA==='estudio');document.title=(VISTA==='estudio'&&(busca(EST)||{}).nombre?busca(EST).nombre+' · ':'')+'Radar de Licitaciones · Medina Consultoría';if($('#det'))$('#det').scrollTop=y;
+  $('#bfil').textContent='Filtros'+(nFil()?' · '+nFil():'');VIS[VISTA]();avisoNov();document.body.classList.toggle('est',VISTA==='estudio');document.title=(VISTA==='estudio'&&(busca(EST)||{}).nombre?busca(EST).nombre+' · ':'')+'Radar de Licitaciones · Medina Consultoría';if($('#det'))$('#det').scrollTop=y;
   if($('#dlg').open&&SEL&&busca(SEL)){const s=$('#dlg').scrollTop;$('#dlg').innerHTML=detalle(busca(SEL),1);$('#dlg').scrollTop=s;}
 }
 function avisos(){
@@ -434,6 +532,7 @@ function avisos(){
   Object.entries(META.fuentes||{}).filter(([,v])=>v.estado==='falla').forEach(([f,v])=>A.push(`${f}: no se pudo leer en el último intento; se muestran los datos de la última lectura buena${v.ultima_lectura_buena?' ('+new Date(v.ultima_lectura_buena).toLocaleString('es-CL')+')':''}.`));
   if((META.organismos_sin_leer||[]).length)A.push(`No se pudo leer la lista de ${META.organismos_sin_leer.length} organismo(s) clave; puede faltar alguna licitación suya.`);
   if(hs>48)A.push(`Los datos tienen ${Math.floor(hs/24)} días: puede faltar alguna licitación nueva.`);
+  if(PLEE==='falla')A.push('No se pudo leer la lista de tus postulaciones: '+(Object.keys(PART.ofertas).length?'se muestran las últimas leídas':'no se muestran')+' y no se pueden cambiar. Prueba con «Recargar».');
   if(META.modo_ticket==='prueba')A.push('Datos leídos con un ticket de prueba.');
   $('#aviso').textContent=A.join(' ');
   $('#act').textContent=u?`Actualizado el ${u.toLocaleString('es-CL',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',hour12:false})} · ${nf(META.total_activas||0)} avisos revisados`:'Sin fecha de actualización';$('#recargar').title=$('#act').textContent;
@@ -447,7 +546,7 @@ async function carga(){
   try{const r=await fetch('data/resultados.json?_='+Date.now());if(!r.ok)throw Error(r.status);DATA=await r.json();}
   catch(e){$('#vista').innerHTML='<section class="c vac"><h3>No se pudieron leer los datos</h3><p>Prueba con «Recargar». Si sigue igual, falta correr el radar.</p></section>';return;}
   // Los demás pueden faltar: su ausencia no impide ver lo vigente. Las fichas y los descartes sólo existen en tu PC.
-  [ARCH,META,NOM,IDX,DESC]=await Promise.all([lee('data/archivo.json',[]),lee('data/meta.json',{}),lee('data/no_mostradas.json',null),lee('data/fichas/_index.json',{}),LOCAL?lee('data/descartadas.json',{}):{},LOCAL?leePrio():0]);
+  [ARCH,META,NOM,IDX,DESC]=await Promise.all([lee('data/archivo.json',[]),lee('data/meta.json',{}),lee('data/no_mostradas.json',null),lee('data/fichas/_index.json',{}),LOCAL?lee('data/descartadas.json',{}):{},LOCAL?leePrio():0,LOCAL?leePart():0]);
   FIC={};opciones();avisos();pinta();
   const C=todas().filter(x=>activa(x)||enPrio(x)).map(x=>x.codigo).filter(c=>IDX[c]);if(C.length){await Promise.all(C.map(ficha));pinta();}
 }
