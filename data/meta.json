@@ -1,26 +1,26 @@
 {
- "actualizado": "2026-12-28T22:17:48+00:00",
- "total_activas": 3302,
- "candidatas": 369,
+ "actualizado": "2026-12-29T19:54:50+00:00",
+ "total_activas": 3246,
+ "candidatas": 360,
  "corte": {
-  "candidatas_totales": 369,
-  "candidatas_organismo_clave": 86,
+  "candidatas_totales": 360,
+  "candidatas_organismo_clave": 97,
   "candidatas_linea_prioritaria": 3,
   "candidatas_fuera_del_tope": 0,
   "puntaje_de_corte": null,
   "empatadas_en_el_corte": 0,
   "organismos_que_mas_pierden": []
  },
- "resultados": 142,
- "activas_vigentes": 25,
- "en_seguimiento": 117,
+ "resultados": 144,
+ "activas_vigentes": 26,
+ "en_seguimiento": 118,
  "seguidos_manual": 2,
- "adjudicadas": 52,
+ "adjudicadas": 55,
  "retencion_dias": 92,
  "archivadas": 83,
  "adjudicadas_archivo": 61,
  "proveedores_no_publicados": {
-  "Persona natural": 11,
+  "Persona natural": 12,
   "Proveedor no publicado": 4,
   "Empresa individual": 1
  },
@@ -33,14 +33,14 @@
  },
  "organismos_sin_leer": [],
  "lecturas_fallidas": {
-  "detalle": 14,
+  "detalle": 10,
   "seguimiento": 0,
   "seguimiento_manual": 0,
   "reposicion": 0
  },
- "bytes_resultados": 234864,
+ "bytes_resultados": 238546,
  "bytes_archivo": 131349,
- "clave": 78,
+ "clave": 80,
  "rescatadas_por_organismo": 14,
  "modo_ticket": "personal",
  "regiones": [
@@ -86,16 +86,16 @@
   "Semaforizacion": 2
  },
  "por_nivel": {
-  "sin_determinar": 125,
+  "sin_determinar": 126,
   "prefactibilidad": 5,
-  "ingenieria": 11,
+  "ingenieria": 12,
   "anteproyecto": 1
  },
  "fuentes": {
   "Mercado Publico": {
    "estado": "ok",
-   "ultima_lectura_buena": "2026-12-28T22:17:48+00:00",
-   "avisos_leidos": 3302,
+   "ultima_lectura_buena": "2026-12-29T19:54:50+00:00",
+   "avisos_leidos": 3246,
    "seguimiento_post_cierre": true
   }
  }
