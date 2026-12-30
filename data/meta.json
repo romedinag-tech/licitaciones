@@ -1,24 +1,24 @@
 {
- "actualizado": "2026-12-29T19:54:50+00:00",
- "total_activas": 3246,
- "candidatas": 360,
+ "actualizado": "2026-12-30T19:17:45+00:00",
+ "total_activas": 3361,
+ "candidatas": 371,
  "corte": {
-  "candidatas_totales": 360,
-  "candidatas_organismo_clave": 97,
+  "candidatas_totales": 371,
+  "candidatas_organismo_clave": 109,
   "candidatas_linea_prioritaria": 3,
   "candidatas_fuera_del_tope": 0,
   "puntaje_de_corte": null,
   "empatadas_en_el_corte": 0,
   "organismos_que_mas_pierden": []
  },
- "resultados": 144,
- "activas_vigentes": 26,
+ "resultados": 147,
+ "activas_vigentes": 29,
  "en_seguimiento": 118,
  "seguidos_manual": 2,
- "adjudicadas": 55,
+ "adjudicadas": 53,
  "retencion_dias": 92,
- "archivadas": 83,
- "adjudicadas_archivo": 61,
+ "archivadas": 84,
+ "adjudicadas_archivo": 62,
  "proveedores_no_publicados": {
   "Persona natural": 12,
   "Proveedor no publicado": 4,
@@ -33,15 +33,15 @@
  },
  "organismos_sin_leer": [],
  "lecturas_fallidas": {
-  "detalle": 10,
+  "detalle": 8,
   "seguimiento": 0,
   "seguimiento_manual": 0,
   "reposicion": 0
  },
- "bytes_resultados": 238546,
- "bytes_archivo": 131349,
- "clave": 80,
- "rescatadas_por_organismo": 14,
+ "bytes_resultados": 242459,
+ "bytes_archivo": 133181,
+ "clave": 82,
+ "rescatadas_por_organismo": 13,
  "modo_ticket": "personal",
  "regiones": [
   "Región Aysén del General Carlos Ibáñez del Campo",
@@ -75,27 +75,26 @@
  ],
  "por_categoria": {
   "Espacio publico / PIEP": 5,
-  "Planificacion urbana / IPT": 42,
+  "Planificacion urbana / IPT": 44,
   "Transporte / movilidad": 26,
-  "Vialidad / transito": 19,
+  "Vialidad / transito": 18,
   "Anteproyecto vial": 2,
   "Prefactibilidad vial": 5,
-  "Demanda / EOD / aforos": 1,
   "Datos / SIG / encuestas": 27,
   "Concesiones / logistica": 6,
   "Semaforizacion": 2
  },
  "por_nivel": {
-  "sin_determinar": 126,
+  "sin_determinar": 127,
   "prefactibilidad": 5,
-  "ingenieria": 12,
-  "anteproyecto": 1
+  "ingenieria": 13,
+  "anteproyecto": 2
  },
  "fuentes": {
   "Mercado Publico": {
    "estado": "ok",
-   "ultima_lectura_buena": "2026-12-29T19:54:50+00:00",
-   "avisos_leidos": 3246,
+   "ultima_lectura_buena": "2026-12-30T19:17:45+00:00",
+   "avisos_leidos": 3361,
    "seguimiento_post_cierre": true
   }
  }

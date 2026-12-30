@@ -2789,6 +2789,55 @@
   "archivada": "2026-12-23"
  },
  {
+  "codigo": "619284-8-LE26",
+  "nombre": "Adquisición de suscripción de licencias Aimsun Nex",
+  "puntaje": 12,
+  "categorias": [
+   "Demanda / EOD / aforos",
+   "Vialidad / transito"
+  ],
+  "org_clave": true,
+  "rescatada_por_organismo": true,
+  "bip": "",
+  "organismo": "SUBSECRETARIA DE TRANSPORTES",
+  "unidad": "Programa de Vialidad y Transporte Urbano - Sectra",
+  "region": "Región Metropolitana de Santiago",
+  "tipo": "LE",
+  "monto": "14.000 USD",
+  "fecha_cierre": "2026-09-28T15:00",
+  "fecha_publicacion": "2026-09-10",
+  "descripcion": "El objetivo de la adquisición es disponer de todas las funcionalidades del software Aimsun Next, herramienta informática especializada orientada a la modelación de transportes, necesaria para el desarrollo de las labores estratégicas de los funcionarios y servidores públicos que se desempeñan en el Programa de Vialidad y Transporte Urbano: Sectra.",
+  "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=619284-8-LE26",
+  "estado": "Adjudicada",
+  "codigo_estado": 8,
+  "fecha_adjudicacion": "2026-11-19T08:15",
+  "fecha_apertura_tecnica": "2026-09-28T15:01",
+  "n_oferentes": 1,
+  "url_acta": "http://www.mercadopublico.cl/Procurement/Modules/RFB/StepsProcessAward/PreviewAwardAct.aspx?qs=DRmhFqLtdgmdtxphuO5pqq6DdeIXyU3D6A1bNmNVQFY=",
+  "adjudicatarios": [
+   "MODELOS COMPUTACIONALES DE TRANSPORTE LIMITADA"
+  ],
+  "adjudicacion_items": [
+   {
+    "proveedor": "MODELOS COMPUTACIONALES DE TRANSPORTE LIMITADA",
+    "cantidad": 2.0,
+    "monto_unitario": 6545.0,
+    "unidad": "Unidad"
+   }
+  ],
+  "moneda": "USD",
+  "primera_vez": "2026-09-11",
+  "repuesta": "2026-11-01",
+  "fase": "posterior",
+  "fuente": "Mercado Publico",
+  "nivel": "sin_determinar",
+  "estado_desde": "2026-12-23",
+  "fecha_consultas": "2026-09-14T23:59",
+  "fecha_visita": null,
+  "fecha_apertura_economica": "2026-09-28T15:01",
+  "archivada": "2026-12-30"
+ },
+ {
   "codigo": "660-10-LE26",
   "nombre": "DIAGNÓSTICO Y ELABORACIÓN DEL PLAN MAESTRO",
   "puntaje": 8,
