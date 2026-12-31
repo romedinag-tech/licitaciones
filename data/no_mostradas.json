@@ -1,10 +1,6 @@
 {
  "sin_leer": [
   {
-   "codigo": "727-2-CO26",
-   "nombre": "MANTENCION PREVENTIVA  EQUIPO DINAMOMETRO VLM"
-  },
-  {
    "codigo": "1051425-71-LE26",
    "nombre": "SERV. LIMPIEZAS DE FOSAS CÁMARAS Y ALCANTARILLADO"
   },
@@ -13,20 +9,36 @@
    "nombre": "MANTENCIONES DE VEHÍCULOS"
   },
   {
+   "codigo": "4809-77-LP26",
+   "nombre": "SERV. DE MANT. Y REP. CAMIONES MULTIMARCA"
+  },
+  {
    "codigo": "1004-80-LP26",
    "nombre": "ARRIENDO CAMIONES TOLVA"
   },
   {
-   "codigo": "4809-77-LP26",
-   "nombre": "SERV. DE MANT. Y REP. CAMIONES MULTIMARCA"
+   "codigo": "727-2-CO26",
+   "nombre": "MANTENCION PREVENTIVA  EQUIPO DINAMOMETRO VLM"
+  },
+  {
+   "codigo": "1051425-72-LP26",
+   "nombre": "SERV. ASEO PARA DEPENDENCIAS DRV ÑUBLE"
   },
   {
    "codigo": "5394-37-LE26",
    "nombre": "SERVICIO DE APLICACIÓN DE ENCUESTA BARÓMETRO UMAG"
   },
   {
+   "codigo": "2600-36-LE26",
+   "nombre": "Inst.luminarias vial-peatonal Camino a la Montaña"
+  },
+  {
    "codigo": "5293-40-LE26",
    "nombre": "CONCESIÓN SERVICIO APARCADERO MUNICIPAL LICANTÉN"
+  },
+  {
+   "codigo": "1431841-95-LR26",
+   "nombre": "SUMINISTRO DE SERVICIO DE SOPORTE LOGISTICO"
   },
   {
    "codigo": "1467744-3-LP26",
@@ -36,87 +48,27 @@
  "fuera_del_tope": [],
  "clave_rechazadas": [
   {
-   "codigo": "4592-31-LE26",
-   "nombre": "280 m³ de gravilla 34 para ejecutar labores de capa de protección en camino I-118 Comuna de Litueche Provincia de Cardenal Caro perteneciente a la Dirección de Vialidad de la Región del Libertador General Bernardo O’Higgins",
-   "organismo": "Dirección de Vialidad - VI Región - Provincia Cardenal Caro",
-   "razon": "obra/no-estudio"
-  },
-  {
    "codigo": "4592-30-LE26",
    "nombre": "190 m³ de gravilla 38 para ejecutar labores de capa de protección en camino I-118 Comuna de Litueche Provincia de Cardenal Caro perteneciente a la Dirección de Vialidad de la Región del Libertador General Bernardo O’Higgins",
    "organismo": "Dirección de Vialidad - VI Región - Provincia Cardenal Caro",
    "razon": "obra/no-estudio"
   },
   {
-   "codigo": "5048-67-O126",
-   "nombre": "AIF OBRA ENLACE QUINTERO TRAMO I, R. VALPARAISO",
+   "codigo": "1340-88-LE26",
+   "nombre": "Cierre Perimetral y mejoramiento integral para accesos al recinto Puente Cau Cau Lado Norte y Sur – Dirección de Vialidad Región de Los Ríos",
+   "organismo": "Dirección de Vialidad - XIV Región - Dirección Regional",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "4592-31-LE26",
+   "nombre": "280 m³ de gravilla 34 para ejecutar labores de capa de protección en camino I-118 Comuna de Litueche Provincia de Cardenal Caro perteneciente a la Dirección de Vialidad de la Región del Libertador General Bernardo O’Higgins",
+   "organismo": "Dirección de Vialidad - VI Región - Provincia Cardenal Caro",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "5048-98-O126",
+   "nombre": "MEJ RUTA 7 SECTOR PTE CHUCAO - PORTEZUELO, AYSÉN",
    "organismo": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "2216-44-O126",
-   "nombre": "SERVICIO DE ASESORÍA EN MATERIA JURÍDICA INTEGRAL PARA CONTRATOS DE CONCESI",
-   "organismo": "MOP Dirección General de Concesiones",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "5283-18-O126",
-   "nombre": "AIF Global Mixta Sector Sur Oriente Etapa III",
-   "organismo": "Dirección de Vialidad - XI Región - Licitación de Obras",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "5048-99-O126",
-   "nombre": "OBRA MEJORAMIENTO RUTA 226, RUTA 5 - LAGUNITAS, R. LOS LAGOS",
-   "organismo": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "5048-73-O126",
-   "nombre": "PRECAL OPERACIÓN Y MANTENIMIENTO PTE CHACAO",
-   "organismo": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "2010-26-O126",
-   "nombre": "CONSERVACIÓN GLOBAL MIXTO PROVINCIA DE SAN FELIPE,ETAPA V,REGIÓN VALPO",
-   "organismo": "Dirección de Vialidad - V Región - Licitación de Obras",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "1081-1-L126",
-   "nombre": "SERVICIO DE ASEO DEPENDENCIAS DCYF REGIONAL",
-   "organismo": "Dirección de Contabilidad y Finanzas - XI Región",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "5261-30-O126",
-   "nombre": "Global Mixta Elqui rural V etapa",
-   "organismo": "Dirección de Vialidad - IV Región - Licitación de Obras",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "1068829-31-O126",
-   "nombre": "AIT CCBB, MODULO 14, COELEMU, REGION DE ÑUBLE",
-   "organismo": "Dirección de Vialidad - DR Ñuble - Licitación Obra",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "1909-12-LP26",
-   "nombre": "Sumin. transp. y desc. 700 m3 mezcla asfáltica",
-   "organismo": "Dirección de Vialidad - RM - Provincia de Cordillera",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "589713-25-O126",
-   "nombre": "MEJ. RUTA Y-71, PORVENIR-ONAISSIN, TRAMO I, ET. 3, DM 36.000 AL 42.870,50",
-   "organismo": "Dirección de Vialidad - XII Región - Lic de Obras",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "1024-71-LE26",
-   "nombre": "ARRIENDO OFICINAS MODULARES PROVINCIAL DVRT",
-   "organismo": "Dirección de Vialidad - I Región - Dirección Regional",
    "razon": "obra/no-estudio"
   },
   {
@@ -126,57 +78,117 @@
    "razon": "obra/no-estudio"
   },
   {
+   "codigo": "979-43-LR26",
+   "nombre": "Servicio de seguridad para dependencia de la D.V.",
+   "organismo": "Dirección de Vialidad - Nivel Central - Abastecimiento",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "5048-82-O126",
+   "nombre": "MEJ RUTA 7 SUR, ALC. CASCADA-SAN SEBASTIÁN, TR. RIO IBAÑEZ, AYSÉN",
+   "organismo": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "587-48-LP26",
+   "nombre": "SELICO 381 LICENCIAS ADOBE O EQUIVALENTE",
+   "organismo": "Ministerio de Vivienda y Urbanismo(766)",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "5048-99-O126",
+   "nombre": "OBRA MEJORAMIENTO RUTA 226, RUTA 5 - LAGUNITAS, R. LOS LAGOS",
+   "organismo": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "1369-22-O126",
+   "nombre": "Conservacion Caminos Basicos, Ruta SRol, s: Caspana - Ayquina.",
+   "organismo": "Direccion de Vialidad - II Región - Licitación de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "642-46-B226",
+   "nombre": "Mejoramiento Avenida Pedro Aguirre Cerda ",
+   "organismo": "SERVIU VI REGION",
+   "razon": "obra/no-estudio"
+  },
+  {
    "codigo": "587-61-LP26",
    "nombre": "SELICO 513 SERVICIO MANTENCIÓN AIRE ACONDICIONADO",
    "organismo": "Ministerio de Vivienda y Urbanismo(766)",
    "razon": "obra/no-estudio"
   },
   {
-   "codigo": "653-26-O126",
-   "nombre": "Construcción de Centro Comunitario y habilitación inicial del entorno Villa",
-   "organismo": "SERVICIO DE VIVIENDA Y URBANIZACION VII REGION",
+   "codigo": "1024-71-LE26",
+   "nombre": "ARRIENDO OFICINAS MODULARES PROVINCIAL DVRT",
+   "organismo": "Dirección de Vialidad - I Región - Dirección Regional",
    "razon": "obra/no-estudio"
   },
   {
-   "codigo": "1068829-30-O126",
-   "nombre": "CAMINOS BASICOS, GRUPO 14, COMUNA DE COELEMU, ITATA, REGION ÑUBLE",
+   "codigo": "2216-41-O126",
+   "nombre": "AIF Explo. Grupo Interurbano Zona Costa Norte ",
+   "organismo": "MOP Dirección General de Concesiones",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "2261-55-O126",
+   "nombre": "Conserv. Red Vial Granular Labranza-Zanja Chapod, comuna de Padre Las Casas",
+   "organismo": "Dirección de Vialidad - IX Región - Licitación de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "2216-39-O126",
+   "nombre": "AIF Grupo Interurbano Centro – Oriente",
+   "organismo": "MOP Dirección General de Concesiones",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "2216-44-O126",
+   "nombre": "SERVICIO DE ASESORÍA EN MATERIA JURÍDICA INTEGRAL PARA CONTRATOS DE CONCESI",
+   "organismo": "MOP Dirección General de Concesiones",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "1068829-33-O126",
+   "nombre": "TERMINACIÓN CONSERVACIÓN RUTINARIA, PUNILLA, NORTE Y PONIENTE",
    "organismo": "Dirección de Vialidad - DR Ñuble - Licitación Obra",
    "razon": "obra/no-estudio"
   },
   {
-   "codigo": "642-45-O126",
-   "nombre": "PPP 35° LLAMADO GRUPO 3",
-   "organismo": "SERVIU VI REGION",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "5048-100-O126",
-   "nombre": "O.MEJORAMIENTO RUTA Y-71, PORVENIR- ONAISSIN, REG.MAGALLANES",
+   "codigo": "5048-19-O126",
+   "nombre": "OBRA ENLACE QUINTERO TRAMO I, R. VALPARAISO",
    "organismo": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
    "razon": "obra/no-estudio"
   },
   {
-   "codigo": "1297-62-O126",
-   "nombre": "CONS. GLOBAL MIXTO SECTOR PARRAL Y RETIRO SUR",
+   "codigo": "1297-64-O126",
+   "nombre": "CONS. GLOBAL SECTOR MOLINA Y SAGRADA FAMILIA",
    "organismo": "Dirección de Vialidad - VII Región - Licitación de Obras",
    "razon": "obra/no-estudio"
   },
   {
-   "codigo": "5261-32-O126",
-   "nombre": "Global Mix Limarí Norte IV",
-   "organismo": "Dirección de Vialidad - IV Región - Licitación de Obras",
+   "codigo": "979-91-LP26",
+   "nombre": "Contratación del servicio de reparaciones y mejoramiento de infraestructura para diversas dependencias del recinto de Maestranza.",
+   "organismo": "Dirección de Vialidad - Nivel Central - Abastecimiento",
    "razon": "obra/no-estudio"
   },
   {
-   "codigo": "331-32-O126",
-   "nombre": "GLOBAL MIXTO PROVINCIA DE STGO",
-   "organismo": "Dirección de Vialidad - RM - Licitación de Obras",
+   "codigo": "2216-45-O126",
+   "nombre": "ASESORÍA INTEGRAL EN MATERIAS MEDIOAMBIENTALES Y TERRITORIALES PARA CONTRAT",
+   "organismo": "MOP Dirección General de Concesiones",
    "razon": "obra/no-estudio"
   },
   {
-   "codigo": "2262-19-O126",
-   "nombre": "PUENTE LA CANDELARIA ",
-   "organismo": "Dirección de Vialidad - VI Región - Licitación de Obras",
+   "codigo": "5048-71-O126",
+   "nombre": "AIF TERMINACION MEJORAMIENTO RUTA 7 SUR, SEC: MURTA",
+   "organismo": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "642-44-O126",
+   "nombre": "PPP 35° LLAMADO",
+   "organismo": "SERVIU VI REGION",
    "razon": "obra/no-estudio"
   },
   {
@@ -186,9 +198,21 @@
    "razon": "obra/no-estudio"
   },
   {
-   "codigo": "2010-25-O126",
-   "nombre": "CONSERVACIÓN GLOBAL MIXTO PROVINCIA DE LOS ANDES,ETAPA V,REGIÓN VALPO",
-   "organismo": "Dirección de Vialidad - V Región - Licitación de Obras",
+   "codigo": "6-44-LP26",
+   "nombre": "SERVICIOS DE ASISTENCIA TÉCNICA JURÍDICA Y SOCIAL",
+   "organismo": "SERVIU I Región",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "331-32-O126",
+   "nombre": "GLOBAL MIXTO PROVINCIA DE STGO",
+   "organismo": "Dirección de Vialidad - RM - Licitación de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "2262-25-O126",
+   "nombre": "AIF LA CANDELARIA ",
+   "organismo": "Dirección de Vialidad - VI Región - Licitación de Obras",
    "razon": "obra/no-estudio"
   },
   {
@@ -198,26 +222,8 @@
    "razon": "obra/no-estudio"
   },
   {
-   "codigo": "1280-59-LE26",
-   "nombre": "SERVICIO DE EMPALME ELECTRICO",
-   "organismo": "Direccion de Vialidad - XI Región - Provincia de Cochrane",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "995-23-LP26",
-   "nombre": "ADQUISICION DE 3.250 TON. DE CLORURO DE MAGNESIO HEXAHIDRATADO",
-   "organismo": "Dirección de Vialidad - III Región - Provincia de Copiapó",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "998-50-LE26",
-   "nombre": "SERVICIO LIMPIEZA ESTANQUES Y SUM. AGUA POTABLE",
-   "organismo": "Dirección de Vialidad - VIII Región - Dirección Regional",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "712307-104-LE26",
-   "nombre": "INSPECCIÓN Y DIAGNÓSTICO DEL SISTEMA ELÉCTRICO E ILUMINACIÓN ORNAMENTAL DEL PUENTE TRENG TRENG KAY KAY",
+   "codigo": "712307-99-LP26",
+   "nombre": "REPOSICIÓN PUENTE PUYEHUE LASTARRIA COMUNA DE GORBEA",
    "organismo": "Licitaciones y Costos",
    "razon": "obra/no-estudio"
   },
@@ -228,129 +234,9 @@
    "razon": "obra/no-estudio"
   },
   {
-   "codigo": "5048-71-O126",
-   "nombre": "AIF TERMINACION MEJORAMIENTO RUTA 7 SUR, SEC: MURTA",
-   "organismo": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "2216-36-O126",
-   "nombre": "AIF Hospitales de Maipú y La Florida",
-   "organismo": "MOP Dirección General de Concesiones",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "5048-96-O126",
-   "nombre": "MEJ. RUTA 7 NORTE, SECTOR: LAS PULGAS – PUENTE UNIÓN, R. AYSÉN.",
-   "organismo": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "5048-49-O126",
-   "nombre": "AIF “REPOSICIÓN RUTA N-59-Q, SECTOR CHILLÁN - YUNGAY",
-   "organismo": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "5750-17-LE26",
-   "nombre": "Adquisición de terminales de abatimiento para barreras prefabricadas",
-   "organismo": "Dirección de Vialidad - XV Región - Dirección Regional",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "6-41-O126",
-   "nombre": "DESARME Y LIMPIEZA DE SITIOS CAMPAMENTO CANADELA, A.H, R. TARAPACÁ",
-   "organismo": "SERVIU I Región",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "979-91-LP26",
-   "nombre": "Contratación del servicio de reparaciones y mejoramiento de infraestructura para diversas dependencias del recinto de Maestranza.",
-   "organismo": "Dirección de Vialidad - Nivel Central - Abastecimiento",
-   "razon": "obra/no-estudio"
-  },
-  {
    "codigo": "5268-19-O126",
    "nombre": "AIF CG SERIE PU LOS ÁNGELES ETAPA II",
    "organismo": "Dirección de Vialidad - VIII Región - Licitación de Obras",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "2216-45-O126",
-   "nombre": "ASESORÍA INTEGRAL EN MATERIAS MEDIOAMBIENTALES Y TERRITORIALES PARA CONTRAT",
-   "organismo": "MOP Dirección General de Concesiones",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "1369-22-O126",
-   "nombre": "Conservacion Caminos Basicos, Ruta SRol, s: Caspana - Ayquina.",
-   "organismo": "Direccion de Vialidad - II Región - Licitación de Obras",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "587-66-LE26",
-   "nombre": "SELICO 681-202 Servicio Levantamiento Planimétrico",
-   "organismo": "Ministerio de Vivienda y Urbanismo(766)",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "2216-34-O126",
-   "nombre": "AIF Ruta 57 Santiago Colina Los andes ",
-   "organismo": "MOP Dirección General de Concesiones",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "5048-19-O126",
-   "nombre": "OBRA ENLACE QUINTERO TRAMO I, R. VALPARAISO",
-   "organismo": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "642-46-B226",
-   "nombre": "Mejoramiento Avenida Pedro Aguirre Cerda ",
-   "organismo": "SERVIU VI REGION",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "6-44-LP26",
-   "nombre": "SERVICIOS DE ASISTENCIA TÉCNICA JURÍDICA Y SOCIAL",
-   "organismo": "SERVIU I Región",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "5048-101-O126",
-   "nombre": "AIF MEJ RUTA 7 CASCADA SAN SEBASTIAN TRAMO; KM 737,031 A KM 752,031 AYSEN",
-   "organismo": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "4591-29-LP26",
-   "nombre": "Servicio de vigilancia y custodia de maquinarias vehículos pesados y equipos utilizados en faenas de la Administración Directa aparcadero ubicado en recinto fiscal de San Fernando y Santa Cruz de la Provincia de Colchagua perteneciente a la Dirección d",
-   "organismo": "Dirección de Vialidad - VI Región - Provincia Colchagua",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "6-42-O126",
-   "nombre": "ACCIONES DE CIERRE:DESARME,LIMPIEZA E INHABILITACIÓN, A.H.",
-   "organismo": "SERVIU I Región",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "5751-46-LP26",
-   "nombre": "SERVICIOS DE VIGILANCIA PERIODOS 2027 y 2028",
-   "organismo": "Serviu Región de Los Ríos - Valdivia",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "587-48-LP26",
-   "nombre": "SELICO 381 LICENCIAS ADOBE O EQUIVALENTE",
-   "organismo": "Ministerio de Vivienda y Urbanismo(766)",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "5750-16-LP26",
-   "nombre": "Serv. Mant. y Reparac. Maquinaria KOMATSU y BOMAG.",
-   "organismo": "Dirección de Vialidad - XV Región - Dirección Regional",
    "razon": "obra/no-estudio"
   },
   {
@@ -360,33 +246,75 @@
    "razon": "obra/no-estudio"
   },
   {
-   "codigo": "5048-20-O126",
-   "nombre": "REPOSICIÓN RUTA N-59-Q, S: CHILLÁN - YUNGAY, TRAMO II, REGIÓN DE ÑUBLE",
-   "organismo": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "6-36-LP26",
-   "nombre": "AFTO-CONSERVACIÓN CALZADAS SECTOR SUR IQQ",
+   "codigo": "6-45-LE26",
+   "nombre": "ASISTENCIA TÉCNICA 4 PROFESIONALES SOCIALES A.H.",
    "organismo": "SERVIU I Región",
    "razon": "obra/no-estudio"
   },
   {
-   "codigo": "1004-84-LP26",
-   "nombre": "MATERIAL GRANULAR TRATAMIENTOS SUPERFICIALES",
-   "organismo": "Dirección de Vialidad - XI Región - Provincia de Coyhaique",
+   "codigo": "2261-53-O126",
+   "nombre": "Conservación de Pavimentos Rurales Ruta S-324 Labranza-Trañi Trañi",
+   "organismo": "Dirección de Vialidad - IX Región - Licitación de Obras",
    "razon": "obra/no-estudio"
   },
   {
-   "codigo": "712307-99-LP26",
-   "nombre": "REPOSICIÓN PUENTE PUYEHUE LASTARRIA COMUNA DE GORBEA",
-   "organismo": "Licitaciones y Costos",
+   "codigo": "2216-34-O126",
+   "nombre": "AIF Ruta 57 Santiago Colina Los andes ",
+   "organismo": "MOP Dirección General de Concesiones",
    "razon": "obra/no-estudio"
   },
   {
-   "codigo": "5895-38-O126",
-   "nombre": "AIF Global Mixto NSyPU Valdivia, Sector Cordillera",
-   "organismo": "Dirección de Vialidad - XIV Región - Licitación de Obras",
+   "codigo": "1068829-32-O126",
+   "nombre": "TERMINACIÓN CONSERVACIÓN RUTINARIA, DIGUILLÍN, SUR Y ORIENTE",
+   "organismo": "Dirección de Vialidad - DR Ñuble - Licitación Obra",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "2216-36-O126",
+   "nombre": "AIF Hospitales de Maipú y La Florida",
+   "organismo": "MOP Dirección General de Concesiones",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "653-30-O126",
+   "nombre": "CONS. SIST. SEC. RED DE AGUAS LLUVIAS, REGION DEL MAULE 2do LLAMADO",
+   "organismo": "SERVICIO DE VIVIENDA Y URBANIZACION VII REGION",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "2216-40-O126",
+   "nombre": "AIF Explo. Autopistas de la Región de Antofagasta.",
+   "organismo": "MOP Dirección General de Concesiones",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "653-25-O126",
+   "nombre": "31 llamado PPP CALLE VIAL CONSTITUCION",
+   "organismo": "SERVICIO DE VIVIENDA Y URBANIZACION VII REGION",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "653-26-O126",
+   "nombre": "Construcción de Centro Comunitario y habilitación inicial del entorno Villa",
+   "organismo": "SERVICIO DE VIVIENDA Y URBANIZACION VII REGION",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "998-52-LE26",
+   "nombre": "Servicio de Fumigación y control de plagas",
+   "organismo": "Dirección de Vialidad - VIII Región - Dirección Regional",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "5268-50-O126",
+   "nombre": "CP Q-699 KM 4,7 AL KM 22 COMUNA ALTO BIOBÍO, PROVINCIA DE BIOBIO",
+   "organismo": "Dirección de Vialidad - VIII Región - Licitación de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "1068829-31-O126",
+   "nombre": "AIT CCBB, MODULO 14, COELEMU, REGION DE ÑUBLE",
+   "organismo": "Dirección de Vialidad - DR Ñuble - Licitación Obra",
    "razon": "obra/no-estudio"
   },
   {
@@ -396,9 +324,255 @@
    "razon": "obra/no-estudio"
   },
   {
-   "codigo": "5048-98-O126",
-   "nombre": "MEJ RUTA 7 SECTOR PTE CHUCAO - PORTEZUELO, AYSÉN",
+   "codigo": "2262-26-O126",
+   "nombre": "AIF GLOBAL COLCHAGUA NOR PONIENTE ",
+   "organismo": "Dirección de Vialidad - VI Región - Licitación de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "5048-100-O126",
+   "nombre": "O.MEJORAMIENTO RUTA Y-71, PORVENIR- ONAISSIN, REG.MAGALLANES",
    "organismo": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "1068829-34-O126",
+   "nombre": "TERMINACIÓN CONSERVACIÓN RUTINARIA, PUNILLA, SUR Y ORIENTE",
+   "organismo": "Dirección de Vialidad - DR Ñuble - Licitación Obra",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "5048-20-O126",
+   "nombre": "REPOSICIÓN RUTA N-59-Q, S: CHILLÁN - YUNGAY, TRAMO II, REGIÓN DE ÑUBLE",
+   "organismo": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "5750-16-LP26",
+   "nombre": "Serv. Mant. y Reparac. Maquinaria KOMATSU y BOMAG.",
+   "organismo": "Dirección de Vialidad - XV Región - Dirección Regional",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "587-66-LE26",
+   "nombre": "SELICO 681-202 Servicio Levantamiento Planimétrico",
+   "organismo": "Ministerio de Vivienda y Urbanismo(766)",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "1004-84-LP26",
+   "nombre": "MATERIAL GRANULAR TRATAMIENTOS SUPERFICIALES",
+   "organismo": "Dirección de Vialidad - XI Región - Provincia de Coyhaique",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "5261-32-O126",
+   "nombre": "Global Mix Limarí Norte IV",
+   "organismo": "Dirección de Vialidad - IV Región - Licitación de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "589713-25-O126",
+   "nombre": "MEJ. RUTA Y-71, PORVENIR-ONAISSIN, TRAMO I, ET. 3, DM 36.000 AL 42.870,50",
+   "organismo": "Dirección de Vialidad - XII Región - Lic de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "4591-29-LP26",
+   "nombre": "Servicio de vigilancia y custodia de maquinarias vehículos pesados y equipos utilizados en faenas de la Administración Directa aparcadero ubicado en recinto fiscal de San Fernando y Santa Cruz de la Provincia de Colchagua perteneciente a la Dirección d",
+   "organismo": "Dirección de Vialidad - VI Región - Provincia Colchagua",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "5048-49-O126",
+   "nombre": "AIF “REPOSICIÓN RUTA N-59-Q, SECTOR CHILLÁN - YUNGAY",
+   "organismo": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "5283-18-O126",
+   "nombre": "AIF Global Mixta Sector Sur Oriente Etapa III",
+   "organismo": "Dirección de Vialidad - XI Región - Licitación de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "5750-17-LE26",
+   "nombre": "Adquisición de terminales de abatimiento para barreras prefabricadas",
+   "organismo": "Dirección de Vialidad - XV Región - Dirección Regional",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "995-23-LP26",
+   "nombre": "ADQUISICION DE 3.250 TON. DE CLORURO DE MAGNESIO HEXAHIDRATADO",
+   "organismo": "Dirección de Vialidad - III Región - Provincia de Copiapó",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "5048-101-O126",
+   "nombre": "AIF MEJ RUTA 7 CASCADA SAN SEBASTIAN TRAMO; KM 737,031 A KM 752,031 AYSEN",
+   "organismo": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "5261-31-O126",
+   "nombre": "Cons Global Mix Limari Central V etapa",
+   "organismo": "Dirección de Vialidad - IV Región - Licitación de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "2262-19-O126",
+   "nombre": "PUENTE LA CANDELARIA ",
+   "organismo": "Dirección de Vialidad - VI Región - Licitación de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "6-36-LP26",
+   "nombre": "AFTO-CONSERVACIÓN CALZADAS SECTOR SUR IQQ",
+   "organismo": "SERVIU I Región",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "6-42-O126",
+   "nombre": "ACCIONES DE CIERRE:DESARME,LIMPIEZA E INHABILITACIÓN, A.H.",
+   "organismo": "SERVIU I Región",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "2010-26-O126",
+   "nombre": "CONSERVACIÓN GLOBAL MIXTO PROVINCIA DE SAN FELIPE,ETAPA V,REGIÓN VALPO",
+   "organismo": "Dirección de Vialidad - V Región - Licitación de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "1030-29-LP26",
+   "nombre": "CONVENIO SERVICIO VIGILANCIA",
+   "organismo": "Dirección de Vialidad - XII Región - Provincia U. Esperanza",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "5751-46-LP26",
+   "nombre": "SERVICIOS DE VIGILANCIA PERIODOS 2027 y 2028",
+   "organismo": "Serviu Región de Los Ríos - Valdivia",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "1068829-30-O126",
+   "nombre": "CAMINOS BASICOS, GRUPO 14, COMUNA DE COELEMU, ITATA, REGION ÑUBLE",
+   "organismo": "Dirección de Vialidad - DR Ñuble - Licitación Obra",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "587-65-LP26",
+   "nombre": "SELICO 512 - Normalización de Ascensores",
+   "organismo": "Ministerio de Vivienda y Urbanismo(766)",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "2010-25-O126",
+   "nombre": "CONSERVACIÓN GLOBAL MIXTO PROVINCIA DE LOS ANDES,ETAPA V,REGIÓN VALPO",
+   "organismo": "Dirección de Vialidad - V Región - Licitación de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "5283-21-O126",
+   "nombre": "CONSERVACIÓN GLOBAL MIXTO, SECTOR CUENCA RIO CISNES ETAPA III",
+   "organismo": "Dirección de Vialidad - XI Región - Licitación de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "5261-30-O126",
+   "nombre": "Global Mixta Elqui rural V etapa",
+   "organismo": "Dirección de Vialidad - IV Región - Licitación de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "6-41-O126",
+   "nombre": "DESARME Y LIMPIEZA DE SITIOS CAMPAMENTO CANADELA, A.H, R. TARAPACÁ",
+   "organismo": "SERVIU I Región",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "642-45-O126",
+   "nombre": "PPP 35° LLAMADO GRUPO 3",
+   "organismo": "SERVIU VI REGION",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "1004-82-LP26",
+   "nombre": "SUMINISTRO DE EMULSIONES ASFALTICAS RUTA X-687",
+   "organismo": "Dirección de Vialidad - XI Región - Provincia de Coyhaique",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "712307-103-LP26",
+   "nombre": "Supervisión de avance de obras DS. N° 1 proyectos Condominio Parque Rio Proyecto Parque Rio Etapa 2 y Condominio Pablo Neruda",
+   "organismo": "Licitaciones y Costos",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "998-51-LP26",
+   "nombre": "MEZCLA ASF. EN CALIENTE Alto Los Patos-Pitraleo",
+   "organismo": "Dirección de Vialidad - VIII Región - Dirección Regional",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "1909-12-LP26",
+   "nombre": "Sumin. transp. y desc. 700 m3 mezcla asfáltica",
+   "organismo": "Dirección de Vialidad - RM - Provincia de Cordillera",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "5048-67-O126",
+   "nombre": "AIF OBRA ENLACE QUINTERO TRAMO I, R. VALPARAISO",
+   "organismo": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "589713-24-O126",
+   "nombre": "REPOSICIÓN PUENTE RÍO PESCADO, RUTA 9 NORTE, REGIÓN DE MAGALLANES",
+   "organismo": "Dirección de Vialidad - XII Región - Lic de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "1340-87-LP26",
+   "nombre": "Contrato del Servicio de arriendo de camión plano doble cabina para carga de 35 a 5 toneladas para labores de la cuadrilla de asfalto Provincia de Valdivia – Región de los Ríos.",
+   "organismo": "Dirección de Vialidad - XIV Región - Dirección Regional",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "5895-38-O126",
+   "nombre": "AIF Global Mixto NSyPU Valdivia, Sector Cordillera",
+   "organismo": "Dirección de Vialidad - XIV Región - Licitación de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "1297-62-O126",
+   "nombre": "CONS. GLOBAL MIXTO SECTOR PARRAL Y RETIRO SUR",
+   "organismo": "Dirección de Vialidad - VII Región - Licitación de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "5895-37-O126",
+   "nombre": "AIF Global Mixto NSyPU Valdivia Norte -Cordillera",
+   "organismo": "Dirección de Vialidad - XIV Región - Licitación de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "5048-96-O126",
+   "nombre": "MEJ. RUTA 7 NORTE, SECTOR: LAS PULGAS – PUENTE UNIÓN, R. AYSÉN.",
+   "organismo": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "5048-73-O126",
+   "nombre": "PRECAL OPERACIÓN Y MANTENIMIENTO PTE CHACAO",
+   "organismo": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
+   "razon": "obra/no-estudio"
+  },
+  {
+   "codigo": "712307-104-LE26",
+   "nombre": "INSPECCIÓN Y DIAGNÓSTICO DEL SISTEMA ELÉCTRICO E ILUMINACIÓN ORNAMENTAL DEL PUENTE TRENG TRENG KAY KAY",
+   "organismo": "Licitaciones y Costos",
    "razon": "obra/no-estudio"
   },
   {
@@ -420,117 +594,9 @@
    "razon": "obra/no-estudio"
   },
   {
-   "codigo": "587-65-LP26",
-   "nombre": "SELICO 512 - Normalización de Ascensores",
-   "organismo": "Ministerio de Vivienda y Urbanismo(766)",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "2262-26-O126",
-   "nombre": "AIF GLOBAL COLCHAGUA NOR PONIENTE ",
-   "organismo": "Dirección de Vialidad - VI Región - Licitación de Obras",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "5048-82-O126",
-   "nombre": "MEJ RUTA 7 SUR, ALC. CASCADA-SAN SEBASTIÁN, TR. RIO IBAÑEZ, AYSÉN",
-   "organismo": "Dirección de Vialidad - Nivel Central - Licitación de Obras",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "2216-39-O126",
-   "nombre": "AIF Grupo Interurbano Centro – Oriente",
-   "organismo": "MOP Dirección General de Concesiones",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "5261-31-O126",
-   "nombre": "Cons Global Mix Limari Central V etapa",
-   "organismo": "Dirección de Vialidad - IV Región - Licitación de Obras",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "2261-53-O126",
-   "nombre": "Conservación de Pavimentos Rurales Ruta S-324 Labranza-Trañi Trañi",
-   "organismo": "Dirección de Vialidad - IX Región - Licitación de Obras",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "1030-29-LP26",
-   "nombre": "CONVENIO SERVICIO VIGILANCIA",
-   "organismo": "Dirección de Vialidad - XII Región - Provincia U. Esperanza",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "653-30-O126",
-   "nombre": "CONS. SIST. SEC. RED DE AGUAS LLUVIAS, REGION DEL MAULE 2do LLAMADO",
-   "organismo": "SERVICIO DE VIVIENDA Y URBANIZACION VII REGION",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "2262-25-O126",
-   "nombre": "AIF LA CANDELARIA ",
-   "organismo": "Dirección de Vialidad - VI Región - Licitación de Obras",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "1004-82-LP26",
-   "nombre": "SUMINISTRO DE EMULSIONES ASFALTICAS RUTA X-687",
-   "organismo": "Dirección de Vialidad - XI Región - Provincia de Coyhaique",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "5268-50-O126",
-   "nombre": "CP Q-699 KM 4,7 AL KM 22 COMUNA ALTO BIOBÍO, PROVINCIA DE BIOBIO",
-   "organismo": "Dirección de Vialidad - VIII Región - Licitación de Obras",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "1297-64-O126",
-   "nombre": "CONS. GLOBAL SECTOR MOLINA Y SAGRADA FAMILIA",
-   "organismo": "Dirección de Vialidad - VII Región - Licitación de Obras",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "5895-37-O126",
-   "nombre": "AIF Global Mixto NSyPU Valdivia Norte -Cordillera",
-   "organismo": "Dirección de Vialidad - XIV Región - Licitación de Obras",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "998-52-LE26",
-   "nombre": "Servicio de Fumigación y control de plagas",
+   "codigo": "998-50-LE26",
+   "nombre": "SERVICIO LIMPIEZA ESTANQUES Y SUM. AGUA POTABLE",
    "organismo": "Dirección de Vialidad - VIII Región - Dirección Regional",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "653-25-O126",
-   "nombre": "31 llamado PPP CALLE VIAL CONSTITUCION",
-   "organismo": "SERVICIO DE VIVIENDA Y URBANIZACION VII REGION",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "6-45-LE26",
-   "nombre": "ASISTENCIA TÉCNICA 4 PROFESIONALES SOCIALES A.H.",
-   "organismo": "SERVIU I Región",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "642-44-O126",
-   "nombre": "PPP 35° LLAMADO",
-   "organismo": "SERVIU VI REGION",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "998-51-LP26",
-   "nombre": "MEZCLA ASF. EN CALIENTE Alto Los Patos-Pitraleo",
-   "organismo": "Dirección de Vialidad - VIII Región - Dirección Regional",
-   "razon": "obra/no-estudio"
-  },
-  {
-   "codigo": "589713-24-O126",
-   "nombre": "REPOSICIÓN PUENTE RÍO PESCADO, RUTA 9 NORTE, REGIÓN DE MAGALLANES",
-   "organismo": "Dirección de Vialidad - XII Región - Lic de Obras",
    "razon": "obra/no-estudio"
   }
  ]

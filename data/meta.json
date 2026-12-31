@@ -1,26 +1,26 @@
 {
- "actualizado": "2026-12-30T19:17:45+00:00",
- "total_activas": 3361,
- "candidatas": 371,
+ "actualizado": "2026-12-31T19:44:37+00:00",
+ "total_activas": 3526,
+ "candidatas": 401,
  "corte": {
-  "candidatas_totales": 371,
-  "candidatas_organismo_clave": 109,
+  "candidatas_totales": 401,
+  "candidatas_organismo_clave": 121,
   "candidatas_linea_prioritaria": 3,
   "candidatas_fuera_del_tope": 0,
   "puntaje_de_corte": null,
   "empatadas_en_el_corte": 0,
   "organismos_que_mas_pierden": []
  },
- "resultados": 147,
- "activas_vigentes": 29,
- "en_seguimiento": 118,
+ "resultados": 148,
+ "activas_vigentes": 32,
+ "en_seguimiento": 116,
  "seguidos_manual": 2,
  "adjudicadas": 53,
  "retencion_dias": 92,
- "archivadas": 84,
- "adjudicadas_archivo": 62,
+ "archivadas": 86,
+ "adjudicadas_archivo": 64,
  "proveedores_no_publicados": {
-  "Persona natural": 12,
+  "Persona natural": 13,
   "Proveedor no publicado": 4,
   "Empresa individual": 1
  },
@@ -33,14 +33,14 @@
  },
  "organismos_sin_leer": [],
  "lecturas_fallidas": {
-  "detalle": 8,
+  "detalle": 11,
   "seguimiento": 0,
   "seguimiento_manual": 0,
   "reposicion": 0
  },
- "bytes_resultados": 242459,
- "bytes_archivo": 133181,
- "clave": 82,
+ "bytes_resultados": 243574,
+ "bytes_archivo": 136785,
+ "clave": 83,
  "rescatadas_por_organismo": 13,
  "modo_ticket": "personal",
  "regiones": [
@@ -76,25 +76,25 @@
  "por_categoria": {
   "Espacio publico / PIEP": 5,
   "Planificacion urbana / IPT": 44,
-  "Transporte / movilidad": 26,
+  "Transporte / movilidad": 25,
   "Vialidad / transito": 18,
   "Anteproyecto vial": 2,
   "Prefactibilidad vial": 5,
   "Datos / SIG / encuestas": 27,
-  "Concesiones / logistica": 6,
+  "Concesiones / logistica": 8,
   "Semaforizacion": 2
  },
  "por_nivel": {
-  "sin_determinar": 127,
+  "sin_determinar": 129,
   "prefactibilidad": 5,
-  "ingenieria": 13,
+  "ingenieria": 12,
   "anteproyecto": 2
  },
  "fuentes": {
   "Mercado Publico": {
    "estado": "ok",
-   "ultima_lectura_buena": "2026-12-30T19:17:45+00:00",
-   "avisos_leidos": 3361,
+   "ultima_lectura_buena": "2026-12-31T19:44:37+00:00",
+   "avisos_leidos": 3526,
    "seguimiento_post_cierre": true
   }
  }
