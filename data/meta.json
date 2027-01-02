@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-01T19:40:36+00:00",
- "total_activas": 3535,
- "candidatas": 401,
+ "actualizado": "2027-01-02T18:10:48+00:00",
+ "total_activas": 3539,
+ "candidatas": 403,
  "corte": {
-  "candidatas_totales": 401,
+  "candidatas_totales": 403,
   "candidatas_organismo_clave": 123,
   "candidatas_linea_prioritaria": 3,
   "candidatas_fuera_del_tope": 0,
@@ -11,14 +11,14 @@
   "empatadas_en_el_corte": 0,
   "organismos_que_mas_pierden": []
  },
- "resultados": 148,
+ "resultados": 147,
  "activas_vigentes": 32,
- "en_seguimiento": 116,
+ "en_seguimiento": 115,
  "seguidos_manual": 2,
- "adjudicadas": 53,
+ "adjudicadas": 52,
  "retencion_dias": 92,
- "archivadas": 86,
- "adjudicadas_archivo": 64,
+ "archivadas": 87,
+ "adjudicadas_archivo": 65,
  "proveedores_no_publicados": {
   "Persona natural": 13,
   "Proveedor no publicado": 4,
@@ -38,8 +38,8 @@
   "seguimiento_manual": 0,
   "reposicion": 0
  },
- "bytes_resultados": 243574,
- "bytes_archivo": 136785,
+ "bytes_resultados": 241803,
+ "bytes_archivo": 138469,
  "clave": 83,
  "rescatadas_por_organismo": 13,
  "modo_ticket": "personal",
@@ -75,7 +75,7 @@
  ],
  "por_categoria": {
   "Espacio publico / PIEP": 5,
-  "Planificacion urbana / IPT": 44,
+  "Planificacion urbana / IPT": 43,
   "Transporte / movilidad": 25,
   "Vialidad / transito": 18,
   "Anteproyecto vial": 2,
@@ -85,7 +85,7 @@
   "Semaforizacion": 2
  },
  "por_nivel": {
-  "sin_determinar": 129,
+  "sin_determinar": 128,
   "prefactibilidad": 5,
   "ingenieria": 12,
   "anteproyecto": 2
@@ -93,8 +93,8 @@
  "fuentes": {
   "Mercado Publico": {
    "estado": "ok",
-   "ultima_lectura_buena": "2027-01-01T19:40:36+00:00",
-   "avisos_leidos": 3535,
+   "ultima_lectura_buena": "2027-01-02T18:10:48+00:00",
+   "avisos_leidos": 3539,
    "seguimiento_post_cierre": true
   }
  }
